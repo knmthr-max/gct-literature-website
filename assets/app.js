@@ -72,6 +72,8 @@
     designs: new Set(), // 臨床の中で選んだ研究デザイン(選ばなければ臨床すべて)
     attr: {}, // 属性の絞り込み。項目の短い名前 → 選んだ値の Set(項目の中はOR、項目どうしはAND)
     activeJifTiers: new Set(),
+    year: { from: null, to: null }, // 発行年の範囲(両端を含む。空は指定なし)
+    n: { min: null, max: null }, // 例数(attrs.n)の範囲。例数が不明の論文は、範囲を指定すると除かれる
     sort: "year-desc",
   };
 
@@ -176,7 +178,13 @@
     const params = new URLSearchParams(location.search);
     params.delete("kubun");
     params.delete("design");
+    for (const key of ["q", "yf", "yt", "nmin", "nmax"]) params.delete(key);
     for (const key of [...params.keys()]) if (key.startsWith("f_")) params.delete(key);
+    if (state.query) params.set("q", state.query);
+    if (state.year.from !== null) params.set("yf", state.year.from);
+    if (state.year.to !== null) params.set("yt", state.year.to);
+    if (state.n.min !== null) params.set("nmin", state.n.min);
+    if (state.n.max !== null) params.set("nmax", state.n.max);
     if (state.kubun !== "all") params.set("kubun", state.kubun);
     if (state.kubun === "clinical" && state.designs.size) params.set("design", [...state.designs].join(","));
     for (const f of activeFacets()) {
@@ -185,10 +193,20 @@
     }
     const query = params.toString();
     history.replaceState(null, "", location.pathname + (query ? `?${query}` : "") + location.hash);
+    const mapLink = $("map-link"); // エビデンスマップへ。いまの絞り込みを引き継ぐ
+    if (mapLink) mapLink.href = `evidence-map.html${query ? `?${query}` : ""}`;
   }
 
   function readUrlSelection() {
     const params = new URLSearchParams(location.search);
+    state.query = (params.get("q") || "").trim();
+    $("search-box").value = state.query;
+    const int = (key) => (/^\d+$/.test(params.get(key) || "") ? Number(params.get(key)) : null);
+    state.year = { from: int("yf"), to: int("yt") };
+    state.n = { min: int("nmin"), max: int("nmax") };
+    for (const [id, value] of [["year-from", state.year.from], ["year-to", state.year.to], ["n-min", state.n.min], ["n-max", state.n.max]]) {
+      if ($(id)) $(id).value = value === null ? "" : value;
+    }
     const kubun = params.get("kubun");
     if (kubun === "clinical" || kubun === "basic") state.kubun = kubun;
     if (state.kubun === "clinical") {
@@ -344,8 +362,26 @@
     return state.kubun !== "clinical" || state.designs.size === 0 || state.designs.has(designOf(paper));
   }
 
+  // 発行年・例数の範囲に合うか(範囲を指定したのに値が無い論文は除く)
+  function rangeMatches(paper) {
+    const { from, to } = state.year;
+    if (from !== null || to !== null) {
+      if (!Number.isFinite(paper.year)) return false;
+      if (from !== null && paper.year < from) return false;
+      if (to !== null && paper.year > to) return false;
+    }
+    const { min, max } = state.n;
+    if (min !== null || max !== null) {
+      const n = paper.attrs && paper.attrs.n;
+      if (!Number.isFinite(n)) return false;
+      if (min !== null && n < min) return false;
+      if (max !== null && n > max) return false;
+    }
+    return true;
+  }
+
   function matches(paper) {
-    return designMatches(paper) && baseMatches(paper) && attrMatches(paper);
+    return designMatches(paper) && baseMatches(paper) && attrMatches(paper) && rangeMatches(paper);
   }
 
   // 検索語とIFの絞り込みに合うか
@@ -613,11 +649,11 @@
   const EXPORT_MAX = 100;
   const X = {
     ja: { loading: "読み込み中", abstracts: "抄録を読み込み中", done: "ダウンロードしました", failed: "ダウンロードできませんでした",
-      query: "検索式", selected: "選択した文献", keyword: "キーワード", kubun: "区分", design: "研究デザイン", sort: "並び順", jif: "IF", out: "出力", hits: "ヒット件数",
+      query: "検索式", selected: "選択した文献", keyword: "キーワード", kubun: "区分", design: "研究デザイン", year: "発行年", n: "例数", sort: "並び順", jif: "IF", out: "出力", hits: "ヒット件数",
       site: "サイト", cols: ["PMID", "DOI", "収載誌", "発行年", "タイトル", "抄録(原文)"], none: "指定なし",
       cap: (n) => `該当${n.toLocaleString("ja-JP")}件のうち、現在の並び順の上位${EXPORT_MAX}件のみを出力します。` },
     en: { loading: "Loading", abstracts: "Loading abstracts", done: "Downloaded", failed: "Download failed",
-      query: "Search", selected: "Selected papers", keyword: "Keyword", kubun: "Category", design: "Study design", sort: "Sort", jif: "IF", out: "Exported", hits: "Hits",
+      query: "Search", selected: "Selected papers", keyword: "Keyword", kubun: "Category", design: "Study design", year: "Year", n: "Sample size", sort: "Sort", jif: "IF", out: "Exported", hits: "Hits",
       site: "Site", cols: ["PMID", "DOI", "Journal", "Year", "Title", "Abstract (original)"], none: "none",
       cap: (n) => `Of ${n.toLocaleString("en-US")} matches, only the top ${EXPORT_MAX} in the current sort order are exported.` },
   }[LANG];
@@ -633,6 +669,8 @@
       if (sel.length) parts.push(`${facetLabel(f)}: ${sel.map((v) => valueLabel(f, v)).join(" | ")}`);
     }
     if (state.activeJifTiers.size) parts.push(`${X.jif}: ${[...state.activeJifTiers].map((t) => (JIF_LABELS[LANG] || {})[t] || t).join(" | ")}`);
+    if (state.year.from !== null || state.year.to !== null) parts.push(`${X.year}: ${state.year.from ?? ""}–${state.year.to ?? ""}`);
+    if (state.n.min !== null || state.n.max !== null) parts.push(`${X.n}: ${state.n.min ?? ""}–${state.n.max ?? ""}`);
     parts.push(`${X.sort}: ${$("sort-select").selectedOptions[0]?.textContent || ""}`);
     parts.push(`${X.hits}: ${total}`);
     parts.push(`${X.out}: ${exported}`);
@@ -887,9 +925,36 @@
     }
   }
 
+  // 発行年・例数の範囲(入力欄)。空欄は指定なし。数字以外は無視する
+  function bindRangeInputs() {
+    const read = (id) => {
+      const text = ($(id)?.value || "").trim();
+      return /^\d+$/.test(text) ? Number(text) : null;
+    };
+    let timer;
+    const onChange = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        state.year = { from: read("year-from"), to: read("year-to") };
+        state.n = { min: read("n-min"), max: read("n-max") };
+        syncUrl();
+        renderList();
+      }, 250);
+    };
+    for (const id of ["year-from", "year-to", "n-min", "n-max"]) $(id)?.addEventListener("input", onChange);
+    $("range-clear")?.addEventListener("click", () => {
+      for (const id of ["year-from", "year-to", "n-min", "n-max"]) if ($(id)) $(id).value = "";
+      state.year = { from: null, to: null };
+      state.n = { min: null, max: null };
+      syncUrl();
+      renderList();
+    });
+  }
+
   async function init() {
     $("search-box").addEventListener("input", (e) => {
       state.query = e.target.value.trim();
+      syncUrl();
       if (state.loadingFull) return; // 全件が届いたら、入力済みの検索語で検索する
       if (SEARCH_MODE) scheduleSearch();
       else renderList();
@@ -904,7 +969,8 @@
       ATTR = await import(moduleUrl("assets/attr-labels.js"));
       readUrlSelection();
       // 絞り込みのURLを直接開いたときは、先頭の20件では足りないので、全件を待つ
-      const hasSelection = state.kubun !== "all" || selectedCount() > 0;
+      const hasSelection = state.kubun !== "all" || selectedCount() > 0 || state.query !== ""
+        || state.year.from !== null || state.year.to !== null || state.n.min !== null || state.n.max !== null;
       const siteLoad = loadJson("data/site.json");
       let head = null;
       let listLoad = null;
@@ -964,6 +1030,8 @@
         renderList();
       });
       renderJifFilters();
+      bindRangeInputs();
+      syncUrl();
       if (SEARCH_MODE && state.query) scheduleSearch();
       else renderList();
       if (SEARCH_MODE) {

@@ -6,8 +6,8 @@
   <title>GCT文献データベース</title>
   <meta name="description" content="GCT関連文献のデータベース(部分公開・拡充中)">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
-  <link rel="stylesheet" href="assets/style.css?v=8a0410d1b257">
-  <meta name="build-id" content="8a0410d1b257">
+  <link rel="stylesheet" href="assets/style.css?v=68f55b14b352">
+  <meta name="build-id" content="68f55b14b352">
 </head>
 <body data-lang="ja">
   <header class="site-header">
@@ -22,6 +22,7 @@
 
   <main class="container">
     <section class="controls" aria-label="検索・絞り込み">
+      <div class="map-link-row"><a id="map-link" class="map-link" href="evidence-map.html">📊 エビデンスマップ(2つの軸を選んで、論文の件数をヒートマップで見る)</a><span class="map-link-note">画面の広い<strong>PC</strong>でご利用ください。スマートフォンでは見づらくなります。</span></div>
       <input type="search" id="search-box" placeholder="タイトル・著者・要約・タグで検索…" aria-label="検索">
       <p id="search-hint" class="search-hint" hidden>AND は空白、OR は「OR」、除外は「-語」(例: 精巣 OR 卵巣 -腫瘍)。</p>
       <p id="search-notice" class="search-hint" hidden>抄録の検索を読み込めなかったため、タイトル・要約・著者・雑誌の範囲で検索しています。</p>
@@ -51,6 +52,18 @@
         <div id="jif-filters" class="tag-filters" aria-label="IFで絞り込み"></div>
       </div>
       <p class="jif-note">※ 最新年の文献は、その年のIF(インパクトファクター)が未公開のため、前年のIFで代用して評価しています。公開後に確定値へ更新します。</p>
+      <div class="controls-row range-row">
+        <span class="filters-label">発行年:</span>
+        <input type="number" id="year-from" class="range-input" min="1900" max="2100" placeholder="から" aria-label="発行年(から)">
+        <span>〜</span>
+        <input type="number" id="year-to" class="range-input" min="1900" max="2100" placeholder="まで" aria-label="発行年(まで)">
+        <span class="filters-label range-gap">例数:</span>
+        <input type="number" id="n-min" class="range-input" min="1" placeholder="から" aria-label="例数(から)">
+        <span>〜</span>
+        <input type="number" id="n-max" class="range-input" min="1" placeholder="まで" aria-label="例数(まで)">
+        <button id="range-clear" class="clear-link" type="button">範囲を解除</button>
+      </div>
+      <p class="range-note">例数は、臨床論文の抄録から読み取った参考値です。例数が不明の論文は、例数を指定すると除かれます。</p>
       <div id="attr-open-row" class="attr-open-row" hidden><button id="attr-open" class="attr-open" type="button">絞り込み<span id="attr-badge"></span></button></div>
       <p id="result-count" class="result-count" role="status"></p>
       <div id="export-row" class="export-row" hidden>
@@ -97,6 +110,6 @@
     <span id="select-status" class="export-status" role="status"></span>
   </div>
 
-  <script src="assets/app.js?v=8a0410d1b257"></script>
+  <script src="assets/app.js?v=68f55b14b352"></script>
 </body>
 </html>
