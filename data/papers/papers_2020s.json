@@ -220057,5 +220057,791 @@
         "diagnosis_imaging"
       ]
     }
+  },
+  {
+    "id": "pmid-41808289",
+    "title": "Broader Familial Cancer Risk in Relatives of Testicular Cancer Patients: Insights From Two Mediterranean Populations.",
+    "title_ja": "精巣がん患者の血縁者における広範な家族性がんリスク:2つの地中海地域集団からの知見",
+    "authors": [
+      "Krausz C",
+      "Abrardo C",
+      "Rosta V",
+      "Moreno-Mendoza D",
+      "Bressan L",
+      "Vannucci M",
+      "Passerotti R",
+      "Meacci A",
+      "Farnetani G",
+      "Bonini V",
+      "Corona G",
+      "Fino MG",
+      "Ruiz-Castañé E",
+      "Riera-Escamilla A"
+    ],
+    "journal": "Andrology",
+    "year": 2027,
+    "pmid": "41808289",
+    "doi": "10.1111/andr.70211",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This study compared family cancer history among 628 testicular germ cell tumor patients, 367 oncohematologic patients, and 458 cancer-free controls from two Mediterranean andrology centers. Family history positivity was higher in the TGCT group than in controls, and TGCT relatives had elevated risks of TGCT and pancreatic, thyroid, uterine, and urinary tract cancers. Many associations fell within the Lynch syndrome spectrum, suggesting TGCT may be an atypical manifestation of Lynch-associated tumorigenesis. The authors note recall bias as a limitation and call for studies on the genetic and environmental determinants of familial clustering.",
+    "summary_ja": "精巣胚細胞腫瘍患者628例、血液腫瘍患者367例、対照458例の家族歴を比較した研究。TGCT患者の血縁者では精巣腫瘍、膵癌、甲状腺癌、子宮癌、泌尿器癌のリスクが上昇していた。多くの関連はLynch症候群の範囲に含まれ、TGCTがLynch関連腫瘍形成の非定型的な表現型である可能性が示唆された。",
+    "abstract": "BACKGROUND: Familial clustering of testicular germ cell tumour (TGCT) is well-established, whereas the risk of non-testicular cancer among relatives remains inconsistent across studies. OBJECTIVE: To evaluate the overall and site-specific cancer risk among first-degree relatives and grandparents of TGCT patients compared to cancer-free controls. MATERIALS AND METHODS: We enrolled 1453 subjects from two andrology centres: 628 TGCT patients, 367 oncohaematological (OH) malignancy patients, and 458 cancer-free controls undergoing vasectomy. Family cancer history was collected through standardized questionnaires documenting cancer occurrence and type in first-degree relatives and grandparents, categorizing malignancies into 16 specific groups. RESULTS: Positivity for family history of cancer was significantly higher in the TGCT cohort compared with controls (p < 0.001), whereas no significant increase was observed in the OH cohort. Conversely, analyses based on tumour rates (total number of cancers) revealed significantly higher tumour burden in both TGCT and OH cohorts compared to controls (p < 0.001). Site-specific analysis in TGCT patients' relatives showed significantly higher risk of TGCT (OR: 6.11, 1.83-20.39), pancreas (OR: 9.05, 2.17-37.66), thyroid (OR: 6.32, 1.45-27.55), uterine (OR: 4.82, 1.08-21.44) and urinary tract cancers (OR: 3.07, 1.43-6.58). Both TGCT and OH relatives showed a significant risk for breast, gastrointestinal and lung cancer. DISCUSSION: We observed notable familial clustering of cancers, not limited to TGCT but spanning several malignancies. Many of the observed associations involve cancers within the Lynch syndrome spectrum, suggesting TGCT as a potential atypical manifestation of Lynch-associated tumorigenesis. Nonetheless, the familial aggregation may also reflect gene-environment interactions and susceptibility loci related to hormone-dependent pathways, as evidenced by the elevated risks of breast and uterine cancers in TGCT families. One of the major limitations of our study, like many others relying on familial data, is the potential for recall bias in patient-reported family histories. CONCLUSIONS: Our study demonstrates a significant familial cancer risk in TGCT patients, underscoring the importance of detailed family history collection and the need for further studies to clarify the contributing genetic and environmental determinants.",
+    "abstract_ja": "背景:精巣胚細胞腫瘍(TGCT)の家族集積性は確立されているが、血縁者における非精巣癌のリスクは研究によって一貫していない。\n目的:TGCT患者の第一度近親者と祖父母における全体および部位別の癌リスクを、癌のない対照と比較して評価すること。\n方法:2つのアンドロロジーセンターから1453例を登録した。内訳はTGCT患者628例、血液腫瘍(OH)患者367例、精管切除術を受けた癌のない対照458例である。家族の癌歴は標準化された質問票で収集し、癌の発生と種類を第一度近親者と祖父母について記録し、悪性腫瘍を16の特定カテゴリーに分類した。\n結果:家族の癌歴陽性率はTGCT群で対照群より有意に高かった(p<0.001)が、OH群では有意な増加は認められなかった。一方、腫瘍発生数(癌の総数)に基づく解析では、TGCT群とOH群の両方で対照群より有意に高い腫瘍負荷が認められた(p<0.001)。TGCT患者の血縁者の部位別解析では、TGCT(OR 6.11、95%CI 1.83〜20.39)、膵癌(OR 9.05、2.17〜37.66)、甲状腺癌(OR 6.32、1.45〜27.55)、子宮癌(OR 4.82、1.08〜21.44)、泌尿器癌(OR 3.07、1.43〜6.58)のリスクが有意に高かった。TGCT群とOH群の血縁者はいずれも、乳癌、消化管癌、肺癌のリスクが有意に高かった。\n考察:家族内での癌の集積はTGCTに限らず、多くの悪性腫瘍にまたがっていることが観察された。多くの関連はLynch症候群の範囲にある癌に関わっており、TGCTがLynch関連腫瘍形成の非定型的な表れである可能性が示唆される。ただし、家族の集積は遺伝子と環境の相互作用や、ホルモン依存性経路に関わる感受性遺伝子座を反映している可能性もあり、TGCT家系で乳癌や子宮癌のリスクが上昇していることがそれを裏付けている。家族データに依存する多くの研究と同様、本研究の主要な限界は、患者自己申告の家族歴における想起バイアスの可能性である。\n結論:本研究はTGCT患者における有意な家族性の癌リスクを示しており、詳細な家族歴の聴取の重要性と、家族集積性に関わる遺伝的・環境的決定因子を明らかにするさらなる研究の必要性を強調している。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍患者の血縁者における癌リスクを主題とした研究であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "hi": [
+        "gct_nos"
+      ],
+      "n": 1453,
+      "th": [
+        "epidemiology"
+      ],
+      "st": "case_control"
+    }
+  },
+  {
+    "id": "pmid-42324838",
+    "title": "Parallel Liquid Biopsy Analysis of miR-371a-3p and Cell-Free DNA in an Unselected Cohort of Patients With Testicular Germ Cell Tumors.",
+    "title_ja": "精巣胚細胞腫瘍の非選択コホートにおけるmiR-371a-3pとcfDNAの並行リキッドバイオプシー解析",
+    "authors": [
+      "Matouskova L",
+      "Kralova R",
+      "Parobkova E",
+      "Bakardjieva-Mihaylova V",
+      "Zwyrtkova M",
+      "Kramarzova KS",
+      "Boublikova L"
+    ],
+    "journal": "Andrology",
+    "year": 2027,
+    "pmid": "42324838",
+    "doi": "10.1111/andr.70283",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This study analyzed 119 prospectively collected plasma samples from 77 unselected testicular germ cell tumor patients to compare miR-371a-3p with cell-free DNA levels. miR-371a-3p was detected in 17% of evaluable samples, with 38% sensitivity and 95% specificity for active disease and an AUC of 0.66. It was more frequent during active malignant disease or positive serum tumor markers than in remission. Total cfDNA peaked during chemotherapy and showed no correlation with miR-371a-3p. The authors conclude that the two biomarkers provide independent information, and that assay standardization and clinical studies are needed before clinical implementation.",
+    "summary_ja": "精巣胚細胞腫瘍77例(非選択)の血漿119検体を解析した研究。miR-371a-3pは評価可能な112検体のうち17%で陽性、活動性病変の検出感度は38%、特異度は95%であった。cfDNAは化学療法中に高値を示し、miR-371a-3pとは独立した情報を提供していた。臨床応用前に測定法の標準化が必要とされている。",
+    "abstract": "BACKGROUND: Despite robust data showing strong potential to improve diagnosis and disease monitoring in testicular germ cell tumors (TGCTs), miR-371a-3p testing has not yet been implemented in routine clinical practice. Cell-free DNA (cfDNA) represents another promising liquid biopsy biomarker that may provide complementary molecular information. OBJECTIVES: To evaluate miR-371a-3p expression in an unselected TGCT patient cohort, compare its performance with simultaneous analysis of cfDNA levels, and with clinical and laboratory data to address their impact on the TGCT management. MATERIALS AND METHODS: In total, 119 prospectively collected plasma samples from 77 unselected TGCT patients treated at a single center were analyzed. miR-371a-3p was detected using a commercial assay, normalized to miR-30b-5p as an internal control. cfDNA levels were quantified by qPCR using albumin as a housekeeping gene. RESULTS: miR-371a-3p was present in 19 of 112 (17%) evaluable samples, with no significant correlation to cfDNA levels (p > 0.05). The sensitivity and specificity for active disease detection were 38% and 95%, respectively, with receiver operating characteristic and area under the curve 0.6619, p = 0.0217. miR-371a-3p was detected at a much higher frequency in samples from the time points of active malignant disease (p = 0.0014) or with positive serum tumor markers (p = 0.012) than in samples from remission. On the contrary, total cfDNA levels were highest in samples taken during the chemotherapy course (p < 0.0001). CONCLUSION: miR-371a-3p and cfDNA provide independent information in TGCT, miR-371a-3p being associated with the active disease presence, while total cfDNA levels are increased during the active treatment, reflecting different biology and dynamics of the two circulating biomarkers. These findings have implications for future studies on disease monitoring in TGCT. The sensitivity of miR-371a-3p detection in this real practice cohort is lower than reported previously, suggesting assay standardization and clinical studies setting are warranted before miR-371a-3p implementation into clinical practice.",
+    "abstract_ja": "背景:精巣胚細胞腫瘍(TGCT)の診断と疾患モニタリングを改善する上で強い可能性を示す確かなデータがあるにもかかわらず、miR-371a-3p検査は日常臨床にまだ導入されていない。遊離DNA(cfDNA)は、補完的な分子情報を提供しうる別の有望なリキッドバイオプシーバイオマーカーである。\n目的:非選択TGCT患者コホートにおけるmiR-371a-3p発現を評価し、同時に解析したcfDNA量と性能を比較するとともに、TGCTの治療管理への影響を臨床および検査データと併せて検討すること。\n方法:単一施設で治療を受けた非選択TGCT患者77例から前向きに収集された血漿119検体を解析した。miR-371a-3pは市販のアッセイで検出し、内部標準としてmiR-30b-5pで正規化した。cfDNA量はアルブミンを内因性遺伝子としてqPCRで定量した。\n結果:評価可能な112検体のうち19検体(17%)でmiR-371a-3pが検出された。cfDNA量との有意な相関は認められなかった(p>0.05)。活動性病変の検出に対する感度と特異度は各々38%と95%で、受信者動作特性(ROC)曲線下面積(AUC)は0.6619(p=0.0217)であった。miR-371a-3pは、寛解時の検体よりも、活動性の悪性疾患時または血清腫瘍マーカー陽性時の検体で有意に高頻度に検出された(各々p=0.0014、p=0.012)。一方、総cfDNA量は化学療法中の検体で最も高値であった(p<0.0001)。\n結論:miR-371a-3pとcfDNAはTGCTにおいて独立した情報を提供し、miR-371a-3pは活動性疾患の存在と関連する一方、総cfDNA量は積極的治療中に上昇し、2つのバイオマーカーの異なる生物学的特性と動態を反映している。これらの知見は、TGCTの疾患モニタリングに関する将来の研究に示唆を与える。この実臨床コホートにおけるmiR-371a-3p検出の感度は既報より低く、臨床導入の前に測定法の標準化と臨床研究の設定が必要であることが示唆される。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍患者の前向きに収集した血漿を用いた診断・モニタリング用バイオマーカー研究であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "hi": [
+        "gct_nos"
+      ],
+      "tr": [
+        "chemotherapy"
+      ],
+      "n": 77,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "surveillance"
+      ],
+      "st": "prospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-42572366",
+    "title": "Metabolic and Oxylipin Signature of Testicular Germ Cell Tumors in Seminal Plasma.",
+    "title_ja": "精漿における精巣胚細胞腫瘍の代謝物およびオキシリピンシグネチャー",
+    "authors": [
+      "Alonso-Dasques L",
+      "Mamani-Huanca M",
+      "Camunas-Alberca SM",
+      "Mørup N",
+      "Winge SB",
+      "Fernández-Hernández C",
+      "López-Gonzálvez Á",
+      "Rupérez FJ",
+      "García A",
+      "Rudaz S",
+      "Nef S",
+      "Taha AY",
+      "Alsmtrup K",
+      "Barbas C",
+      "González-Ruiz V"
+    ],
+    "journal": "Andrology",
+    "year": 2027,
+    "pmid": "42572366",
+    "doi": "10.1111/andr.70347",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This study profiled the seminal plasma metabolome of 37 patients with testicular germ cell tumors and 11 non-TGCT controls using capillary electrophoresis-mass spectrometry and targeted oxylipin LC-MS/MS. Energy-related amino acids were reduced, and hexosamine pathway metabolites were altered. Four oxylipins, including 9,10-DiHOME and TXB2, were elevated in TGCT, and a composite ratio showed excellent diagnostic performance in univariate analyses. Immunohistochemistry confirmed ALOX12 expression in tumor tissue, supporting biological plausibility. The authors conclude that seminal plasma carries detectable metabolic signatures of TGCT and call for validation in larger independent cohorts.",
+    "summary_ja": "精巣胚細胞腫瘍患者37例と対照11例の精漿を、CE-MSとLC-MS/MSで解析した研究。エネルギー代謝に関わるアミノ酸が低下し、オキシリピン4種が上昇していた。これらを組み合わせた比は良好な診断性能を示した。腫瘍組織ではALOX12の発現が確認された。より大規模な検証が必要とされている。",
+    "abstract": "BACKGROUND: Testicular germ cell tumors (TGCTs) are the most common malignancy in young adult men, and the development of reliable non-invasive diagnostic tools remains a clinical priority. Seminal plasma is a complex yet accessible biofluid that reflects the function of the male reproductive system and may capture metabolic alterations associated with testicular pathology. OBJECTIVES: This study aimed to characterize the seminal plasma metabolome of TGCT patients using a multi-platform metabolomics strategy that covers polar metabolites and oxylipins. MATERIALS AND METHODS: Seminal plasma from 37 TGCT patients and 11 non-TGCT clinical controls was analyzed by capillary electrophoresis-mass spectrometry (CE-MS) and oxylipin profiling using liquid chromatography coupled to tandem mass spectrometry (LC-MS/MS). Immunohistochemical analysis of testicular tumor tissue was used to confirm enzymatic expression degree. RESULTS: CE-MS revealed coordinated alterations in polar metabolites, particularly many involved in energy metabolism, suggesting a disruption of testicular metabolic homeostasis in TGCTs. Reduced levels of key energy-related amino acids in plasma suggested increased metabolic demand in tumor cells, consistent with altered biosynthetic and redox pathways. Additional changes in hexosamine pathway metabolites indicated potential alterations in protein glycosylation and secretory activity. Oxylipin profiling using targeted LC-MS/MS identified several lipid mediators with significant differences between groups. Four compounds (9,10-DiHOME, 6-trans-LTB(4), TXB(2), and 14,15-DiHETrE) were elevated in TGCT samples and demonstrated discriminatory potential in univariate analyses. A composite oxylipin ratio of these compounds achieved excellent diagnostic performance, indicating that oxylipin-based signatures may support TGCT detection. Immunohistochemical staining confirmed arachidonate 12-lipoxygenase (ALOX12) expression in tumor tissue, confirming biological plausibility for the observed oxylipin alterations. DISCUSSION AND CONCLUSION: Seminal plasma carries detectable metabolic signatures of TGCT, encompassing alterations in energy metabolism and inflammation-related lipid mediators. These findings establish a foundation for developing non-invasive metabolomic biomarkers for TGCT and warrant validation in larger and independent cohorts.",
+    "abstract_ja": "背景:精巣胚細胞腫瘍(TGCT)は若年成人男性で最も多い悪性腫瘍であり、信頼性の高い非侵襲的診断ツールの開発は臨床上の優先課題である。精漿は複雑でありながらアクセスしやすい体液であり、男性生殖器の機能を反映し、精巣病変に伴う代謝変化を捉えうる。\n目的:極性代謝物とオキシリピンを網羅する多プラットフォームのメタボロミクス戦略を用いて、TGCT患者の精漿メタボロームを特徴づけること。\n方法:TGCT患者37例と非TGCT臨床対照11例の精漿を、キャピラリー電気泳動-質量分析法(CE-MS)およびオキシリピンプロファイリングのための液体クロマトグラフィー-タンデム質量分析法(LC-MS/MS)で解析した。腫瘍組織の免疫組織化学的解析により、酵素発現の程度を確認した。\n結果:CE-MSにより、極性代謝物、特にエネルギー代謝に関与する多くの代謝物に協調的な変化が認められ、精巣の代謝恒常性の破綻が示唆された。エネルギー関連アミノ酸の血漿中での低下は、腫瘍細胞における代謝要求の増大を示唆し、生合成およびレドックス経路の変化と一致していた。ヘキソサミン経路の代謝物の変化は、タンパク質の糖鎖修飾と分泌活動の変化の可能性を示した。標的化LC-MS/MSによるオキシリピンプロファイリングでは、群間で有意に差のある脂質メディエーターが複数同定された。9,10-DiHOME、6-trans-LTB4、TXB2、14,15-DiHETrEの4化合物がTGCT群で上昇しており、単変量解析で識別能を示した。これらの化合物の複合オキシリピン比は優れた診断性能を示し、オキシリピンに基づくシグネチャーがTGCTの検出を支援しうることが示された。腫瘍組織の免疫組織化学染色により、アラキドン酸12-リポキシゲナーゼ(ALOX12)の発現が確認され、観察されたオキシリピンの変化に生物学的妥当性があることが裏付けられた。\n考察・結論:精漿にはTGCTの検出可能な代謝シグネチャーが含まれており、エネルギー代謝と炎症関連脂質メディエーターの変化を含む。これらの知見は、TGCTに対する非侵襲的メタボロミクスバイオマーカーの開発基盤を築くものであり、より大規模で独立したコホートでの検証が求められる。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍患者の精漿を用いた非侵襲的バイオマーカー探索研究であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "hi": [
+        "gct_nos"
+      ],
+      "n": 48,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular"
+      ],
+      "st": "diagnostic_accuracy"
+    }
+  },
+  {
+    "id": "pmid-43068196",
+    "title": "Primary diaphragmatic yolk sac tumor presenting as hemothorax in an infant: A rare case report.",
+    "title_ja": "血胸として発症した乳児の原発性横隔膜卵黄嚢腫瘍:稀な症例報告",
+    "authors": [
+      "Bagheri M",
+      "Nozheh A",
+      "Ghafouri E",
+      "Shahgholi E",
+      "Javadi S"
+    ],
+    "journal": "Radiol Case Rep",
+    "year": 2026,
+    "pmid": "43068196",
+    "doi": "10.1016/j.radcr.2026.10.040",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 12-month-old boy who presented with acute respiratory distress and a large right pleural effusion that persisted despite chest tube drainage. Contrast-enhanced CT showed a hypervascular mass arising from the right hemidiaphragm with active contrast extravasation. Urgent thoracotomy achieved complete resection. Immunohistochemistry was positive for CK, glypican-3, and SALL4 and negative for OCT4 and CD117, consistent with a primary diaphragmatic yolk sac tumor. The authors suggest that hemorrhagic pleural effusion in infants with a hypervascular diaphragmatic mass should prompt suspicion of extragonadal yolk sac tumor, and emphasize multimodal imaging for surgical planning.",
+    "summary_ja": "12か月男児が急性の呼吸窮迫と右胸水で受診し、胸腔ドレナージ後も胸水が持続した。造影CTで右横隔膜から起こる血管に富む腫瘤と造影剤の血管外漏出が見られ、緊急開胸により完全切除された。免疫染色はCK、GPC3、SALL4陽性、OCT4、CD117陰性で、原発性横隔膜卵黄嚢腫瘍と診断された。乳児の出血性胸水では性腺外卵黄嚢腫瘍を念頭に置く必要性が示された。",
+    "abstract": "Primary diaphragmatic yolk sac tumors (YSTs) are exceptionally rare in infants and may present as hemothorax, mimicking pleural or pulmonary diseases. We report a 12-month-old male infant who presented with acute respiratory distress and a large right-sided pleural effusion. Serial chest radiographs demonstrated persistent right hemithoracic opacification despite chest tube drainage. Contrast-enhanced CT imaging revealed a hypervascular soft-tissue mass arising from the right hemidiaphragm with active contrast extravasation. Urgent thoracotomy achieved complete tumor resection. Histopathologic and immunohistochemical evaluation (CK, glypican-3, SALL4 positive; OCT4 and CD117 negative) were consistent with a primary diaphragmatic YST. In infants presenting with hemorrhagic pleural effusion, identification of a hypervascular diaphragmatic mass on CT should raise suspicion for an extragonadal YST. Multimodal imaging is crucial for localization and surgical planning whereas complete resection and histopathologic evaluation establish the diagnosis and facilitate improved outcomes.",
+    "abstract_ja": "原発性横隔膜卵黄嚢腫瘍(YST)は乳児では極めて稀であり、血胸として出現し、胸膜または肺疾患に類似することがある。12か月の男児が急性の呼吸窮迫と大量の右胸水で受診した。連続する胸部X線写真では、胸腔ドレナージ後も右半胸の陰影が持続した。造影CTでは、右横隔膜から起こる血管に富む軟部組織腫瘤が造影剤の血管外漏出を伴って認められた。緊急開胸術で腫瘍を完全切除した。病理組織学的検査および免疫組織化学的評価(CK、GPC3、SALL4陽性、OCT4およびCD117陰性)により、原発性横隔膜YSTと矛盾しない所見であった。出血性胸水を呈する乳児では、CTで血管に富む横隔膜腫瘤を認めた場合、性腺外YSTを疑うべきである。多モダリティの画像検査は局在診断と手術計画に重要であり、完全切除と病理組織学的評価が診断確定と転帰改善につながる。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "横隔膜原発の性腺外卵黄嚢腫瘍の乳児例を報告した症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "male",
+      "ag": "infant",
+      "hi": [
+        "yolk_sac_tumor"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43074974",
+    "title": "Case Report: Benign struma ovarii with pseudo-Meigs syndrome and advanced pelvic organ prolapse successfully managed by combined surgery.",
+    "title_ja": "偽Meigs症候群と進行した骨盤臓器脱を伴う良性卵巣甲状腺腫に対する同時手術による治療:症例報告",
+    "authors": [
+      "Xie C",
+      "Mai Z",
+      "Liu W",
+      "Sun R",
+      "Xu J",
+      "Tan J",
+      "Zhou Y",
+      "Liu S",
+      "Mao D"
+    ],
+    "journal": "Front Med (Lausanne)",
+    "year": 2026,
+    "pmid": "43074974",
+    "doi": "10.3389/fmed.2026.1910494",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 70-year-old postmenopausal woman with benign struma ovarii causing pseudo-Meigs syndrome, with massive ascites, pleural effusion, elevated CA125, and advanced uterine and vaginal prolapse. Ovarian biopsy and repeated ascitic cytology were negative for malignancy, but frozen section suggested a benign mature cystic teratoma. Combined surgery included hysterectomy, bilateral salpingo-oophorectomy, omentectomy, appendectomy, and posterior vaginal wall repair. Ascites, effusion, and CA125 normalized within three months, with no recurrence during five years of follow-up. The authors suggest simultaneous resection and prolapse repair may be feasible in selected patients.",
+    "summary_ja": "70歳女性の良性卵巣甲状腺腫による偽Meigs症候群の症例。大量の腹水、胸水、CA125高値に加え、子宮・膣の進行脱を伴っていた。生検と腹水細胞診は陰性で、術中迅速病理では成熟嚢胞性奇形腫が疑われた。両側付属器摘出と子宮全摘を含む同時手術を実施し、術後3か月で腹水・胸水は消失した。5年間再発はなかった。",
+    "abstract": "INTRODUCTION AND IMPORTANCE: Struma ovarii is a rare monodermal teratoma composed predominantly of mature thyroid tissue. Benign struma ovarii may be associated with pseudo-Meigs syndrome, characterized by ascites, pleural effusion, and elevated serum CA125 levels, thereby closely mimic advanced ovarian malignancy. Although these manifestations have been described previously, the coexistence of benign struma ovarii and advanced pelvic organ prolapse, as well as the feasibility of simultaneous surgical management, presents a clinically challenging scenario. Here, we report a case of benign struma ovarii associated with massive ascites, pleural effusion, markedly elevated CA125 levels, and severe uterine and vaginal prolapse, with emphasis on the diagnostic challenges and combined surgical management. CASE PRESENTATION: A 70-year-old postmenopausal woman presented with progressive abdominal distension and a protruding vaginal mass. Eleven months before admission, she developed abdominal distension and vaginal protrusion. Seven months before admission, ultrasonography at another hospital revealed a large pelvic cystic mass accompanied by massive ascites, raising suspicion of ovarian malignancy. Surgical treatment was recommended; however, given the patient's advanced age, her family initially opted for conservative treatment with oral Chinese herbal medicine. Her abdominal distension and vaginal protrusion subsequently worsened. Repeated paracentesis, protein supplementation, and diuretic therapy failed to provide sustained improvement. Biopsy of the ovarian mass and multiple cytological examinations of ascitic fluid using liquid-based cytology revealed no evidence of malignancy or atypical cells. Exploratory laparotomy was ultimately performed. Intraoperative frozen-section examination suggested a benign ovarian tumor, most consistent with a mature cystic teratoma. Total abdominal hysterectomy, bilateral salpingo-oophorectomy, omentectomy, appendectomy, and posterior vaginal wall repair were performed during the same operation. Final histopathological examination confirmed struma ovarii. Three months after surgery, the patient's ascites and pleural effusion completely resolved, and her serum CA125 level returned to normal. No recurrence of ascites, pleural effusion, or prolapse-related symptoms was observed during 5 years of postoperative follow-up. CLINICAL DISCUSSION: This case demonstrates the diagnostic complexity of benign struma ovarii associated with pseudo-Meigs syndrome and advanced pelvic organ prolapse. Massive ascites, pleural effusion, and markedly elevated CA125 levels may strongly suggest ovarian malignancy but are not specific for malignant disease. Therefore, imaging findings, tumor markers, cytological and pathological results, and intraoperative findings should be integrated to establish the diagnosis. In addition, the coexistence of a large pelvic mass, massive ascites, and advanced pelvic organ prolapse may substantially complicate surgical decision-making. In appropriately selected patients, simultaneous resection of the ovarian tumor and surgical correction of pelvic organ prolapse may be feasible, providing definitive treatment for both conditions in a single operative session. CONCLUSION: Benign struma ovarii with pseudo-Meigs syndrome can closely mimic advanced ovarian malignancy, while its coexistence with advanced pelvic organ prolapse presents additional diagnostic and surgical challenges. A multidisciplinary and individualized approach may facilitate accurate diagnosis and surgical planning. When clinically appropriate, combined surgical management of the ovarian tumor and pelvic organ prolapse may be a feasible treatment strategy, as demonstrated by the favorable long-term outcome in this case.",
+    "abstract_ja": "はじめに:卵巣甲状腺腫は、主に成熟甲状腺組織からなる単一胚葉性奇形腫である。良性卵巣甲状腺腫は偽Meigs症候群と関連することがあり、腹水、胸水、血清CA125上昇を特徴とし、進行した卵巣悪性腫瘍に類似することがある。これらの所見は既報があるが、良性卵巣甲状腺腫と進行した骨盤臓器脱の併存、および同時手術による管理の実現可能性は、臨床的に難しい状況を呈する。ここに、良性卵巣甲状腺腫に大量腹水、胸水、CA125著明高値、重度の子宮・膣脱を伴った症例を報告し、診断上の困難さと同時手術による管理に重点を置く。\n症例提示:70歳の閉経後女性が、進行する腹部膨満と膣からの腫瘤で受診した。入院の11か月前から腹部膨満と膣の突出が出現していた。入院の7か月前に別の病院で行われた超音波検査で大きな骨盤内嚢胞性腫瘤と大量腹水が認められ、卵巣悪性腫瘍が疑われた。高齢であったため、家族は当初、経口漢方薬による保存的治療を選択した。その後も腹部膨満と膣の突出は悪化した。反復的な腹水穿刺、蛋白補充、利尿薬投与を行ったが、持続的な改善は得られなかった。卵巣腫瘤の生検と、液状細胞診による腹水細胞診を複数回行ったが、悪性所見や異型細胞は認められなかった。最終的に開腹術が施行された。術中迅速病理検査で良性卵巣腫瘍、最も成熟嚢胞性奇形腫に一致すると示唆された。同一手術で、子宮全摘術、両側卵管卵巣摘出術、大網切除術、虫垂切除術、後膣壁形成術が行われた。最終病理組織学的検査で卵巣甲状腺腫と確定した。術後3か月で腹水と胸水は完全に消失し、血清CA125値は正常化した。術後5年間の経過観察で、腹水、胸水、脱に関連する症状の再発は認められなかった。\n臨床的考察:本症例は、良性卵巣甲状腺腫に伴う偽Meigs症候群と進行した骨盤臓器脱の診断上の複雑さを示している。大量腹水、胸水、著明なCA125高値は、卵巣悪性腫瘍を強く示唆しうるが、悪性疾患に特異的ではない。したがって、画像所見、腫瘍マーカー、細胞診と病理組織学的所見、術中所見を統合して診断を確定すべきである。さらに、大きな骨盤内腫瘤、大量腹水、進行した骨盤臓器脱の併存は、手術の意思決定を大きく複雑にしうる。適切に選択された患者では、卵巣腫瘍の切除と骨盤臓器脱の外科的修正を同一手術で行うことが可能であり、両疾患に対する根治的治療を一度の手術で提供できる可能性がある。\n結論:良性卵巣甲状腺腫に偽Meigs症候群が伴うと、進行した卵巣悪性腫瘍と酷似しうる。進行した骨盤臓器脱の併存は、さらなる診断上・手術上の困難さをもたらす。多職種による個別化されたアプローチは、正確な診断と手術計画に役立ちうる。適切な場合には、卵巣腫瘍と骨盤臓器脱の同時手術的管理が実行可能な治療戦略となりうる。本症例で示されたように、長期的な転帰は良好であった。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣甲状腺腫の症例報告であり、偽Meigs症候群を伴う奇形腫の診断と治療が主題である。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "elderly",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43078429",
+    "title": "Diagnostic Utility of i(12p) for Distinguishing Somatic-Type Malignancies and Trophoblastic Tumors of Germ Cell Origin from True Somatic Neoplasms.",
+    "title_ja": "体細胞型悪性腫瘍と胚細胞起源の栄養膜腫瘍を真の体細胞腫瘍から鑑別するためのi(12p)の診断的有用性",
+    "authors": [
+      "Toklu A",
+      "Bridge JA",
+      "Lobo J",
+      "Kao CS",
+      "Ricci C",
+      "Osunkoya AO",
+      "Baniak N",
+      "Vasuri F",
+      "De Leo A",
+      "Giannico GA",
+      "Idrees MT",
+      "Einhorn LH",
+      "Ulbright TM",
+      "Acosta AM"
+    ],
+    "journal": "Mod Pathol",
+    "year": 2026,
+    "pmid": "43078429",
+    "doi": "10.1016/j.modpat.2026.101123",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This study assessed isochromosome 12p [i(12p)] and 12p duplication by FISH in 55 tumors, including 18 somatic-type malignancies and trophoblastic tumors of germ cell origin and 37 true somatic tumors with overlapping phenotypes. i(12p) was found in 77.8% of germ cell-origin tumors but only 10.8% of true somatic tumors, which included yolk sac tumor-like carcinomas and one carcinoma with trophoblastic differentiation. Specificity for distinguishing the two groups was about 89%. Because the alteration is absent in some germ cell-origin tumors and present in a few somatic carcinomas, the authors recommend correlating FISH results with oncologic history and clinical findings.",
+    "summary_ja": "体細胞型悪性腫瘍と胚細胞起源の栄養膜腫瘍55例(STM 18例、真の体細胞腫瘍37例)でi(12p)をFISHで評価した。i(12p)はSTMの77.8%で陽性、真の体細胞腫瘍では10.8%で陽性であり、特異度は約89%であった。ただし偽陽性・偽陰性があるため、臨床経過との照合が必要とされている。",
+    "abstract": "'Somatic-type' malignancies and trophoblastic tumors of germ cell origin (collectively referred to as STMs hereafter to improve readability) show morphologic and immunophenotypic overlap with true somatic tumors (SoTs), representing a diagnostic challenge. An isochromosome 12p [i(12p)] is found in ∼80%-90% of germ cell neoplasia in situ derived germ cell tumors, being considered a hallmark of these neoplasms. Therefore, i(12p) assessment is often used to support a germ cell origin in tumors of uncertain derivation. In our experience, i(12p) analysis is most often needed to distinguish between STMs and SoTs with overlapping phenotypes. However, limited data exists on the utility of i(12p) to exclude SoTs that are part of the differential diagnosis of the most common types of STMs. In this study, we assessed i(12p)/12p duplication with fluorescence in situ hybridization (FISH) on 55 tumors including 18 STMs and 37 SoTs with overlapping phenotypes. These alterations were identified in 14/18 STMs (77.8%). In contrast, only 4/37 SoTs (10.8%) were interpreted as positive for i(12p) and/or 12p duplication, including one tumor with abnormal results suggestive of (but not definitive for) combined i(12p) and 12p duplication. The SoTs positive for i(12p) or 12p duplication included carcinomas with yolk sac tumor-like/enteroblastic adenocarcinoma morphology (n=3) and a carcinoma with trophoblastic differentiation (n=1). Overall, the presence of i(12p) demonstrated good specificity (∼89%) for distinguishing between STMs and SoTs. However, as this alteration is not present in all STMs and it is also found in a small number of true somatic carcinomas, FISH results must be correlated with prior oncologic history and concurrent clinical findings.",
+    "abstract_ja": "「体細胞型」悪性腫瘍と胚細胞起源の栄養膜腫瘍(以下まとめてSTMと表記)は、真の体細胞腫瘍(SoT)と形態学的・免疫表現型的に重なり合っており、診断上の課題となっている。12番染色体短腕のイソ染色体[i(12p)]は、精巣内胚細胞腫瘍(GCNIS)由来の胚細胞腫瘍の約80〜90%に認められ、この腫瘍の特徴とされている。このため、由来不明の腫瘍において胚細胞起源を支持する目的でi(12p)の評価がしばしば用いられる。我々の経験では、i(12p)解析は、表現型が重なるSTMとSoTを鑑別する際に最も多く必要とされている。しかし、最も一般的なSTMの鑑別診断に含まれるSoTを除外するためのi(12p)の有用性に関するデータは限られている。本研究では、STM 18例とSoT 37例、計55例の腫瘍を対象に、FISHによりi(12p)および12p重複を評価した。これらの異常はSTMの14例(77.8%)で認められた。一方、SoTでi(12p)および/または12p重複が陽性と判定されたのは4例(10.8%)のみであり、そのうち1例は、i(12p)と12p重複の併存を示唆するが確定はできない異常所見を示した。i(12p)または12p重複が陽性であったSoTには、卵黄嚢腫瘍様/腸芽細胞性腺癌の形態を示す癌(3例)と、栄養膜分化を示す癌(1例)が含まれていた。全体として、i(12p)の存在はSTMとSoTの鑑別において良好な特異度(約89%)を示した。しかし、この異常はすべてのSTMに存在するわけではなく、一部の真の体細胞癌にも認められるため、FISHの結果は以前の腫瘍学的既往歴と併存する臨床所見と照合する必要がある。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "胚細胞起源の体細胞型悪性腫瘍と栄養膜腫瘍をi(12p)で鑑別する診断精度を主題とした研究であり、関連ありと判断。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "n": 55,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular"
+      ],
+      "st": "diagnostic_accuracy"
+    }
+  },
+  {
+    "id": "pmid-43080049",
+    "title": "Clinical Outcomes of Proton and Conventional Radiation For Stage IIA and IIB Seminoma.",
+    "title_ja": "病期IIA/IIBセミノーマに対する陽子線療法と従来型放射線療法の臨床転帰",
+    "authors": [
+      "Nalin AP",
+      "Hoffman K",
+      "Campbell MT",
+      "Lin JK",
+      "Shah AY",
+      "Johns A",
+      "Prajapati S",
+      "Lozano C",
+      "Ward JF",
+      "Dai J",
+      "Park R",
+      "Tang C",
+      "Mok H",
+      "Rooney M",
+      "Mohamad O",
+      "Choi S",
+      "Tran PT",
+      "Hassanzadeh CJ"
+    ],
+    "journal": "Int J Urol",
+    "year": 2026,
+    "pmid": "43080049",
+    "doi": "10.1111/iju.70734",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This retrospective single-institution study evaluated 51 patients with Stage IIA/IIB seminoma treated with dog-leg radiation fields between 2000 and 2024, with a median follow-up of 96 months. The 5-year recurrence-free survival was 88%. No RFS difference was found for de novo versus relapsed disease, nodal size, nodal number, age, or prophylactic supraclavicular irradiation. Acute grade 2 gastrointestinal toxicity occurred in 67%, with no grade 3 or higher toxicity. Twelve percent developed a subsequent malignancy. The authors conclude that proton therapy and other modern techniques merit further study to preserve efficacy while reducing late toxicity.",
+    "summary_ja": "2000〜2024年に当施設でdog-leg照射野による放射線療法を受けた病期IIA/IIBセミノーマ51例の後方視的研究。5年無再発生存率は88%であった。Grade 2の急性消化管毒性が67%に認められ、Grade 3以上の毒性はなかった。12%が二次悪性腫瘍を発症した。陽子線療法を含む最新技術の検討の必要性が示された。",
+    "abstract": "OBJECTIVES: Patients with Stage IIA/IIB seminoma have high cure rates following treatment with radiation therapy (RT). Consideration of long-term sequelae from treatment remains highly relevant. New RT treatment strategies aim to reduce secondary risks of therapy and mitigate late toxicity. This study describes the outcomes of patients treated with RT in the modern era. METHODS: We performed a retrospective study of Stage IIA/IIB seminoma patients treated with a \"dog-leg\" RT field from 2000 to 2024 at our institution. The primary outcome was recurrence-free survival. RESULTS: Fifty-one patients were included in the analysis with median follow-up of 96 months. The 5-year RFS among all patients was 88%. On univariate analysis, there was no difference in RFS between patients with de novo vs. relapsed Stage II seminoma and no association of RFS with lymph node size, node number, age at diagnosis, receipt of prophylactic supraclavicular nodal RT, or LVI on orchiectomy pathology. Thirty-four patients (67%) experienced acute Grade 2 GI toxicity during RT. There were no Grade 3+ toxicities observed. 12% of patients developed a subsequent malignancy after RT. CONCLUSIONS: Stage IIA/IIB seminoma patients have excellent outcomes following treatment with RT. Modern RT techniques, including proton therapy, warrant further investigation to maintain clinical efficacy and minimize long-term toxicities.",
+    "abstract_ja": "目的:病期IIA/IIBのセミノーマ患者は放射線療法(RT)により高い治癒率を示す。治療による長期的な合併症は依然として重要な課題である。新たなRT戦略は、治療による二次的リスクを減らし、晩期毒性を軽減することを目指している。本研究では、現代におけるRT治療を受けた患者の転帰を記述する。\n方法:2000年から2024年に、当施設で「dog-leg」照射野によるRTを受けた病期IIA/IIBのセミノーマ患者を対象に後方視的研究を行った。主要評価項目は無再発生存期間とした。\n結果:中央追跡期間96か月の解析に51例が含まれた。全患者の5年無再発生存率は88%であった。単変量解析では、de novo症例と再発後の病期II症例の間で無再発生存に差はなく、リンパ節の大きさ、リンパ節数、診断時年齢、予防的鎖骨上リンパ節照射の施行、精巣摘除標本におけるリンパ管侵襲(LVI)の有無と無再発生存の関連も認められなかった。34例(67%)がRT中に急性のGrade 2消化管毒性を経験した。Grade 3以上の毒性は認められなかった。12%の患者が治療後に二次悪性腫瘍を発症した。\n結論:病期IIA/IIBのセミノーマ患者は、RTにより優れた転帰を示す。陽子線療法を含む現代的なRT技術は、有効性を維持しつつ長期的な毒性を最小限にするため、さらなる検討が必要である。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "病期IIA/IIBセミノーマに対する放射線療法の転帰を主題とした後方視的研究であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "sg": "II",
+      "hi": [
+        "seminoma_germinoma"
+      ],
+      "tr": [
+        "radiotherapy"
+      ],
+      "n": 51,
+      "th": [
+        "radiotherapy",
+        "prognosis",
+        "late_effects"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-43080837",
+    "title": "Mature Cystic Teratoma With a Strumal Carcinoid and Small Ganglioneuroma: A Case Report.",
+    "title_ja": "甲状腺腫様カルチノイドと小神経節腫を伴う成熟嚢胞性奇形腫:症例報告",
+    "authors": [
+      "Luo L",
+      "Deng H",
+      "Luo S",
+      "Zhang W"
+    ],
+    "journal": "Case Rep Obstet Gynecol",
+    "year": 2026,
+    "pmid": "43080837",
+    "doi": "10.1155/crog/4741983",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 30-year-old woman with a mature cystic teratoma containing a strumal carcinoid and a small ganglioneuroma. She underwent tumor resection with unilateral salpingo-oophorectomy without additional therapy. Histopathology confirmed that all tumor tissue was sampled and no neuroblastic components were present. An incidental endometriotic cyst was found in the right adnexa. She had no carcinoid syndrome and no recurrence or metastasis during follow-up. The authors note that malignant transformation of mature cystic teratoma is rare and that no standardized treatment guidelines exist for this combination.",
+    "summary_ja": "30歳女性の成熟嚢胞性奇形腫症例で、甲状腺腫様カルチノイドと小神経節腫を併存していた。腫瘍切除と片側卵管卵巣摘出術のみで追加治療は行われなかった。カルチノイド症候群はなく、経過観察中に再発・転移は認められなかった。併存例は極めて稀で、標準的な治療指針は存在しない。",
+    "abstract": "BACKGROUND AND AIMS: Mature cystic teratoma (MCT) is the most common germ cell tumor in young women, characterized by multidermal differentiation and tumor formation. Malignant transformation may also occur, and squamous cell carcinoma is the most common type. METHODS: We report a case of MCT in a 30-year-old female. The patient underwent tumor resection and unilateral salpingo-oophorectomy without additional treatment. The patient had no carcinoid syndrome or other related symptoms. RESULTS: Pathological biopsy confirmed a MCT with strumal carcinoid and small ganglioneuroma. All tumor tissues were sampled, and no neuroblastic components were detected. An additional endometriotic cyst was identified in the right adnexal region. The postoperative recovery was uneventful, and no recurrence or metastasis was found during follow-up. CONCLUSION: Malignant transformation of MCT is a rare clinical event, and histological examination remains the gold standard for definitive diagnosis. MCT concurrent with strumal carcinoid and small ganglioneuroma is extremely rare. Because of the limited number of documented cases, no standardized treatment guidelines or systematic prognostic analyses are currently available for this condition.",
+    "abstract_ja": "背景と目的:成熟嚢胞性奇形腫(MCT)は若年女性で最も多い胚細胞腫瘍であり、多皮膚胚葉性分化と腫瘍形成を特徴とする。悪性転化も起こりうるが、扁平上皮癌が最も多い型である。\n方法:30歳女性のMCTの症例を報告する。腫瘍切除と片側卵管卵巣摘出術を受け、追加治療は行わなかった。カルチノイド症候群やその他の関連症状は認められなかった。\n結果:病理組織学的検査で、甲状腺腫様カルチノイドと小神経節腫を伴うMCTと確定した。腫瘍組織はすべて採取され、神経芽細胞成分は認められなかった。右付属器に子宮内膜症性嚢胞も認められた。術後の回復は順調であり、経過観察中に再発や転移は認められなかった。\n結論:MCTの悪性転化は稀な臨床事象であり、病理組織学的検査が確定診断のゴールドスタンダードである。MCTに甲状腺腫様カルチノイドと小神経節腫が併存する例は極めて稀で、報告例が限られているため、この病態に対する標準的な治療指針や系統的な予後解析は現時点で存在しない。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "成熟嚢胞性奇形腫の症例報告であり、奇形腫が主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "pathology_molecular",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43080973",
+    "title": "Rapidly Growing Fetal Cervical Mass: Prenatal Diagnostic Insights and Perinatal Management Considerations-A Case Report.",
+    "title_ja": "急速に増大した胎児頸部腫瘤:出生前診断の知見と周産期管理の検討(症例報告)",
+    "authors": [
+      "Barakat S",
+      "Smalaj M",
+      "Evrard A",
+      "Lam Ngoc M",
+      "Massez A",
+      "Cobin L",
+      "Romnee S",
+      "Holoye A",
+      "De Coninck C"
+    ],
+    "journal": "Clin Case Rep",
+    "year": 2026,
+    "pmid": "43080973",
+    "doi": "10.1002/ccr3.74006",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 38-year-old woman whose fetal anterior neck mass, first seen at 17 weeks, grew rapidly with solid-cystic components, calcifications, and polyhydramnios. Fetal MRI initially favored a lymphatic malformation, but multidisciplinary review favored cervical teratoma. The EXIT procedure was ruled out because of predicted lethal pulmonary hypoplasia and massive tumor extension. After spontaneous preterm labor at 26 weeks, a stillborn infant was delivered by emergency cesarean. Postmortem examination confirmed a predominantly mature congenital cervical teratoma. The authors highlight the value of serial ultrasound, complementary MRI, and multidisciplinary decision-making.",
+    "summary_ja": "妊娠17週に発見された胎児前頸部腫瘤が急速に増大し、充実・嚢胞成分や石灰化を伴った症例。MRIでは当初リンパ管奇形が疑われたが、多職種検討で頸部奇形腫と判断された。EXIT手技は適応外とされ、早産後に死産となった。死後剖検で成熟型先天性頸部奇形腫と確定した。連続超音波検査と多職種連携の重要性が示された。",
+    "abstract": "Fetal cervical masses are rare anomalies associated with significant perinatal morbidity due to potential airway obstruction. The main differential diagnoses are cervical teratoma and lymphatic malformation, two entities whose prognosis and management differ substantially. We report the case of a 38 year-old gravida 3 para 0 woman in whom a fetal anterior neck mass was identified at 17 weeks' gestation. Serial ultrasound demonstrated rapid growth with progressive solid-cystic components, calcifications, hypervascularity and polyhydramnios, whereas the fetal MRI report initially favored a cystic lymphatic malformation. Multidisciplinary evaluation favored a cervical teratoma; the EXIT strategy was ultimately ruled out primarily because predicted lethal pulmonary hypoplasia at a very early gestational age made survival unlikely even with a secured airway, and secondarily because massive tumor extension made airway access unlikely to succeed. Compassionate termination of pregnancy was offered; the parents opted for a planned cesarean delivery with neonatal comfort care, but spontaneous preterm labor occurred at 26 + 1 weeks and a stillborn male infant was delivered by emergency cesarean section. Postmortem examination confirmed a predominantly mature congenital cervical teratoma. This case illustrates the diagnostic value of serial imaging, the complementarity of ultrasound and MRI, and the centrality of multidisciplinary decision-making.",
+    "abstract_ja": "胎児頸部腫瘤は稀な奇形であり、気道閉塞による周産期の重大な罹患率と関連している。主な鑑別疾患は頸部奇形腫とリンパ管奇形であり、両者は予後と管理が大きく異なる。38歳、妊娠3回・経産0回の女性で、妊娠17週に胎児前頸部腫瘤が確認された。連続超音波検査では急速な増大、充実性・嚢胞性成分の進行、石灰化、血流豊富な所見、羊水過多が認められた一方、胎児MRIの読影では当初、嚢胞性リンパ管奇形が示唆された。多職種による評価では頸部奇形腫が支持された。EXIT手技は、極めて早期の妊娠週数で予測された致死的な肺低形成により、気道確保が成功しても生存が見込めないこと、また腫瘍の大きな進展により気道へのアクセスが成功しにくいことから、最終的に除外された。慈悲的な妊娠中絶が提示されたが、両親は計画的帝王切開と新生児の緩和ケアを選択した。しかし妊娠26週1日に自然早産が起こり、緊急帝王切開で死産の男児が娩出された。死後剖検により、主に成熟型の先天性頸部奇形腫と確定した。本症例は、連続的な画像検査の診断的価値、超音波検査とMRIの相補性、そして多職種による意思決定の重要性を示している。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "胎児頸部奇形腫の出生前診断と周産期管理を主題とした症例報告であり、関連ありと判断。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "male",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43084404",
+    "title": "Long-term outcomes after pulmonary metastasectomy in heavily pretreated patients with nonseminomatous germ cell tumors.",
+    "title_ja": "前治療を多く受けた非セミノーマ性胚細胞腫瘍患者における肺転移巣切除後の長期転帰",
+    "authors": [
+      "Kameyama K",
+      "Okada S",
+      "Ueda T",
+      "Tsunezuka H",
+      "Gabata Y",
+      "Shimomura M",
+      "Furuya T",
+      "Nakazono C",
+      "Inoue M"
+    ],
+    "journal": "Jpn J Clin Oncol",
+    "year": 2026,
+    "pmid": "43084404",
+    "doi": "10.1093/jjco/hyag205",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This retrospective study evaluated long-term outcomes after pulmonary metastasectomy in 41 patients with nonseminomatous germ cell tumors resected between 2002 and 2018. Most patients (83%) had received salvage chemotherapy, and 5-year OS and PFS were 85.1% and 77.5%. Persistent preoperative tumor marker positivity, viable malignancy in resected specimens, and five or more chemotherapy lines were associated with poorer survival. Viable malignancy was found in 9.1% despite normalized tumor markers. Among salvage-treated patients, 5-year OS was 81.9%, suggesting that carefully selected heavily pretreated patients may benefit from metastasectomy.",
+    "summary_ja": "2002〜2018年に肺転移巣切除を受けた非セミノーマ性胚細胞腫瘍41例の後方視的研究。5年全生存期間は85.1%であった。術前の腫瘍マーカー陽性の持続、切除標本の生存腫瘍、化学療法5ライン以上が予後不良因子であった。腫瘍マーカーが正常化しても9.1%で生存腫瘍が認められた。",
+    "abstract": "BACKGROUND: Evidence regarding pulmonary metastasectomy in heavily pretreated patients with nonseminomatous germ cell tumors (NSGCTs) remains limited. We evaluated long-term outcomes and prognostic factors after pulmonary metastasectomy in a salvage-enriched cohort. METHODS: We retrospectively analyzed 41 patients with NSGCT who underwent pulmonary metastasectomy between 2002 and 2018. Overall survival (OS) and progression-free survival (PFS) were estimated using the Kaplan-Meier method, and prognostic associations were explored using univariable Cox proportional hazards models. Outcomes according to a previously developed cancer risk score were also examined descriptively. RESULTS: Thirty-four patients (82.9%) received salvage chemotherapy before pulmonary metastasectomy, with a median of three chemotherapy lines. During a median follow-up of 100 months, the 5-year OS and PFS rates were 85.1% and 77.5%, respectively. Persistent preoperative serum tumor marker (STM) positivity (hazard ratio [HR] for OS, 5.46; P = .017), viable malignancy in resected specimens (HR for OS, 14.7; P < .001), and ≥ 5 chemotherapy lines (HR for OS, 26.8; P = .002) were associated with poorer OS. Similar associations were observed for PFS. Viable malignancy was identified in 9.1% of patients despite STM normalization. Among salvage-treated patients, 5-year OS and PFS were 81.9% and 72.8%, respectively. Higher cancer risk score categories were associated with progressively poorer postoperative outcomes. CONCLUSIONS: Carefully selected patients with heavily pretreated NSGCT achieved encouraging long-term outcomes after pulmonary metastasectomy. Extensive prior chemotherapy exposure, persistent STM positivity, and viable malignancy were associated with poorer postoperative outcomes. STM normalization did not exclude residual viable disease.",
+    "abstract_ja": "背景:前治療を多く受けた非セミノーマ性胚細胞腫瘍(NSGCT)の患者における肺転移巣切除に関するエビデンスは限られている。本研究では、救援化学療法を多く含むコホートにおいて、肺転移巣切除後の長期転帰と予後因子を評価した。\n方法:2002年から2018年の間に肺転移巣切除を受けたNSGCT患者41例を後方視的に解析した。全生存期間(OS)と無増悪生存期間(PFS)はKaplan-Meier法で推定し、予後の関連性は単変量Cox比例ハザードモデルで検討した。以前に開発された癌リスクスコアによる転帰も記述的に検討した。\n結果:34例(82.9%)が肺転移巣切除前に救援化学療法を受けており、化学療法ラインの中央値は3であった。中央追跡期間100か月において、5年OSおよびPFSは各々85.1%、77.5%であった。術前の血清腫瘍マーカー(STM)陽性の持続(OSに対するハザード比[HR] 5.46、P=.017)、切除標本の生存腫瘍(OSに対するHR 14.7、P<0.001)、および5ライン以上の化学療法(OSに対するHR 26.8、P=.002)が、OSの低下と関連していた。PFSでも同様の関連が認められた。STMが正常化しているにもかかわらず、9.1%の患者で生存腫瘍が認められた。救援化学療法を受けた患者では、5年OSおよびPFSは各々81.9%、72.8%であった。癌リスクスコアのカテゴリーが高いほど、術後の転帰が段階的に不良であった。\n結論:前治療を多く受けた重症のNSGCT患者のうち、慎重に選択された患者では、肺転移巣切除後に良好な長期転帰が得られた。過去の化学療法曝露の多さ、STM陽性の持続、および生存腫瘍は、術後の転帰不良と関連していた。STMの正常化は、残存する生存腫瘍を除外するものではない。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "非セミノーマ性胚細胞腫瘍の肺転移巣切除後の転帰を主題とした後方視的研究であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "hi": [
+        "nonseminomatous_gct"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 41,
+      "th": [
+        "surgery",
+        "chemotherapy",
+        "prognosis"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-43086739",
+    "title": "Neonatal surveillance and management following maternal choriocarcinoma: a case report and narrative review.",
+    "title_ja": "母体の絨毛癌から出生した新生児のサーベイランスと管理:症例報告と総説",
+    "authors": [
+      "Von Klein EE",
+      "Boucher T",
+      "Weitkamp A",
+      "Watson CH",
+      "Borinstein SC",
+      "Fitzlaff SN",
+      "Newton JM",
+      "Elsamadicy EA",
+      "Reese J"
+    ],
+    "journal": "BMC Pregnancy Childbirth",
+    "year": 2026,
+    "pmid": "43086739",
+    "doi": "10.1186/s12884-026-09818-3",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report and narrative review describes an infant born in the third trimester to a mother with metastatic choriocarcinoma. The report includes neonatal β-hCG elimination kinetics in a preterm infant and a multidisciplinary surveillance framework for detecting thyroid dysfunction, cytopenias, and infantile choriocarcinoma involving the liver, lungs, or brain. The authors note that guidance for offspring surveillance after maternal gestational trophoblastic disease is limited and argue for standardized neonatal monitoring. They conclude that a multidisciplinary approach can support early detection of infantile complications.",
+    "summary_ja": "母体が転移性絨毛癌である妊娠で、妊娠第3期に出生した児の症例報告と文献的総説。早産児におけるβ-hCGの消失動態を示し、甲状腺機能異常や血球減少、児の絨毛癌の早期発見のための多職種によるサーベイランス体制を提案している。母体の妊娠性絨毛性疾患後の標準化された新生児モニタリングの必要性が強調されている。",
+    "abstract": "INTRODUCTION: The birth of a liveborn infant to a mother affected by choriocarcinoma or other forms of gestational trophoblastic disease (GTD) is rare, and guidance for surveillance is limited. Infantile manifestations may include thyroid dysfunction or choriocarcinoma, which can present with cytopenias and metastatic disease to the liver, lungs, or brain-similar to maternal cases. CASE: We present a case of an infant born in the third trimester to a mother with metastatic choriocarcinoma, including data on neonatal β-hCG elimination kinetics in a preterm infant and a multidisciplinary surveillance framework for disease monitoring in offspring. CONCLUSION: This case highlights the need for standardized neonatal monitoring following maternal GTD and demonstrates a multidisciplinary approach for early detection of infantile complications including choriocarcinoma.",
+    "abstract_ja": "はじめに:絨毛癌やその他の妊娠性絨毛性疾患(GTD)の母親から生児が出生することは稀であり、サーベイランスに関する指針は限られている。乳児期の病態としては、甲状腺機能異常や、血球減少や肝・肺・脳への転移を伴う絨毛癌があり、母体の症例と類似している。\n症例:妊娠第3期に出生した児の症例を報告する。母体は転移性絨毛癌であった。早産児におけるβ-hCGの消失動態に関するデータと、児の疾患モニタリングのための多職種によるサーベイランス体制を示す。\n結論:本症例は、母体のGTD後の新生児モニタリングの標準化の必要性を示し、乳児期の合併症(絨毛癌を含む)の早期発見に向けた多職種アプローチを示している。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "母体の転移性絨毛癌(妊娠性絨毛性疾患)が児に及ぼす影響を主題とした症例報告であり、関連ありと判断。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "ag": "infant",
+      "hi": [
+        "gestational_choriocarcinoma"
+      ],
+      "tr": [
+        "observation"
+      ],
+      "n": 1,
+      "th": [
+        "surveillance"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43090081",
+    "title": "Targeting the Trophoblast in Gestational Trophoblastic Neoplasia: Immune Checkpoint Blockade, ADC Targetability, and the Path Toward Companion Diagnostics.",
+    "title_ja": "妊娠性絨毛性腫瘍における栄養膜の標的化:免疫チェックポイント阻害、ADCの標的適性、コンパニオン診断への道筋",
+    "authors": [
+      "Reccia S",
+      "Cerullo M",
+      "Finestra R",
+      "Saccone G"
+    ],
+    "journal": "Biomolecules",
+    "year": 2026,
+    "pmid": "43090081",
+    "doi": "10.3390/biom16111692",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "This narrative review examines whether molecular targets in gestational trophoblastic neoplasia (GTN) can be therapeutically exploited and whether biomarkers can guide treatment selection. PD-1/PD-L1 blockade has the strongest GTN-specific clinical evidence, with durable responses in some patients. Nectin-4, TROP2, FOLR1, and tissue factor have been studied mainly through antigen expression, and antibody-drug conjugate activity has not been demonstrated in GTN. PD-L1 is not validated for patient selection, while FCGR3A genotype, HLA-G, and osteopontin remain exploratory. The authors propose two descriptive tracks for target evaluation and companion-diagnostic readiness and call for standardized assays and prospective validation.",
+    "summary_ja": "妊娠性絨毛性腫瘍(GTN)の抗体医薬標的を検討した総説。PD-1/PD-L1阻害薬はGTNで最も強い臨床エビデンスを持つ一方、Nectin-4、TROP2、FOLR1などの抗体薬物複合体(ADC)の標的は、GTNでの臨床効果が示されていない。PD-L1や各種バイオマーカーは患者選択にまだ検証されておらず、アッセイの標準化と前向き検証が今後の課題とされている。",
+    "abstract": "Gestational trophoblastic neoplasia (GTN) encompasses tumors that express immune-regulatory and cell-surface molecules of potential interest for antibody-based therapies. However, the evidence supporting these targets varies considerably. Programmed cell death protein 1/programmed death-ligand 1 (PD-1/PD-L1) blockade has the strongest GTN-specific clinical evidence, including durable responses in some patients. By contrast, Nectin-4, trophoblast cell-surface antigen 2 (TROP2), folate receptor alpha (FOLR1), and tissue factor have been studied mainly through antigen-expression assays; clinical activity of antibody-drug conjugates (ADCs) has not been demonstrated in GTN. This narrative review examines two related but distinct questions: whether a target can be therapeutically exploited, and whether a biomarker can reliably guide treatment selection. To organize the evidence, we propose two descriptive, nonvalidated tracks: one covering target expression, therapeutic rationale, and GTN-specific activity, and the other addressing predictive-biomarker validation and companion-diagnostic readiness. PD-L1 has not been validated for patient selection, and FCGR3A genotype and circulating HLA-G and osteopontin remain exploratory. Future priorities are to standardize GTN-specific assays, establish functional evidence for ADC targets, and validate treatment-specific biomarkers prospectively.",
+    "abstract_ja": "妊娠性絨毛性腫瘍(GTN)は、抗体療法の標的となりうる免疫調節分子や細胞表面分子を発現する腫瘍を含む。しかし、これらの標的を支持するエビデンスは大きく異なる。プログラム細胞死蛋白1/プログラム死リガンド1(PD-1/PD-L1)阻害は、一部の患者で持続的な奏効が得られるなど、GTNに特異的な臨床エビデンスが最も強い。一方、Nectin-4、栄養膜細胞表面抗原2(TROP2)、葉酸受容体α(FOLR1)、組織因子は、主に抗原発現解析によってのみ検討されており、GTNにおける抗体薬物複合体(ADC)の臨床活性は示されていない。本総説は、(1)標的が治療的に利用可能か、(2)バイオマーカーが治療選択を確実に導けるか、という関連するが異なる二つの問いを検討する。エビデンスを整理するため、著者らは2つの記述的かつ未検証の枠組みを提案する。一つは標的発現、治療的根拠、GTN特異的な活性を扱うもの、もう一つは予測バイオマーカーの検証とコンパニオン診断の準備性を扱うものである。PD-L1は患者選択のために検証されておらず、FCGR3A遺伝子型、循環HLA-G、オステオポンチンは探索的な段階にとどまっている。今後の優先課題は、GTN特異的なアッセイの標準化、ADC標的に対する機能的エビデンスの確立、そして治療特異的バイオマーカーの前向き検証である。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛性腫瘍(GTN)の治療標的とバイオマーカーを主題とした総説であり、関連ありと判断。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "th": [
+        "chemotherapy",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43091647",
+    "title": "Disease Extent, Histology, and Long-Term Outcomes in Male Germ Cell Tumors: A Retrospective Cohort Study.",
+    "title_ja": "男性胚細胞腫瘍における病期、組織型、長期転帰:後方視的コホート研究",
+    "authors": [
+      "Keskin Uzundere F",
+      "Urakçı Z"
+    ],
+    "journal": "Medicina (Kaunas)",
+    "year": 2026,
+    "pmid": "43091647",
+    "doi": "10.3390/medicina62112249",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This retrospective single-center cohort from southeastern Türkiye analyzed 83 men with testicular or extragonadal germ cell tumors diagnosed from 2007 to 2025. Patients were grouped by stage and histology, and IGCCCG risk was recalculated. In patients with N+ or M1 disease, 5-year overall survival was 82.3% and progression-free survival was 63.1%. Among metastatic nonseminomas, 48.9% were poor risk, and no events occurred in metastatic seminomas. Among N0M0 patients, all four events were in seminoma. Outcomes within recalculated IGCCCG groups were broadly consistent with published series.",
+    "summary_ja": "2007〜2025年にトルコ南東部の単施設で診断された男性83例の後方視的コホート研究。病期・組織型別に解析し、IGCCCG分類を再計算した。N+またはM1症例の5年全生存期間は82.3%、無増悪生存期間は63.1%であった。転移性非セミノーマの48.9%が予後不良群に該当し、転移性セミノーマでは事象は生じなかった。既報と概ね一致する結果であった。",
+    "abstract": "Background and Objectives: Germ cell tumors (GCTs) are highly curable, but outcomes vary by stage, prognostic risk, and delivery of treatment. We describe presentation, treatment, and long-term outcomes in a real-world regional cohort. Materials and Methods: All 83 men diagnosed with a testicular or extragonadal GCT at a single center in southeastern Türkiye between 2007 and 2025 were analyzed retrospectively after re-verification of source records. Patients were grouped by clinical stage and by pathology-reported histology. International Germ Cell Cancer Collaborative Group (IGCCCG) risk was recalculated from primary site, metastatic sites, and pre-chemotherapy markers. Overall survival (OS) and progression-free survival (PFS) were estimated using Kaplan-Meier methods and are reported descriptively. Results: Twenty-five patients had N0M0 disease, 27 had stage II, and 31 had stage III disease; nine had an extragonadal primary. Median follow-up was 84.4 months. In N+ or M1 disease (n = 58), 5-year OS was 82.3% (95% confidence interval [CI], 69.6-90.1) and PFS was 63.1% (95% CI, 48.5-74.6); 5-year OS was 95.7% in stage II and 70.5% in stage III. Twenty-three of 47 metastatic nonseminomas (48.9%) were IGCCCG poor risk; 5-year OS was 100%, 83.3%, and 60.2% in the good-, intermediate-, and poor-risk groups. No event occurred among 11 patients with metastatic seminoma. In N0M0 disease, four events occurred among 25 patients, all in seminoma: two relapses in the two patients managed by surveillance, one relapse after adjuvant carboplatin, and one death from pulmonary thromboembolism. Nine patients received high-dose chemotherapy with autologous transplantation; five were alive at last follow-up. Conclusions: This cohort was characterized by a high proportion of poor-risk metastatic nonseminoma, while outcomes within recalculated IGCCCG groups were broadly in line with published series. Histology-specific differences largely reflected stage, risk distribution, and initial management and should be regarded as descriptive.",
+    "abstract_ja": "背景と目的:胚細胞腫瘍(GCT)は高い治癒率を示すが、転帰は病期、予後リスク、治療の実施状況によって異なる。本研究では、実地臨床の地域コホートにおける臨床像、治療、長期転帰を記述する。\n方法:2007年から2025年にかけて、トルコ南東部の単一施設で精巣または性腺外の胚細胞腫瘍と診断された男性83例を、原資料の再確認後に後方視的に解析した。患者は臨床病期および病理学的に報告された組織型で群分けした。国際胚細胞がん共同グループ(IGCCCG)のリスクを、原発部位、転移部位、化学療法前マーカーから再計算した。全生存期間(OS)と無増悪生存期間(PFS)はKaplan-Meier法で推定し、記述的に報告した。\n結果:N0M0病変は25例、病期IIは27例、病期IIIは31例で、9例が性腺外原発であった。中央追跡期間は84.4か月であった。N+またはM1病変(58例)では、5年OSは82.3%(95%信頼区間[CI] 69.6〜90.1)、PFSは63.1%(95%CI 48.5〜74.6)であった。5年OSは病期IIで95.7%、病期IIIで70.5%であった。転移性非セミノーマ47例のうち23例(48.9%)がIGCCCG予後不良群であった。5年OSは良好、中間、不良群で各々100%、83.3%、60.2%であった。転移性セミノーマの11例では事象は生じなかった。N0M0病変では、25例中4例で事象が生じ、すべてセミノーマであった。再発は、サーベイランスで管理された2例のうち2例、補助的カルボプラチン投与後の1例、そして肺血栓塞栓症による死亡が1例であった。自家移植を伴う大量化学療法を受けた9例のうち、最終追跡時に5例が生存していた。\n結論:本コホートは、予後不良の転移性非セミノーマの割合が高いという特徴があった。再計算したIGCCCG群内の転帰は、概ね既報のシリーズと一致していた。組織型による差は主として病期、リスク分布、初期治療の違いを反映しており、記述的なものとみなすべきである。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣および性腺外胚細胞腫瘍の男性患者を対象とした後方視的コホート研究であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "multiple",
+      "sx": "male",
+      "hi": [
+        "seminoma_germinoma",
+        "nonseminomatous_gct"
+      ],
+      "tr": [
+        "chemotherapy",
+        "observation",
+        "high_dose_chemo_transplant"
+      ],
+      "n": 83,
+      "th": [
+        "chemotherapy",
+        "surveillance",
+        "prognosis"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-43095348",
+    "title": "Aggressive somatic-type malignant transformation in primary mediastinal immature teratoma despite multimodal therapy: a case report.",
+    "title_ja": "多剤併用療法後も進行した原発性縦隔未熟奇形腫の体細胞型悪性転化:症例報告",
+    "authors": [
+      "Yang KY",
+      "Kircher K",
+      "Shimabukuro KA",
+      "Verhoef PA"
+    ],
+    "journal": "Front Oncol",
+    "year": 2026,
+    "pmid": "43095348",
+    "doi": "10.3389/fonc.2026.1954993",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 32-year-old man with a primary anterior mediastinal immature teratoma that recurred two years after VIP chemotherapy and surgery, with somatic-type malignant transformation to high-grade undifferentiated sarcoma. Genomic testing showed BRCA2 and TP53 variants and a PIK3CD alteration, guiding olaparib, which gave modest benefit. Therapy-related myelodysplastic syndrome, hemophagocytic lymphohistiocytosis, and Sweet syndrome complicated the course. Despite surgery, radiation, chemotherapy, immunotherapy, and targeted therapy, the disease progressed. The patient survived about 55 months from diagnosis, which the authors note exceeds published outcomes.",
+    "summary_ja": "32歳男性の原発性縦隔未熟奇形腫症例。VIP療法と外科的切除後、2年後に高悪性度未分化肉腫への体細胞型悪性転化を伴って再発した。ゲノム解析でBRCA2・TP53変異とPIK3CD異常が確認され、オラパリブが投与されたが効果は限定的であった。治療関連骨髄異形成症候群や傍腫瘍症候群を併発し、診断から約55か月の生存後に死亡した。",
+    "abstract": "BACKGROUND: Immature mediastinal teratomas with somatic-type malignant transformation (SMT) represent an exceptionally rare and aggressive subset of extragonadal germ cell tumors (GCT). The development of SMT occurs in a minority of cases, but it is associated with markedly worse outcomes especially when sarcomatous or neuroectodermal elements are present. Due to their rarity, chemo-radiation-resistant nature, and rapid progression, guideline-directed treatment strategies remain limited. CASE PRESENTATION: A 32-year-old male with no prior oncologic history presented with progressive dyspnea, cough, and fever. Imaging revealed a large anterior mediastinal mass, and biopsy confirmed the diagnosis of immature teratoma. The tumor was initially treated with platinum-based chemotherapy (VIP) with multiple surgical resections. The tumor recurred two years later with SMT to a high-grade undifferentiated sarcoma. Genomic testing revealed BRCA2 and TP53 pathogenic variants as well as a PIK3CD alteration. These findings guided subsequent targeted therapy, including olaparib, which achieved modest effect. The treatment course was further complicated by therapy-related myelodysplastic syndrome (t-MDS). Salvage regimens with pembrolizumab and pazopanib were later attempted. In addition, other paraneoplastic syndromes including hemophagocytic lymphohistiocytosis (HLH) and Sweet syndrome further complicated the patient's treatment trajectory. Despite multiple additional interventions including surgery, radiation, chemotherapy, immunotherapy, and targeted therapy, the disease continued to progress. The patient ultimately developed acute on chronic respiratory failure secondary to progressive thoracic malignancy and died following transition to comfort-focused care. CONCLUSION: This case highlights the aggressive nature and therapeutic challenges of rare immature mediastinal teratomas with SMT. Conventional germ cell tumor-directed chemotherapy, radiation and surgical interventions offer limited and often temporary benefit once transformation occurs. Molecular profiling provided valuable guidance for targeted therapy, although clinical benefit remained limited by disease progression and therapy related complications. Unlike prior reports, our case demonstrated a prolonged disease course with approximately 55 months of survival from initial diagnosis which is well beyond published outcomes despite multiple recurrences and paraneoplastic syndromes. This case provides valuable insights into how molecular-guided therapy and vigilant longitudinal care can offer hope in a historically challenging and rare disease.",
+    "abstract_ja": "背景:縦隔の未熟奇形腫で体細胞型悪性転化(SMT)を伴うものは、性腺外胚細胞腫瘍のうち極めて稀で攻撃性の高い一群である。SMTは一部の症例でのみ発生するが、肉腫様または神経外胚葉成分を伴う場合は予後が著しく不良である。稀少性、化学放射線療法抵抗性、急速な進行のため、ガイドラインに基づいた治療戦略は限られている。\n症例提示:既往歴のない32歳男性が、進行性の呼吸困難、咳嗽、発熱で受診した。画像検査で前縦隔に大きな腫瘤を認め、生検で未熟奇形腫と診断された。当初は白金製剤を用いた化学療法(VIP療法)と複数回の外科的切除で治療された。2年後、腫瘍は高悪性度未分化肉腫へのSMTを伴って再発した。ゲノム検査でBRCA2およびTP53の病原性変異とPIK3CD異常が認められた。これらの所見からオラパリブを含む分子標的療法が選択され、効果は限定的であった。治療経過は治療関連骨髄異形成症候群(t-MDS)により複雑化した。サルベージ療法としてペムブロリズマブとパゾパニブが後に試みられた。また、血球貪食性リンパ組織球症(HLH)やSweet症候群などの傍腫瘍症候群も治療経過を複雑にした。外科手術、放射線療法、化学療法、免疫療法、分子標的療法など多くの追加治療を行ったにもかかわらず、病勢は進行し続けた。患者は進行性の胸部悪性腫瘍による慢性呼吸不全の急性増悪を来し、緩和ケアへ移行後に死亡した。\n結論:本症例は、稀な縦隔未熟奇形腫の攻撃性と治療上の困難さを示している。悪性転化が起きると、従来の胚細胞腫瘍に対する化学療法、放射線療法、外科的介入は、限定的かつしばしば一時的な効果しか得られない。分子プロファイリングは分子標的療法の有用な指針となったが、病勢進行や治療関連合併症により臨床的な利益は限定的であった。既報と異なり、本症例では複数回の再発と傍腫瘍症候群があったにもかかわらず、診断から約55か月の生存期間が得られ、既報の転帰を大きく上回った。本症例は、分子指標に基づく治療と慎重な長期経過観察が、歴史的に困難とされてきた稀少疾患において希望をもたらしうることを示している。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "縦隔未熟奇形腫が体細胞型悪性転化を経た性腺外胚細胞腫瘍の症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "mediastinum",
+      "sx": "male",
+      "ag": "adult",
+      "hi": [
+        "immature_teratoma",
+        "teratoma_with_malignant_transformation"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy",
+        "radiotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "chemotherapy",
+        "radiotherapy",
+        "surgery",
+        "pathology_molecular",
+        "prognosis"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43095421",
+    "title": "Struma Ovarii: Histopathological Mimics, Immunohistochemical Clues, and Diagnostic Pitfalls.",
+    "title_ja": "卵巣甲状腺腫:組織学的類似病変、免疫組織化学的手がかり、診断上の落とし穴",
+    "authors": [
+      "Yadav A",
+      "Yadaw M"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43095421",
+    "doi": "10.7759/cureus.118601",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "This narrative review addresses struma ovarii, a monodermal teratoma composed mainly of thyroid tissue that accounts for about 1% of ovarian tumors. Its variable histology can mimic surface epithelial, sex cord-stromal, neuroendocrine, and metastatic tumors. The review organizes these mimics by histological pattern and summarizes immunohistochemical discriminators, including thyroglobulin, TTF-1, PAX8, inhibin, SF-1, and FOXL2. It also discusses pitfalls such as benign versus malignant struma, highly differentiated follicular carcinoma of ovarian origin, and frozen-section errors. Finally, it proposes a stepwise diagnostic algorithm with a reporting checklist.",
+    "summary_ja": "卵巣甲状腺腫は、主に甲状腺組織からなる単一胚葉性奇形腫で、卵巣腫瘍の約1%を占める。組織像が多様で、上皮性腫瘍や転移性腫瘍と類似しうる。本総説は類似病変を組織パターン別に整理し、サイログロブリン、TTF-1、PAX8などの免疫染色による鑑別法と診断の落とし穴を解説している。診断アルゴリズムと報告用チェックリストも提示されている。",
+    "abstract": "Struma ovarii is defined as a monodermal teratoma comprising chiefly thyroid tissue and accounts for approximately 1% of all ovarian tumors. Its histology is highly variable. Cystic, microfollicular, trabecular, oxyphilic, clear-cell, and solid patterns can closely imitate surface epithelial, sex cord-stromal, neuroendocrine, and metastatic tumors, and most misdiagnoses stem from failure to consider struma rather than from its rarity. The reverse is also important: proliferative but benign struma is commonly overdiagnosed as carcinoma, while highly differentiated follicular carcinoma of ovarian origin (HDFCO), a histologically bland struma, is underrecognized, although it tends to spread beyond the ovary. This narrative review organizes the mimics of struma ovarii by histological pattern and summarizes the morphological and immunohistochemical discriminators that resolve them, including thyroglobulin, thyroid transcription factor-1 (TTF-1), paired box gene 8 (PAX8), inhibin, steroidogenic factor-1 (SF-1), forkhead box L2 (FOXL2), and neuroendocrine markers. It also touches upon the principal diagnostic pitfalls: benign struma versus malignant struma, HDFCO, and the so-called peritoneal strumosis, strumal carcinoid, and metastatic cervical thyroid carcinoma, along with frozen-section errors. It summarizes recent molecular data on struma-derived carcinomas, such as B-Raf proto-oncogene, serine/threonine kinase (BRAF), rat sarcoma virus (RAS), and telomerase reverse transcriptase (TERT) promoter alterations, with emphasis on their exploratory nature. A stepwise diagnostic algorithm and a reporting checklist are also proposed.",
+    "abstract_ja": "卵巣甲状腺腫は、主に甲状腺組織からなる単一胚葉性奇形腫と定義され、卵巣腫瘍の約1%を占める。その組織像は非常に多様である。嚢胞性、微小濾胞性、索状、好酸性、明細胞性、充実性のパターンは、上皮性表面腫瘍、性索間質性腫瘍、神経内分泌腫瘍、転移性腫瘍に酷似しうる。多くの誤診は、甲状腺腫という可能性を考慮しなかったことに起因しており、その稀少性によるものではない。逆に、増殖性だが良性の甲状腺組織はしばしば癌と過剰診断される一方、卵巣由来の高分化濾胞癌(HDFCO)は組織学的に一見穏やかな甲状腺腫であるが、卵巣外へ広がりやすく、認識されにくい。本総説は、卵巣甲状腺腫の類似病変を組織パターン別に整理し、サイログロブリン、甲状腺転写因子-1(TTF-1)、PAX8、インヒビン、ステロイド合成因子-1(SF-1)、フォークヘッドボックスL2(FOXL2)、神経内分泌マーカーなど、これらの類似病変を鑑別する形態学的・免疫組織化学的指標を要約している。また、良性と悪性の甲状腺腫の鑑別、HDFCO、いわゆる腹膜甲状腺腫症、甲状腺腫由来カルチノイド、転移性頸部甲状腺癌、凍結切片の誤りといった主要な診断上の落とし穴についても触れている。甲状腺腫由来癌におけるBRAF、RAS、TERTプロモーター変異など最近の分子生物学的データも、探索的なものである点を強調して要約している。さらに、段階的な診断アルゴリズムと報告用チェックリストを提案している。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣甲状腺腫(単一胚葉性奇形腫)の診断上の鑑別を主題とした総説であり、関連ありと判断。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "th": [
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43095460",
+    "title": "Mature Cystic Teratoma of the Thyroid in an 11-Year-Old Child: A Case Report.",
+    "title_ja": "11歳小児の甲状腺成熟嚢胞性奇形腫:症例報告",
+    "authors": [
+      "Altawash O",
+      "Zanki M",
+      "Alshammari M"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43095460",
+    "doi": "10.7759/cureus.118612",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes an 11-year-old boy with a slowly enlarging anterior neck mass. Ultrasonography, MRI, and CT showed a large cystic, fatty, and calcified lesion inseparable from the right thyroid lobe. After right thyroid lobectomy, histopathology showed mature derivatives of all three germ layers without immature elements or malignancy, confirming a mature cystic teratoma of the thyroid. The patient recovered uneventfully, with no recurrence and normal thyroid function at three months. The authors emphasize integrating imaging, cytology, operative findings, and histopathology to distinguish this lesion from thyroglossal duct cyst and dermoid cyst.",
+    "summary_ja": "11歳男児の前頸部腫瘤症例。超音波検査、MRI、CTで甲状腺右葉と分けられない嚢胞・脂肪・石灰化を含む病変が確認された。右葉切除術後の病理組織学的検査で、三胚葉由来の成熟組織のみからなる甲状腺成熟嚢胞性奇形腫と診断された。術後3か月で再発はなく甲状腺機能も正常であった。画像・細胞診・病理所見の統合的評価が重要と強調されている。",
+    "abstract": "Mature thyroid teratomas are rare, particularly beyond the neonatal period, and may resemble more common congenital anterior neck lesions. An 11-year-old boy presented with a five-year history of a slowly enlarging anterior neck mass associated with exertional dyspnea. The mass moved with swallowing. Ultrasonography demonstrated a large cystic midline and paramedian lesion with internal echoes and a category 4 nodule in the right thyroid lobe according to the American College of Radiology Thyroid Imaging, Reporting, and Data System (TI-RADS). Fine-needle aspiration cytology of the nodule showed benign lymphoid tissue, and aspiration of the mass showed anucleate squames only, without follicular cells. Magnetic resonance imaging and computed tomography revealed a 42 x 65 x 63 mm heterogeneous lesion containing cystic, fatty, soft-tissue, and calcific components, inseparable from the inferior right thyroid lobe and displacing the trachea to the left without local invasion. The patient underwent right thyroid lobectomy. Histopathological examination identified mature derivatives of all three germ layers without immature elements, atypia, or malignancy, confirming a mature cystic teratoma. Recovery was uncomplicated. At three months, the patient was asymptomatic with an intact voice, showed no clinical evidence of recurrence, and postoperative thyroid function was normal. This case emphasizes the value of correlating imaging, cytology, operative findings, and histopathology when a pediatric neck mass has overlapping thyroglossal duct cyst, dermoid cyst, and teratomatous features.",
+    "abstract_ja": "はじめに:成熟甲状腺奇形腫は稀であり、特に新生児期以降では稀である。一般的な先天性前頸部病変と類似することがある。\n症例:11歳男児が、5年間にわたりゆっくり増大する前頸部腫瘤と運動時呼吸困難で受診した。腫瘤は嚥下に伴って動いた。超音波検査で、内部エコーを伴う大きな嚢胞性の正中・傍正中病変と、米国放射線学会の甲状腺画像報告・データシステム(TI-RADS)でカテゴリー4の結節が右甲状腺葉に認められた。結節の穿刺細胞診では良性リンパ組織、腫瘤の穿刺では無核の扁平上皮のみで濾胞細胞は認めなかった。磁気共鳴画像法(MRI)およびコンピュータ断層撮影(CT)では、嚢胞、脂肪、軟部組織、石灰化成分を含む42×65×63mmの不均一な病変が確認され、右甲状腺下葉と分離できず、気管を左方へ圧排していたが局所浸潤はなかった。患者は右甲状腺葉切除術を受けた。病理組織学的検査で、未熟成分、異型、悪性所見を伴わない三胚葉すべての成熟組織が確認され、成熟嚢胞性奇形腫と診断された。術後経過は良好であった。3か月時点で無症状、声質は保たれ、再発の臨床的証拠はなく、術後の甲状腺機能は正常であった。\n結論:小児の頸部腫瘤が甲状腺舌骨管嚢胞、類皮嚢腫、奇形腫様所見と重なる場合には、画像、細胞診、術中所見、病理組織学的検査を相関させて評価することの重要性を本症例は示している。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "甲状腺に発生した成熟嚢胞性奇形腫(性腺外奇形腫)の症例報告であり、奇形腫が主題である。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "male",
+      "ag": "child",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43100626",
+    "title": "Case Report: Circulating tumor DNA-confirmed complete response in a marker-negative primary mediastinal seminoma with a rare KIT D820V mutation.",
+    "title_ja": "マーカー陰性の原発性縦隔セミノーマにおいて循環腫瘍DNAで完全奏効を確認した1例(稀なKIT D820V変異を伴う)",
+    "authors": [
+      "Abdikarim L",
+      "Illei PB",
+      "Hashmi O",
+      "Yunus F"
+    ],
+    "journal": "Front Oncol",
+    "year": 2026,
+    "pmid": "43100626",
+    "doi": "10.3389/fonc.2026.1955115",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 52-year-old man with a 12.38 cm anterior mediastinal seminoma that was negative for AFP and β-hCG. Tumor analysis revealed a pathogenic KIT p.D820V activating mutation together with a rare AKT1 p.W80R variant, suggesting dual PI3K/AKT pathway activation not previously reported in germ cell tumors. After BEP chemotherapy, PET-CT showed complete response, and circulating tumor DNA became undetectable, confirming molecular response. Structural modeling predicted constitutive kinase activation sensitive to type I tyrosine kinase inhibitors, which may guide targeted therapy at relapse.",
+    "summary_ja": "52歳男性の12.38cm前縦隔セミノーマ症例。AFP・β-hCGは陰性であった。腫瘍にはKIT p.D820V変異とAKT1 p.W80R変異が共存しており、胚細胞腫瘍では初めての報告とされる。BEP療法後にPET-CTで完全奏効が確認され、循環腫瘍DNAも検出不能となった。再発時の分子標的治療への示唆が述べられている。",
+    "abstract": "KIT is the most frequently mutated oncogene in seminoma, and the mutational spectrum in mediastinal seminomas differs from testicular cases. AKT1 point mutations, common in breast, gynecological, and colorectal cancers, are unreported in germ cell tumors. We describe a 52-year-old male with a 12.38 cm anterior mediastinal seminoma (OCT3/4+, CD117+) harboring a pathogenic KIT p.D820V activation loop mutation and a co-occurring AKT1 p.W80R pleckstrin homology variant, representing dual-level PI3K/AKT pathway activation not previously described in a germ cell tumor. Complete response after BEP chemotherapy was confirmed by PET-CT and clearance of circulating tumor DNA (1335.6 to undetectable mean tumor molecules/mL), confirming molecular response in a marker-negative (AFP/β-hCG) extragonadal seminoma. Structural modeling predicts p.D820V confers constitutive kinase activation with sensitivity to type I tyrosine kinase inhibitors. The co-occurrence of upstream KIT and downstream AKT1 mutations has implications for targeted therapy at relapse.",
+    "abstract_ja": "KITは精上皮腫で最も高頻度に変異が見られる癌遺伝子であり、縦隔セミノーマの変異スペクトラムは精巣症例と異なる。AKT1の点突然変異は乳癌、婦人科癌、大腸癌で一般的だが、胚細胞腫瘍での報告はない。我々は、52歳男性の12.38cm前縦隔セミノーマ(OCT3/4陽性、CD117陽性)の症例を報告する。本症例では、病原性のあるKIT p.D820V活性化ループ変異と、同時に存在するAKT1 p.W80R pleckstrinホモロジードメイン変異が確認された。これは胚細胞腫瘍では報告されていない、二段階のPI3K/AKT経路活性化を示す。BEP療法後のPET-CTで完全奏効が確認され、循環腫瘍DNA(平均腫瘍分子数/mL、1335.6から検出不能へ)の消失により分子レベルの奏効が確認された。この腫瘍は腫瘍マーカー(AFP/β-hCG)陰性の性腺外セミノーマであった。構造モデリングにより、p.D820Vは構成的なキナーゼ活性化をもたらし、I型チロシンキナーゼ阻害薬に感受性があると予測された。上流のKIT変異と下流のAKT1変異の共存は、再発時の分子標的治療に示唆を与える。",
+    "added_at": "2026-11-30",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "原発性縦隔セミノーマ(性腺外胚細胞腫瘍)の症例報告であり、対象疾患が主題である。",
+    "relevance_reviewed_at": "2026-11-30T06:33:04+00:00",
+    "attrs": {
+      "si": "mediastinum",
+      "sx": "male",
+      "ag": "adult",
+      "hi": [
+        "seminoma_germinoma"
+      ],
+      "tr": [
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "chemotherapy",
+        "diagnosis_imaging",
+        "pathology_molecular"
+      ]
+    }
   }
 ]
