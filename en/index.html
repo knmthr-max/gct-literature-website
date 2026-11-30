@@ -50,6 +50,18 @@
         <div id="jif-filters" class="tag-filters" aria-label="Filter by IF"></div>
       </div>
       <p class="jif-note">* For the most recent year, the IF of that year is not yet published, so the previous year's IF is used as a provisional value. It is replaced with the confirmed value once published.</p>
+      <div class="controls-row range-row">
+        <span class="filters-label">Year:</span>
+        <input type="number" id="year-from" class="range-input" min="1900" max="2100" placeholder="from" aria-label="Year (from)">
+        <span>–</span>
+        <input type="number" id="year-to" class="range-input" min="1900" max="2100" placeholder="to" aria-label="Year (to)">
+        <span class="filters-label range-gap">Sample size:</span>
+        <input type="number" id="n-min" class="range-input" min="1" placeholder="from" aria-label="Sample size (from)">
+        <span>–</span>
+        <input type="number" id="n-max" class="range-input" min="1" placeholder="to" aria-label="Sample size (to)">
+        <button id="range-clear" class="clear-link" type="button">Clear ranges</button>
+      </div>
+      <p class="range-note">Sample size is a reference value read from the abstract of clinical papers. Papers without a known sample size are excluded when you set a sample-size range.</p>
       <div id="attr-open-row" class="attr-open-row" hidden><button id="attr-open" class="attr-open" type="button">Filters<span id="attr-badge"></span></button></div>
       <p id="result-count" class="result-count" role="status"></p>
       <div id="export-row" class="export-row" hidden>

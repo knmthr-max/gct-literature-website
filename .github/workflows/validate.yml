@@ -53,3 +53,5 @@ jobs:
         run: npm run check:split
       - name: Export of the results (CSV / RIS)
         run: npm run check:export
+      - name: Evidence map and URL carry-over (keyword, year range, sample-size range)
+        run: npm run check:map

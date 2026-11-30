@@ -6,7 +6,7 @@ const $ = (id) => document.getElementById(id);
 const fmt = (n) => n.toLocaleString("ja-JP");
 const url = new URL(location.href);
 const DEFAULT_X = "design", DEFAULT_Y = "th";
-const state = { x: DEFAULT_X, y: DEFAULT_Y, scale: "log", papers: [], scope: null, scopeSearch: "" };
+const state = { x: DEFAULT_X, y: DEFAULT_Y, scale: "log", papers: [], scope: null, scopeSearch: "", hitIds: null, searchNote: false };
 
 // 絞り込み(kubun / design / f_*)だけを取り出す。軸と色の指定(x, y, scale)は含めない
 function scopeSearchFrom(search) {
@@ -33,9 +33,39 @@ function writeUrl() {
   $("back-link").href = `index.html${state.scopeSearch}`;
 }
 
+// 検索語(q)のヒットした論文のID。文献一覧(assets/app.js)と同じ検索(Pagefind)を使う。1文字の日本語と、Pagefind を読めなかったときは、
+// 一覧の核(題名・雑誌・タグ)での部分一致にする(一覧は要約・著者も見るので、まれに差が出る)
+async function searchIds(query, papers) {
+  const lib = await import("./search-lib.js");
+  const allIds = papers.map((p) => p.id);
+  const substringIds = async (text) => {
+    const needle = text.toLowerCase();
+    return new Set(papers.filter((p) => [p.title, p.title_ja, p.journal, ...(p.tags || [])].filter(Boolean).join(" ").toLowerCase().includes(needle)).map((p) => p.id));
+  };
+  try {
+    const [pagefind, idmap] = await Promise.all([
+      lib.loadPagefind(new URL("pagefind/pagefind.js", document.baseURI).href),
+      fetch(new URL("search/idmap.json", document.baseURI)).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }),
+    ]);
+    const lookup = async (sub) => {
+      const found = await lib.searchWord(pagefind, sub);
+      if (found === null) return substringIds(sub.text);
+      return new Set(found.results.map((r) => idmap[r.id]).filter(Boolean));
+    };
+    return await lib.evaluateQuery(query, lookup, allIds);
+  } catch (error) {
+    console.error(error);
+    state.searchNote = true;
+    return lib.evaluateQuery(query, async (sub) => substringIds(sub.text), allIds);
+  }
+}
+
 function renderScope(shown) {
   const s = state.scope;
   const chips = [];
+  if (s.query) chips.push(`検索語: ${s.query}`);
+  if (s.year.from !== null || s.year.to !== null) chips.push(`発行年: ${s.year.from ?? ""}–${s.year.to ?? ""}`);
+  if (s.n.min !== null || s.n.max !== null) chips.push(`例数: ${s.n.min ?? ""}–${s.n.max ?? ""}`);
   if (s.kubun !== "all") chips.push(`区分: ${s.kubun === "clinical" ? "臨床" : "基礎"}`);
   if (s.designs.size) chips.push(`研究デザイン: ${[...s.designs].join("・")}`);
   for (const f of FACETS) {
@@ -49,7 +79,7 @@ function renderScope(shown) {
 
 function render() {
   writeUrl();
-  const papers = state.papers.filter((p) => inScope(p, state.scope));
+  const papers = state.papers.filter((p) => inScope(p, state.scope, state.hitIds));
   renderScope(papers.length);
   const xv = variable(state.x), yv = variable(state.y);
   const m = buildMatrix(papers, state.x, state.y);
@@ -80,7 +110,7 @@ function render() {
   if (m.unknownY || m.unknownX) notes.push(`不明(抄録に書かれていない・属性なし)で集計に入らない論文: ${xv.label}が不明 ${fmt(m.unknownX)}件、${yv.label}が不明 ${fmt(m.unknownY)}件(重なりあり)。`);
   if (xv.multi || yv.multi) notes.push(`${[xv, yv].filter((v) => v.multi).map((v) => `「${v.label}」`).join("と")}は、1つの論文が複数の値を持つため、該当するすべてのセルに数えています。セルの合計は論文数より多くなります。`);
   if ([xv, yv].some((v) => v.key !== "design" && v.key !== "year")) notes.push("属性(臨床テーマ・組織型・部位など)は、臨床の論文にだけ付けています。基礎・トランスレーショナルの論文は、属性の軸では集計に入りません。");
-  if (!xv.filterKey || !yv.filterKey) notes.push("発行年・例数の軸を選んでいる間は、セルから文献一覧への絞り込みはできません(一覧に、この絞り込みがまだ無いため)。");
+  if (state.searchNote) notes.push("検索語の検索データを読み込めなかったため、題名・雑誌・タグの範囲で検索しています。");
   $("map-notes").innerHTML = notes.map((n) => `<li>${n}</li>`).join("");
 }
 
@@ -113,6 +143,10 @@ async function init() {
     $("error-message").hidden = false;
     $("scope-text").textContent = "データを読み込めませんでした。";
     return;
+  }
+  if (state.scope.query) {
+    $("scope-text").textContent = "検索語で絞り込み中…";
+    state.hitIds = await searchIds(state.scope.query, state.papers);
   }
   render();
 }
