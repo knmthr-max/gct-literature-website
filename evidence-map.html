@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>エビデンスマップ | GCT文献データベース</title>
+  <meta name="description" content="2つの軸を選んで、論文の件数をヒートマップで見る(研究の多い領域と少ない領域)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/evidence-map.css">
+</head>
+<body data-lang="ja">
+  <header class="site-header">
+    <div class="container wide">
+      <h1 id="site-title">エビデンスマップ</h1>
+      <p class="site-description">2つの軸を選んで、論文の件数をヒートマップで見ます。研究が多い領域と、少ない領域が分かります。</p>
+    </div>
+  </header>
+
+  <main class="container wide">
+    <p class="map-back"><a id="back-link" href="index.html">← 文献一覧に戻る</a></p>
+
+    <section class="map-scope" aria-label="集計の対象">
+      <p id="scope-text" class="scope-text" role="status">読み込み中…</p>
+      <p id="scope-chips" class="scope-chips"></p>
+    </section>
+
+    <section class="map-controls" aria-label="軸の選択">
+      <label>縦軸(行)<select id="y-axis"></select></label>
+      <button id="swap" class="export-btn" type="button" title="縦軸と横軸を入れ替える">⇄ 入れ替え</button>
+      <label>横軸(列)<select id="x-axis"></select></label>
+      <fieldset class="scale-switch"><legend>色の付け方</legend>
+        <label><input type="radio" name="scale" value="log" checked>対数(既定)</label>
+        <label><input type="radio" name="scale" value="linear">線形</label>
+      </fieldset>
+    </section>
+
+    <section class="map-body">
+      <div id="map-wrap" class="map-wrap" aria-live="polite"></div>
+      <div id="legend" class="legend" hidden>
+        <span>少ない</span><span id="legend-bar" class="legend-bar"></span><span>多い</span>
+        <span id="legend-max" class="legend-max"></span>
+      </div>
+      <ul id="map-notes" class="map-notes"></ul>
+    </section>
+
+    <p class="map-disclaimer">※ これは、研究デザインや属性ごとの<strong>論文の件数の分布</strong>です。研究の質や、エビデンスの確実性を評価したものではありません。属性は AI が抄録から抽出した参考情報で、抄録に書かれていない論文は「不明」として集計から除いています。</p>
+    <p id="error-message" class="empty-message" hidden>データの読み込みに失敗しました。時間をおいて再度お試しください。</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container wide"><p>GCT文献データベース — <a href="index.html">文献一覧</a></p></div>
+  </footer>
+  <script type="module" src="assets/evidence-map.js"></script>
+</body>
+</html>
