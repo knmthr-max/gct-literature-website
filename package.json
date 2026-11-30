@@ -10,7 +10,8 @@
     "check:filter": "node scripts/check_design_filter.mjs",
     "check:attr": "node scripts/check_attr_filter.mjs",
     "check:split": "node scripts/check_split_load.mjs",
-    "check:export": "node scripts/check_export.mjs"
+    "check:export": "node scripts/check_export.mjs",
+    "check:map": "node scripts/check_evidence_map.mjs"
   },
   "dependencies": {
     "pagefind": "1.5.2"
