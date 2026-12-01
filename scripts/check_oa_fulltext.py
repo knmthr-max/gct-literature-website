@@ -9,7 +9,7 @@
              JSONL に追記する(再開可能。取得済みの PMID は飛ばす)。抄録などの本文は保存しない
     summary  取得結果を、研究デザイン別・年代別に集計して表示する。--targets-out を付けると、OA全文が
              無い論文を優先順(研究デザイン→新しい順)に並べた TSV を書く(EndNote 用の対象リストの元)
-    endnote  OA全文が無い論文を、EndNote に取り込める RIS 形式で書き出す(優先順、--chunk 件ごとに1ファイル)。
+    endnote  OA全文が無い論文を、EndNote に取り込める RIS 形式で書き出す(優先順、--chunk 件(既定250)ごとに1ファイル)。
              書き出した PMID は <ris-dir>/exported.tsv に記録し、次回からは未出力の分(新しく追加された文献)だけを
              書く。Europe PMC の結果がまだ無い PMID は書かない(先に fetch すること)
 
@@ -17,7 +17,7 @@
     python3 scripts/check_oa_fulltext.py summary --papers data/papers --out <data>/processed/fulltext/oa_status.jsonl \\
         [--targets-out <data>/processed/fulltext/endnote_targets.tsv]
     python3 scripts/check_oa_fulltext.py endnote --papers data/papers --out <data>/processed/fulltext/oa_status.jsonl \\
-        --ris-dir <data>/processed/fulltext/endnote [--chunk 500] [--date YYYY-MM-DD]
+        --ris-dir <data>/processed/fulltext/endnote [--chunk 250] [--date YYYY-MM-DD]
 
 分類(1論文に1つ):
   oa_subset       Europe PMC/PMC の OAサブセット(ライセンス明示。公式APIで全文XMLを機械取得できる)
@@ -303,7 +303,7 @@ def main(argv=None):
     e.add_argument("--papers", required=True)
     e.add_argument("--out", required=True)
     e.add_argument("--ris-dir", required=True)
-    e.add_argument("--chunk", type=int, default=500, help="1ファイルあたりの件数(EndNote の Find Full Text を少しずつ回すため)")
+    e.add_argument("--chunk", type=int, default=250, help="1ファイルあたりの件数(EndNote の1回の取り込み上限が250件のため)")
     e.add_argument("--date", help="ファイル名に使う日付(既定: 今日)")
     e.set_defaults(func=cmd_endnote)
     args = ap.parse_args(argv)
