@@ -67,6 +67,7 @@ def shard_stats(path):
         "published": scalar(conn, "SELECT COUNT(*) FROM papers WHERE published_to_site = 1"),
         "published_excluded": scalar(
             conn, "SELECT COUNT(*) FROM papers WHERE published_to_site = 1 AND relevance_status = 'excluded'"),
+        "cns_review": scalar(conn, "SELECT COUNT(*) FROM papers WHERE human_review_status = 'cns_review'"),
         "rejected": scalar(conn, "SELECT COUNT(*) FROM papers WHERE human_review_status = 'rejected'"),
         "needs_edit": scalar(conn, "SELECT COUNT(*) FROM papers WHERE human_review_status = 'needs_edit'"),
         "jif_status": Counter(), "jif_tier": Counter(),
@@ -141,7 +142,7 @@ def render(data_dir):
     jif_tier = Counter()
     for s in shards:
         for key in ("total", "pending", "kept", "needs_review", "excluded", "kept_untranslated",
-                    "review_ready", "published", "published_excluded", "rejected", "needs_edit"):
+                    "review_ready", "published", "published_excluded", "cns_review", "rejected", "needs_edit"):
             total[key] += s[key]
         jif_status.update(s["jif_status"])
         jif_tier.update(s["jif_tier"])
@@ -164,6 +165,7 @@ def render(data_dir):
         f"| 公開前レビュー待ち(和訳完了・未公開) | {total['review_ready']:,} |",
         f"| 公開済み(うち、公開後に除外したもの {total['published_excluded']:,}) | {total['published']:,} |",
         f"| サイトに掲載中(公開済み − 除外) | {total['published'] - total['published_excluded']:,} |",
+        f"| 原発部位=中枢神経の確認待ち(公開から外し中) | {total['cns_review']:,} |",
         f"| レビューで却下 / 要修正 | {total['rejected']:,} / {total['needs_edit']:,} |",
         "",
         "## シャード(年代)別",
