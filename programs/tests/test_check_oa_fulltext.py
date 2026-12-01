@@ -90,6 +90,48 @@ class CheckOaFulltextTests(unittest.TestCase):
             self.assertEqual([r[1] for r in rows], ["2", "3", "4"])
             self.assertEqual([r[5] for r in rows], ["no_free", "free_not_oa", "not_found"])
 
+    def test_ris_author(self):
+        self.assertEqual(self.oa.ris_author("DeCamp MM"), "DeCamp, MM")
+        self.assertEqual(self.oa.ris_author("van der Berg JA"), "van der Berg, JA")
+        self.assertEqual(self.oa.ris_author("Children's Oncology Group"), "Children's Oncology Group")
+        self.assertEqual(self.oa.ris_author("Whitmore WF Jr"), "Whitmore, WF, Jr")
+        self.assertEqual(self.oa.ris_author("Shih IeM"), "Shih, IeM")
+        self.assertEqual(self.oa.ris_author("Study Team"), "Study Team")
+        self.assertIsNone(self.oa.ris_author("et al."))
+
+    def test_endnote_export_is_incremental(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            papers_path = self.make_papers(root)
+            out = root / "oa_status.jsonl"
+            recs = [self.oa.compact(epmc("1", oa="Y", in_pmc="Y")), self.oa.compact(epmc("2", codes=("S",))),
+                    self.oa.compact(epmc("3", in_pmc="Y"))]  # 4 は Europe PMC 未確認
+            out.write_text("".join(json.dumps(r) + "\n" for r in recs), encoding="utf-8")
+            ris_dir = root / "endnote"
+            run = lambda d: self.oa.main(["endnote", "--papers", str(papers_path), "--out", str(out),  # noqa: E731
+                                          "--ris-dir", str(ris_dir), "--chunk", "1", "--date", d])
+            with redirect_stdout(io.StringIO()):
+                run("2026-12-01")
+            files = sorted(p.name for p in ris_dir.glob("*.ris"))
+            self.assertEqual(files, ["endnote_2026-12-01_01.ris", "endnote_2026-12-01_02.ris"])
+            ris = (ris_dir / files[0]).read_bytes().decode("utf-8")
+            self.assertTrue(ris.startswith("TY  - JOUR\r\n"))
+            self.assertIn("AN  - 2\r\n", ris)
+            self.assertIn("UR  - https://pubmed.ncbi.nlm.nih.gov/2/\r\n", ris)
+            self.assertIn("LB  - 2026-12-01_01\r\n", ris)
+            self.assertTrue(ris.endswith("ER  - \r\n"))
+            self.assertIn("AN  - 3\r\n", (ris_dir / files[1]).read_bytes().decode("utf-8"))
+            # 2回目: 新しく確認された 4 だけを書く(OAサブセットの 1 は書かない)。新規が無ければ何も作らない
+            with out.open("a", encoding="utf-8") as fh:
+                fh.write(json.dumps({"pmid": "4", "not_found": True}) + "\n")
+            with redirect_stdout(io.StringIO()):
+                run("2026-12-08")
+                run("2026-12-15")
+            later = sorted(p.name for p in ris_dir.glob("*.ris") if "12-01" not in p.name)
+            self.assertEqual(later, ["endnote_2026-12-08_01.ris"])
+            manifest = (ris_dir / "exported.tsv").read_text(encoding="utf-8").splitlines()
+            self.assertEqual([r.split("\t")[0] for r in manifest[1:]], ["2", "3", "4"])
+
 
 if __name__ == "__main__":
     unittest.main()

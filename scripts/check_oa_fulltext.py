@@ -9,10 +9,15 @@
              JSONL に追記する(再開可能。取得済みの PMID は飛ばす)。抄録などの本文は保存しない
     summary  取得結果を、研究デザイン別・年代別に集計して表示する。--targets-out を付けると、OA全文が
              無い論文を優先順(研究デザイン→新しい順)に並べた TSV を書く(EndNote 用の対象リストの元)
+    endnote  OA全文が無い論文を、EndNote に取り込める RIS 形式で書き出す(優先順、--chunk 件ごとに1ファイル)。
+             書き出した PMID は <ris-dir>/exported.tsv に記録し、次回からは未出力の分(新しく追加された文献)だけを
+             書く。Europe PMC の結果がまだ無い PMID は書かない(先に fetch すること)
 
     python3 scripts/check_oa_fulltext.py fetch   --papers data/papers --out <data>/processed/fulltext/oa_status.jsonl
     python3 scripts/check_oa_fulltext.py summary --papers data/papers --out <data>/processed/fulltext/oa_status.jsonl \\
         [--targets-out <data>/processed/fulltext/endnote_targets.tsv]
+    python3 scripts/check_oa_fulltext.py endnote --papers data/papers --out <data>/processed/fulltext/oa_status.jsonl \\
+        --ris-dir <data>/processed/fulltext/endnote [--chunk 500] [--date YYYY-MM-DD]
 
 分類(1論文に1つ):
   oa_subset       Europe PMC/PMC の OAサブセット(ライセンス明示。公式APIで全文XMLを機械取得できる)
@@ -25,6 +30,7 @@ import argparse
 import collections
 import json
 import pathlib
+import re
 import sys
 import time
 import urllib.parse
@@ -209,6 +215,77 @@ def cmd_summary(args):
         print(f"\nOA全文の無い {len(targets)} 件を {out} に書いた")
 
 
+INITIALS = re.compile(r"^[A-Z](?:[a-z]?[A-Z])*$")  # "MM", "IeM" など PubMed の名前の頭文字
+SUFFIXES = {"Jr", "Sr", "2nd", "3rd", "II", "III", "IV"}
+
+
+def ris_author(name):
+    """"Babalola O" → "Babalola, O"、"Whitmore WF Jr" → "Whitmore, WF, Jr"(EndNote が姓・名を分けられるように)。
+    団体名などはそのまま。"et al." は None(書かない)。"""
+    parts = name.strip().split()
+    if not parts or name.strip().lower().rstrip(".") == "et al":
+        return None
+    suffix = parts.pop() if len(parts) >= 3 and parts[-1] in SUFFIXES else ""
+    if len(parts) >= 2 and len(parts[-1]) <= 4 and INITIALS.match(parts[-1]):
+        return " ".join(parts[:-1]) + ", " + parts[-1] + (", " + suffix if suffix else "")
+    return name.strip()
+
+
+def ris_record(paper, rec, label, rank):
+    pmid = str(paper["pmid"])
+    lines = [("TY", "JOUR"), ("TI", paper.get("title") or "")]
+    lines += [("AU", au) for au in map(ris_author, paper.get("authors") or []) if au]
+    lines += [("T2", paper.get("journal") or ""), ("PY", str(paper.get("year") or "")),
+              ("DO", paper.get("doi") or rec.get("doi") or ""), ("AN", pmid), ("DB", "PubMed"),
+              ("UR", f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"), ("LB", label)]
+    if design_of(paper):
+        lines.append(("KW", design_of(paper)))
+    lines.append(("N1", f"GCT全文収集 {label} #{rank} / {classify(rec)}"))
+    lines.append(("ER", ""))
+    return "".join(f"{tag}  - {val}\r\n" for tag, val in lines if val or tag == "ER")
+
+
+def load_exported(path):
+    if not path.is_file():
+        return set()
+    rows = path.read_text(encoding="utf-8").splitlines()[1:]
+    return {r.split("\t")[0] for r in rows if r.strip()}
+
+
+def cmd_endnote(args):
+    papers = visible_papers(papers_store.load(args.papers))
+    status = load_status(args.out)
+    ris_dir = pathlib.Path(args.ris_dir)
+    manifest = ris_dir / "exported.tsv"
+    exported = load_exported(manifest)
+    targets = sorted((p for p in papers if str(p["pmid"]) in status and str(p["pmid"]) not in exported
+                      and classify(status[str(p["pmid"])]) != "oa_subset"), key=priority_key)
+    unfetched = sum(1 for p in papers if str(p["pmid"]) not in status)
+    if unfetched:
+        print(f"注意: Europe PMC 未確認の {unfetched} 件は書き出していない(fetch を実行すること)")
+    if not targets:
+        print("新しく書き出す文献はありません")
+        return
+    ris_dir.mkdir(parents=True, exist_ok=True)
+    date = args.date or time.strftime("%Y-%m-%d")
+    new_manifest = not manifest.is_file()
+    with manifest.open("a", encoding="utf-8") as man:
+        if new_manifest:
+            man.write("pmid\tfile\texported_on\tdesign\tcategory\n")
+        for n, i in enumerate(range(0, len(targets), args.chunk), 1):
+            chunk = targets[i:i + args.chunk]
+            label = f"{date}_{n:02d}"
+            name = f"endnote_{label}.ris"
+            with (ris_dir / name).open("w", encoding="utf-8", newline="") as fh:
+                for rank, p in enumerate(chunk, 1):
+                    fh.write(ris_record(p, status[str(p["pmid"])], label, rank))
+            for p in chunk:
+                man.write("\t".join([str(p["pmid"]), name, date, design_of(p),
+                                      classify(status[str(p["pmid"])])]) + "\n")
+            print(f"  {name}: {len(chunk)} 件")
+    print(f"{len(targets)} 件を RIS に書き出した({ris_dir})")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -222,6 +299,13 @@ def main(argv=None):
     s.add_argument("--out", required=True)
     s.add_argument("--targets-out")
     s.set_defaults(func=cmd_summary)
+    e = sub.add_parser("endnote")
+    e.add_argument("--papers", required=True)
+    e.add_argument("--out", required=True)
+    e.add_argument("--ris-dir", required=True)
+    e.add_argument("--chunk", type=int, default=500, help="1ファイルあたりの件数(EndNote の Find Full Text を少しずつ回すため)")
+    e.add_argument("--date", help="ファイル名に使う日付(既定: 今日)")
+    e.set_defaults(func=cmd_endnote)
     args = ap.parse_args(argv)
     args.func(args)
 
