@@ -10,6 +10,7 @@
 | 3 | 状況レポート | `<data>/portal/STATUS.md` が、DB を更新するコミットのたびに、自動で更新される | **自動** |
 | 4 | AI の判定・和訳 | `process_batch.py`(関連性の判定、日英の要約、題名と抄録の和訳。用語集に従う) | Claude のセッション(許可が要る) |
 | 5 | 研究デザイン・属性・CNS | `classify_design.py` → `retag_categories.py`、`extract_attributes.py` / `extract_case_attributes.py` → `sync_site_attributes.py`、`screen_cns_gct.py`(手順: `attributes_and_screening.md`)。`needs_review` の人の確認は、`screen_by_criteria.py` と `apply_status_decisions.py` | Claude のセッション(許可が要る) |
+| 5b | **原発部位=中枢神経の確認** | `review_cns_site.py list --hold` で、抽出した原発部位が中枢神経の未公開の論文を一覧にし、公開から外す。あなたが「人の判断」列に 掲載 / 除外 を書き、`review_cns_site.py apply` で反映する(詳細: attributes_and_screening.md) | Claude のセッション(AI は使わない) + あなたの確認 |
 | 6 | 公開前レビュー | Actions「3 公開前レビュー作成」(または `bulk_publish_decisions.py`) | あなた(ボタン) |
 | 7 | 公開反映 | Actions「4 公開反映」が、このリポジトリへの PR を作る | あなた(ボタン) |
 | 8 | 公開 | PR の `validate` が緑なのを確認して、マージ。`deploy.yml` が、検索データを作って公開する | マージはあなた。公開は**自動** |

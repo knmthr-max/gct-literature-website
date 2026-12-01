@@ -63,6 +63,7 @@ class PortalScriptTests(unittest.TestCase):
         self.assertIn("| 公開前レビュー待ち(和訳完了・未公開) | 2 |", text)
         self.assertIn("| 公開済み(うち、公開後に除外したもの 0) | 0 |", text)
         self.assertIn("| サイトに掲載中(公開済み − 除外) | 0 |", text)
+        self.assertIn("| 原発部位=中枢神経の確認待ち(公開から外し中) | 0 |", text)
 
     def test_status_splits_published_into_listed_and_excluded_after_publishing(self):
         with tempfile.TemporaryDirectory() as temp:

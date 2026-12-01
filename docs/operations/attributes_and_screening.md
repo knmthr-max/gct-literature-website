@@ -29,6 +29,23 @@
 - `python3 scripts/screen_cns_gct.py apply --db-dir <data>/master --out ... --backup <data>/processed/scope_screen/cns_gct_backup_<日付>.jsonl --site-papers data/papers [--apply]` — `cns_primary` だけを `excluded` にする(元の状態はバックアップ)。`mixed`・`uncertain` は触らず、掲載のまま。
 - 新しく判定する論文には、判定ラベル `cns_gct` が付くため、通常は再実行不要。方針と記録: `docs/decisions/2026-10-08_cns_gct_excluded_but_retained.md`、`<data>/processed/scope_screen/README.md`。
 
+## 原発部位が中枢神経の論文の、公開前の確認(2026-12 追加)
+AI の CNS 判定(上の節)を通っても、属性の「原発部位」が中枢神経の論文は、公開前に人が確認する。(背景: 2026-11、掲載のまま公開されていた 62 件を、一覧で確認して除外した。)
+属性の抽出・サイトへの反映と同じ段階(公開前レビューの前)で行う。AI は使わない。
+```bash
+# 1. 一覧を出し、確認が終わるまで公開から外す(--hold)。--case は sync_site_attributes.py と同じファイルを、同じ順に渡す
+python3 scripts/review_cns_site.py list --db-dir <data>/master --attributes <data>/processed/attributes_v2 \
+    --case <data>/processed/case_attributes/full.jsonl ... --out <data>/processed/relevance_review/cns_site_review_<日付>.tsv --hold
+# 2. TSV の「人の判断(掲載/除外)」列に、掲載 か 除外 を書く(空欄は、保留のまま公開されない)
+# 3. 反映(まずドライラン、--apply で書く)
+python3 scripts/review_cns_site.py apply --db-dir <data>/master --decisions <上のTSV> \
+    --backup <data>/processed/relevance_review/status_backup_<日付>_cns_site.jsonl [--apply]
+```
+- 対象: 未公開・対象外でない(kept / needs_review)で、抽出した原発部位が中枢神経の論文。
+- `--hold` を付けると、`human_review_status = 'cns_review'` になる。`bulk_publish_decisions.py` と、公開前レビューの書き出しは、この列が空の論文だけを対象にするので、自動で公開から外れる。状況レポートに「原発部位=中枢神経の確認待ち」の件数が出る。
+- 除外 → 対象外(データは残る。元の状態はバックアップに保存)。掲載 → 公開の対象に戻り、「原発部位=中枢神経の確認済み」の印が付く(次回から一覧に出ない)。
+- 方針上は残す類型(他部位の GCT の脳転移、精巣と頭蓋内の同時発生、抗 NMDA 受容体脳炎など)は、確認のうえ「掲載」にできる。
+
 ## 和訳の用語
 - 正本は `<data>/reference/terminology/terminology_ja.md`。標準の訳と「避ける訳」を登録する(英語の語が出る論文の翻訳指示に自動で入る)。
 - 点検: `python3 scripts/check_terminology.py --db-dir <data>/master --out <data>/processed/terminology/check.tsv`
