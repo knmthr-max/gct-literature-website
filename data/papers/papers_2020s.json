@@ -220843,5 +220843,667 @@
         "pathology_molecular"
       ]
     }
+  },
+  {
+    "id": "pmid-40254919",
+    "title": "Semen quality in patients with testicular cancer is associated with age and with greatly elevated levels of beta human chorionic gonadotropin.",
+    "title_ja": "精巣がん患者の精液所見は年齢およびβ-hCGの著明高値と関連する",
+    "authors": [
+      "Dieckmann KP",
+      "Hochmuth-Tisch J",
+      "Salzbrunn A",
+      "Matthies C",
+      "von Kopylow K",
+      "Godlewska M",
+      "Wülfing C",
+      "Pichlmeier U",
+      "Soave A",
+      "Ruf CG"
+    ],
+    "journal": "Andrology",
+    "year": 2027,
+    "pmid": "40254919",
+    "doi": "10.1111/andr.70046",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "In this retrospective study of 163 consecutive testicular germ cell tumor patients, pre-orchiectomy ejaculate volume, total sperm count and progressive motility were analyzed against clinical factors. Patients over 40 had lower ejaculate volume and motility than those under 30. Greatly elevated beta-hCG was associated with markedly lower sperm counts (22 vs 75–80 million), and elevated FSH indicated low counts. Histology, tumor size and AFP were not associated. Other factors, such as testicular dysgenesis, likely explain poor semen quality in most patients.",
+    "summary_ja": "精巣胚細胞腫瘍患者163例の精巣摘除術前の精液所見と臨床因子の関連を後方視的に解析した研究。40歳超では30歳未満より精液量と前進運動率が低く、β-hCG著明高値例では総精子数が著しく少なかった（2,200万対7,500万〜8,000万）。FSH高値も精子数低下を示した。組織型、腫瘍径、AFPは関連しなかった。多くの患者では精巣形成不全症候群など他の要因の関与が考えられる。",
+    "abstract": "BACKGROUND: Poor semen quality is a well-known feature in patients with testicular germ cell tumours (GCTs) at the time of diagnosis but the underlying biological reasons are incompletely understood. OBJECTIVES: This study aimed to identify GCT-specific clinical factors that are involved with poor semen quality in GCT patients. MATERIALS AND METHODS: Pre-orchiectomy ejaculate volume (EV), total sperm count (TSC), and proportion of progressive motility (PPM) were retrospectively analysed in 163 consecutive GCT patients. Their possible associations with the following clinical factors were evaluated: patients age, GCT histology, clinical stages, tumour size, serum levels of tumour markers and of follicle stimulating hormone (FSH) and luteinizing hormone (LH). Statistical methods involved comparisons of various stratified subgroups of clinical characteristics by employing multivariable statistical analyses. RESULTS: Patients > 40 years had significantly inferior results than patients < 30 years with respect to median EV (2 mL vs. 3.1 mL) and median PPM (25% vs. 40%). The median TSC was 75-80 million in mildly elevated levels of beta human chorionic gonadotropin (bHCG) opposed to only 22 million in greatly elevated levels. Elevated FSH indicated low sperm counts. GCT histology, tumour-size, and elevations of alpha fetoprotein levels were not associated with semen quality. The effect of clinical staging remained equivocal due to small numbers. DISCUSSION AND CONCLUSION: Greatly elevated bHCG levels and age > 40 years are significantly associated with poor semen quality in GCT patients. The inverse association of age with semen quality is a novel finding in GCT patients that mirrors the physiological decline of male reproductive function with age but that still needs confirmation. As these two features are present in only a small proportion of patients, other factors such as the postulated testicular dysgenesis syndrome may be involved in the pathogenesis of poor semen quality in the majority of GCT patients.",
+    "abstract_ja": "背景：精液所見の不良は、診断時の精巣胚細胞腫瘍（GCT）患者でよく知られた特徴であるが、その生物学的な理由は十分に解明されていない。目的：GCT患者の精液所見不良に関与するGCT特有の臨床因子を明らかにすること。材料と方法：連続したGCT患者163例を対象に、精巣摘除術前の精液量（EV）、総精子数（TSC）、前進運動精子の割合（PPM）を後方視的に解析した。患者年齢、GCTの組織型、臨床病期、腫瘍径、腫瘍マーカーならびに卵胞刺激ホルモン（FSH）および黄体形成ホルモン（LH）の血清値との関連を評価した。統計学的手法として、臨床的特徴で層別化したさまざまなサブグループ間の比較を多変量解析により行った。結果：40歳超の患者は30歳未満の患者と比べ、精液量中央値（2 mL対3.1 mL）および前進運動率中央値（25%対40%）が有意に劣っていた。総精子数中央値は、β-hCGが軽度上昇の群では7,500万〜8,000万であったのに対し、著明高値の群ではわずか2,200万であった。FSH高値は精子数低値を示唆した。GCTの組織型、腫瘍径、αフェトプロテイン値の上昇は精液所見と関連しなかった。臨床病期の影響は症例数が少なく判然としなかった。考察と結論：β-hCGの著明高値と40歳超の年齢は、GCT患者の精液所見不良と有意に関連する。GCT患者における年齢と精液所見の逆相関は新しい知見であり、加齢に伴う男性生殖機能の生理的低下を反映しているが、さらなる確認が必要である。これら2つの特徴を有する患者はごく一部であるため、大多数のGCT患者における精液所見不良の病因には、想定されている精巣形成不全症候群など他の因子が関与している可能性がある。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍患者の診断時精液所見と臨床因子の関連を解析した研究であり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "hi": [
+        "gct_nos"
+      ],
+      "n": 163,
+      "th": [
+        "fertility"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-41486674",
+    "title": "The Testicular Cancer Consortium (TECAC): Filling Knowledge Gaps in the Genetic Etiology of Testicular Germ Cell Tumors.",
+    "title_ja": "精巣がんコンソーシアム（TECAC）：精巣胚細胞腫瘍の遺伝的病因における知識の空白を埋める",
+    "authors": [
+      "Kanetsky PA",
+      "Almstrup K",
+      "Cherlin S",
+      "Cortessis VK",
+      "Ferlin A",
+      "Gietema JA",
+      "González-Neira A",
+      "Grotmol T",
+      "Hamilton RJ",
+      "Haugen TB",
+      "Kiemeney LA",
+      "Kim J",
+      "Krausz C",
+      "Lessel D",
+      "Lothe RA",
+      "Nead KT",
+      "Nsengimana J",
+      "Poynter JN",
+      "Rajpert-DeMeyts E",
+      "Richiardi L",
+      "Schwartz SM",
+      "Skotheim RI",
+      "Stewart DR",
+      "Turnbull C",
+      "Wiklund F",
+      "Zheng T",
+      "Nathanson KL",
+      "McGlynn KA"
+    ],
+    "journal": "Andrology",
+    "year": 2027,
+    "pmid": "41486674",
+    "doi": "10.1111/andr.70168",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "This article describes the Testicular Cancer Consortium (TECAC), founded in 2012 with over 25 centers in Europe and North America to study genetic susceptibility to testicular germ cell tumors. TECAC has established governance, data and sample transfer processes, and assembled SNP-array data on over 13,500 cases, whole-exome sequencing on over 4,500 and low-pass whole-genome sequencing on over 2,700, plus harmonized phenotypic data. Fifteen publications have resulted, revealing roles of genes in germ cell development, sex determination, chromosomal segregation and transcription.",
+    "summary_ja": "精巣胚細胞腫瘍の遺伝的感受性を研究するため2012年に設立され、欧州・北米の25超の施設が参加する精巣がんコンソーシアム（TECAC）の概要報告。症例1万3,500例超のSNPアレイ、4,500例超の全エクソーム、2,700例超の低深度全ゲノムのデータを集積し、15本の論文を生み出した。胚細胞の発生、性決定、染色体分配などに関わる遺伝子の役割が明らかになったとし、参加を呼びかけている。",
+    "abstract": "BACKGROUND: The Testicular Cancer Consortium (TECAC) was established in 2012 and is comprised of researchers from over 25 centers in Europe and North America. TECAC's overarching goal is to investigate the genetic susceptibility of testicular germ cell tumors (TGCT) to better understand their biology, impact prevention strategies, and inform treatment decisions. OBJECTIVES: To provide an overview of TECAC genetic and phenotypic holdings. MATERIALS AND METHODS: TECAC has composed by-laws describing the consortium structure and governance, codified the processes for manuscript development and data transfer, and developed guidance for the transfer of biological samples and access to data. RESULTS: TECAC has assembled a vast amount of genetic information on males with TGCT-including SNP-array data on over 13,500 cases, whole-exome sequencing data on over 4500 cases, and low-pass whole-genome sequence data on over 2700 cases. Genetic information on males without TGCT (controls) is derived from studies designed to assess risk factors for TGCT and from publicly available resources. When available, corresponding phenotypic information is collected and harmonized. Fifteen publications have resulted from genetic and phenotypic information curated by TECAC. DISCUSSION: The sharing of genetic and phenotypic data by TECAC centers to inform large studies of TGCT susceptibility has led to novel insights into the genetic architecture of this cancer, including the roles of genes involved in male germ cell development, sex determination, chromosomal segregation, and RNA transcription. These findings would not have been achievable by individual centers or smaller collaborative efforts. CONCLUSION: We invite investigators from any discipline who have access to collections of germline DNA, somatic cell DNA, or genomic information on males with TGCT to consider joining TECAC to further strengthen our efforts to reduce the global burden of TGCT.",
+    "abstract_ja": "背景：精巣がんコンソーシアム（TECAC）は2012年に設立され、欧州および北米の25を超える施設の研究者で構成されている。TECACの包括的な目標は、精巣胚細胞腫瘍（TGCT）の遺伝的感受性を調べ、その生物学の理解を深め、予防戦略に役立て、治療方針の決定に情報を提供することである。目的：TECACが保有する遺伝情報および表現型情報の概要を示すこと。材料と方法：TECACは、コンソーシアムの構造と運営を定めた規約を作成し、論文作成とデータ移転の手順を成文化し、生体試料の移転とデータへのアクセスに関する指針を策定した。結果：TECACは、TGCT男性に関する膨大な遺伝情報を集積しており、その内訳は13,500例を超えるSNPアレイデータ、4,500例を超える全エクソームシーケンスデータ、2,700例を超える低深度全ゲノムシーケンスデータである。TGCTを有しない男性（対照）の遺伝情報は、TGCTの危険因子を評価するために計画された研究および公開資源から得ている。利用可能な場合には、対応する表現型情報を収集し、統一化している。TECACが整備した遺伝情報および表現型情報から、これまでに15本の論文が発表されている。考察：TECAC参加施設による遺伝情報と表現型情報の共有は、TGCT感受性に関する大規模研究を可能にし、男性胚細胞の発生、性決定、染色体分配、RNA転写に関わる遺伝子の役割を含め、このがんの遺伝的構造について新たな知見をもたらした。これらの知見は、個々の施設や小規模な共同研究では得られなかったものである。結論：TGCT男性の生殖細胞系列DNA、体細胞DNA、またはゲノム情報のコレクションを有するあらゆる分野の研究者に、TGCTの世界的負担を軽減する取り組みを強化するため、TECACへの参加を検討するよう呼びかける。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍の遺伝的素因を研究する国際コンソーシアムTECACの概要を扱っており、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "th": [
+        "epidemiology",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-41574394",
+    "title": "Recent Advances in Understanding the Biological Role of microRNA-371a-3p in Testicular Germ Cell Tumors.",
+    "title_ja": "精巣胚細胞腫瘍におけるマイクロRNA-371a-3pの生物学的役割の理解に関する最近の進歩",
+    "authors": [
+      "Klemke M",
+      "Belge G",
+      "Dieckmann KP"
+    ],
+    "journal": "Andrology",
+    "year": 2027,
+    "pmid": "41574394",
+    "doi": "10.1111/andr.70181",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "This narrative mini-review summarizes five recent studies suggesting that miR-371a-3p, already an excellent diagnostic biomarker for testicular germ cell tumors, also has biological roles: release via extracellular vesicles, intercellular communication with the tumor microenvironment, homology with the murine miR-290–295 cluster supporting the gPAK mouse model, contribution to cisplatin resistance with antagomir inhibition as a potential therapy, and possible feto-maternal signaling. It aims to bridge clinical and experimental research.",
+    "summary_ja": "精巣胚細胞腫瘍の優れた診断マーカーであるmiR-371a-3pについて、生物学的役割を示した最近の5研究を紹介するナラティブ・ミニレビュー。細胞外小胞による放出、腫瘍微小環境との細胞間情報伝達、マウスmiR-290〜295クラスターとの相同性（gPAKマウスモデルの妥当性）、シスプラチン耐性への関与とアンタゴミルによる治療の可能性、妊婦血清での検出を取り上げている。",
+    "abstract": "Testicular germ cell tumors (TGCTs) are the most common malignancies in young men. The clinical management largely relies on classical serum tumor markers. However, these markers offer limited sensitivity and specificity, underscoring the need for more reliable biomarkers. In recent years, members of the miR-371∼373 microRNA (miR) cluster, particularly miR-371a-3p, have emerged as superior alternatives, showing excellent diagnostic performance in various clinical settings. While most of the research efforts regarding miR-371∼373 have focused on its clinical utility, recent studies suggest that miR-371a-3p is more than just a diagnostic marker. In this narrative mini-review, we highlight five recent studies all of which provide novel insights into its broader biological roles. The key issues are as follows: (1) the release of miR-371a-3p from cancer cells is accomplished via extracellular vesicles; (2) the miRNA plays an important role in intercellular communication between tumor cells and the tumor microenvironment. (3) There are strong analogies between the human miR-371∼373 cluster and the murine miR-290∼295 cluster, which support the relevance of the gPAK mouse model for preclinical research. (4) miR-371a-3p contributes to cisplatin resistance in TGCTs, and antagomir-based inhibition of this miRNA might be an emerging potential therapeutic strategy. (5) The detection of miR-371a-3p in serum of pregnant women suggests a functional role in feto-maternal signaling. This concise review aims to bridge the gap between clinical and experimental research, positioning miR-371a-3p as both a superior biomarker and a pivotal molecule in TGCT biology with potential therapeutic implications.",
+    "abstract_ja": "精巣胚細胞腫瘍（TGCT）は若年男性で最も多い悪性腫瘍である。臨床管理は従来の血清腫瘍マーカーに大きく依存しているが、これらのマーカーの感度・特異度は限られており、より信頼性の高いバイオマーカーが必要とされている。近年、miR-371〜373マイクロRNA（miR）クラスターの構成分子、とくにmiR-371a-3pが、さまざまな臨床状況で優れた診断能を示す有力な代替マーカーとして注目されている。miR-371〜373に関する研究の多くは臨床的有用性に焦点を当ててきたが、最近の研究は、miR-371a-3pが単なる診断マーカー以上のものであることを示唆している。本ナラティブ・ミニレビューでは、その広範な生物学的役割について新たな知見をもたらした最近の5つの研究を取り上げる。要点は次のとおりである。(1) がん細胞からのmiR-371a-3pの放出は細胞外小胞を介して行われる。(2) このmiRNAは腫瘍細胞と腫瘍微小環境との細胞間情報伝達に重要な役割を果たす。(3) ヒトmiR-371〜373クラスターとマウスmiR-290〜295クラスターには強い類似性があり、前臨床研究におけるgPAKマウスモデルの妥当性を支持する。(4) miR-371a-3pはTGCTのシスプラチン耐性に寄与しており、アンタゴミルによるこのmiRNAの阻害は新たな治療戦略となる可能性がある。(5) 妊婦の血清中でmiR-371a-3pが検出されることは、胎児・母体間のシグナル伝達における機能的役割を示唆する。本簡潔レビューは臨床研究と実験研究の橋渡しを目指し、miR-371a-3pを優れたバイオマーカーであると同時に、治療的意義をもちうるTGCT生物学の中心的分子として位置づける。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍におけるmiR-371a-3pの生物学的役割を扱う総説であり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43129540",
+    "title": "Intraoperative Ultrasonography for the Identification of Late Relapse of Germ Cell Tumor: A Report of Two Cases.",
+    "title_ja": "胚細胞腫瘍の晩期再発の同定における術中超音波検査：2症例の報告",
+    "authors": [
+      "Ueda T",
+      "Taga H",
+      "Yagi Y",
+      "Fujihara A",
+      "Okumi M",
+      "Ukimura O"
+    ],
+    "journal": "IJU Case Rep",
+    "year": 2027,
+    "pmid": "43129540",
+    "doi": "10.1002/iju5.70323",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "Two cases illustrate intraoperative ultrasonography (IOUS) for locating recurrent retroperitoneal germ cell tumors in scarred reoperative fields. A 47-year-old man with a 3-cm mass 9 years after poor-risk nonseminomatous GCT had an impalpable lesion localized by IOUS and completely resected (mature teratoma). A 39-year-old man undergoing a third retroperitoneal operation for an AFP-positive node had a 22 × 13 mm lesion identified in an irradiated field and resected (embryonal carcinoma). IOUS may be a simple, repeatable adjunct.",
+    "summary_ja": "晩期再発や化学療法抵抗性の後腹膜胚細胞腫瘍では完全切除が重要だが、瘢痕のため病変の同定が難しい。予後不良群の非セミノーマ性胚細胞腫瘍治療9年後に再発した47歳男性と、AFP陽性リンパ節に対し3回目の後腹膜手術を受けた39歳男性で、術中超音波検査により触知困難な病変を同定し完全切除した（成熟奇形腫、胎児性癌）。",
+    "abstract": "INTRODUCTION: Complete resection is important for late-relapsing or chemorefractory retroperitoneal germ cell tumors (GCTs), but scar tissue after previous treatment can make lesions difficult to identify intraoperatively. CASE PRESENTATION: A 47-year-old man developed a 3-cm retroperitoneal mass 9 years after treatment for a poor-risk non-seminomatous GCT. Intraoperative ultrasonography (IOUS) identified the impalpable lesion, allowing complete resection of a mature teratoma. A 39-year-old man underwent a third retroperitoneal operation for an AFP-positive node beside the superior mesenteric artery. IOUS identified the 22 × 13 mm lesion in a scarred, irradiated field, and embryonal carcinoma was completely resected. CONCLUSION: IOUS may be a simple and repeatable adjunct for identifying recurrent retroperitoneal GCTs in difficult reoperative fields.",
+    "abstract_ja": "はじめに：晩期再発または化学療法抵抗性の後腹膜胚細胞腫瘍（GCT）では完全切除が重要であるが、前治療後の瘢痕組織により術中に病変を同定することが難しい場合がある。症例提示：47歳男性は、予後不良群の非セミノーマ性GCTの治療から9年後に3 cmの後腹膜腫瘤を生じた。術中超音波検査（IOUS）により触知不能な病変を同定でき、成熟奇形腫を完全切除した。39歳男性は、上腸間膜動脈近傍のAFP陽性リンパ節に対して3回目の後腹膜手術を受けた。瘢痕化し放射線照射を受けた術野においてIOUSで22 × 13 mmの病変を同定し、胎児性癌を完全切除した。結論：IOUSは、困難な再手術野において再発後腹膜GCTを同定するための簡便で反復可能な補助手段となりうる。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "晩期再発・化学療法抵抗性の後腹膜胚細胞腫瘍の切除における術中超音波検査を扱う症例報告であり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "retroperitoneum",
+      "sx": "male",
+      "ag": "adult",
+      "ig": "poor",
+      "hi": [
+        "nonseminomatous_gct",
+        "mature_teratoma",
+        "embryonal_carcinoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 2,
+      "th": [
+        "surgery",
+        "diagnosis_imaging"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43141247",
+    "title": "Inferior vena cava invasion by metastatic nonseminomatous germ cell tumor: A case report.",
+    "title_ja": "転移性非セミノーマ性胚細胞腫瘍による下大静脈浸潤：症例報告",
+    "authors": [
+      "Cardoso LL",
+      "Ferruccio AA",
+      "de Salles LC",
+      "Neto WA",
+      "da Silva DBG",
+      "Matheus WE"
+    ],
+    "journal": "Urol Case Rep",
+    "year": 2027,
+    "pmid": "43141247",
+    "doi": "10.1016/j.eucr.2026.103677",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 31-year-old man with a testicular nonseminomatous germ cell tumor whose post-chemotherapy residual retroperitoneal mass invaded the inferior vena cava, with tumor thrombus extending close to the right atrium. He underwent retroperitoneal lymph node dissection, left nephrectomy and partial IVC resection. The authors emphasize aggressive surgical management of post-chemotherapy residual disease with vascular involvement and the technical complexity of such operations.",
+    "summary_ja": "化学療法後の後腹膜残存腫瘍が下大静脈に浸潤し、右心房近くまで腫瘍栓が進展した精巣原発非セミノーマ性胚細胞腫瘍の31歳男性例。後腹膜リンパ節郭清、左腎摘除、下大静脈部分切除を行った。血管浸潤を伴う化学療法後残存病変に対する積極的な外科的管理の重要性と、手術の技術的難しさを示した報告である。",
+    "abstract": "Invasion of the inferior vena cava (IVC) by retroperitoneal metastasis from testicular germ cell tumors is a rare and challenging condition. We report the case of a 31-year-old man with a nonseminomatous germ cell tumor and a post-chemotherapy residual retroperitoneal mass associated with an intracaval tumor thrombus extending close to the right atrium. The patient underwent retroperitoneal lymph node dissection, left nephrectomy, and partial resection of the IVC. This case highlights the importance of aggressive surgical management in patients with testicular neoplasms presenting with post-chemotherapy residual disease and vascular involvement, as well as the technical complexity of such procedures.",
+    "abstract_ja": "精巣胚細胞腫瘍の後腹膜転移による下大静脈（IVC）浸潤はまれで、治療が難しい病態である。化学療法後に後腹膜残存腫瘍を認め、右心房近くまで進展する下大静脈内腫瘍栓を伴った非セミノーマ性胚細胞腫瘍の31歳男性の症例を報告する。患者は後腹膜リンパ節郭清、左腎摘除術、および下大静脈部分切除術を受けた。本症例は、化学療法後の残存病変と血管浸潤を呈する精巣腫瘍患者における積極的な外科的管理の重要性と、こうした手術の技術的な複雑さを示している。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣原発の非セミノーマ性胚細胞腫瘍の後腹膜転移による下大静脈浸潤を扱う症例報告であり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "ag": "adult",
+      "hi": [
+        "nonseminomatous_gct"
+      ],
+      "tr": [
+        "chemotherapy",
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43105601",
+    "title": "Checkpoint refractoriness in testicular germ cell tumors: immune-privileged origins, spatial T-cell dysfunction, and histotype-specific evasion programs.",
+    "title_ja": "精巣胚細胞腫瘍におけるチェックポイント阻害抵抗性：免疫特権に由来する起源、空間的T細胞機能不全、組織型特異的な免疫回避プログラム",
+    "authors": [
+      "Wang H",
+      "Long T",
+      "Liu T",
+      "Li M"
+    ],
+    "journal": "Front Immunol",
+    "year": 2026,
+    "pmid": "43105601",
+    "doi": "10.3389/fimmu.2026.1990507",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "Testicular germ cell tumors, especially seminomas, often have abundant immune infiltrates and checkpoint molecule expression, yet immune checkpoint inhibitors have shown limited activity in unselected, heavily pretreated patients. This review argues that the blood-testis barrier cannot explain escape at metastatic sites and that histotype-specific antigen presentation, tumor-proximal T-cell dysfunction and myeloid or regulatory niches may uncouple recognition from effector activity. It proposes a testable model and calls for paired longitudinal profiling and biomarker-enriched trials, noting most evidence comes from primary orchiectomy tissue.",
+    "summary_ja": "精巣胚細胞腫瘍、とくにセミノーマは免疫細胞浸潤やチェックポイント分子の発現が豊富だが、免疫チェックポイント阻害薬の効果は限られている。本総説は、血液精巣関門では転移巣での免疫回避を説明できず、組織型ごとの抗原提示の違い、腫瘍近傍のT細胞機能不全、骨髄系・制御性細胞のニッチが関与するとして検証可能なモデルを提案し、縦断的解析やバイオマーカーで選択した試験を求めている。",
+    "abstract": "Testicular germ cell tumors (TGCTs), especially seminomas, often contain abundant immune infiltrates and express checkpoint-associated molecules. Yet immune checkpoint inhibitors have shown limited activity in unselected cohorts of heavily pretreated germ cell tumors. Immune infiltration alone therefore does not indicate that antitumor immunity can be restored therapeutically. Although TGCTs arise in an immune-privileged organ, the blood-testis barrier cannot account for immune escape at extratesticular metastatic sites. Histotype-specific antigen-presentation differences, tumor-proximal T-cell dysfunction, and regional myeloid or regulatory niches suggest that immune recognition, spatial contact, and effector activity may become uncoupled. We propose a testable model that links checkpoint benefit to retained tumor recognition and reversible local inhibition. Non-canonical checkpoints, including CD24-mediated restriction of macrophage clearance, extend this model as hypotheses requiring TGCT-specific validation. Most available evidence concerns primary orchiectomy tissue rather than post-platinum metastases. Paired longitudinal profiling, component-specific functional experiments, and biomarker-enriched trials should clarify which barriers are therapeutically reversible.",
+    "abstract_ja": "精巣胚細胞腫瘍（TGCT）、とくにセミノーマは、豊富な免疫細胞浸潤を含み、チェックポイント関連分子を発現していることが多い。しかし、免疫チェックポイント阻害薬は、選択されていない、前治療歴の多い胚細胞腫瘍の集団では限られた効果しか示していない。したがって、免疫細胞浸潤だけでは、抗腫瘍免疫を治療的に回復できることを意味しない。TGCTは免疫特権臓器に発生するが、血液精巣関門では精巣外の転移部位における免疫回避を説明できない。組織型特異的な抗原提示の違い、腫瘍近傍のT細胞機能不全、局所的な骨髄系または制御性のニッチは、免疫認識、空間的接触、エフェクター活性が切り離されうることを示唆する。われわれは、チェックポイント阻害の有効性を、保たれた腫瘍認識と可逆的な局所抑制とに結びつける検証可能なモデルを提案する。CD24を介したマクロファージによる除去の抑制を含む非古典的チェックポイントは、TGCTに特異的な検証を要する仮説としてこのモデルを拡張する。利用可能なエビデンスの大半は、白金製剤治療後の転移巣ではなく、初回の精巣摘除術の組織に関するものである。対となる検体の縦断的プロファイリング、構成成分ごとの機能実験、バイオマーカーで患者を選択した試験により、どの障壁が治療的に可逆的であるかを明らかにすべきである。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍における免疫チェックポイント阻害薬への抵抗性の機序を論じる総説であり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "th": [
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43107385",
+    "title": "Giant Type II Sacrococcygeal Teratoma in a Neonate: A Case Report.",
+    "title_ja": "新生児における巨大なII型仙尾部奇形腫：症例報告",
+    "authors": [
+      "Ech-Chebab M",
+      "Kheir S",
+      "Ayyad A",
+      "Messaoudi S",
+      "Amrani R"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43107385",
+    "doi": "10.7759/cureus.118784",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A female neonate born at 35 weeks had a giant sacrococcygeal mass involving both gluteal regions. MRI showed a cystic and solid mass extending into the pelvis, consistent with Altman type II. Surgical excision was performed in the neonatal period, and histopathology showed a high-grade immature teratoma with close margins. The postoperative course was favorable. The authors emphasize early diagnosis, accurate imaging, complete excision and the prognostic role of histopathology.",
+    "summary_ja": "在胎35週で出生した女児の、両殿部に及ぶ巨大な仙尾部腫瘤。MRIで骨盤内に進展する嚢胞・充実性腫瘤を認め、Altman分類II型と判断し、新生児期に切除した。病理組織学的検査で高悪性度の未熟奇形腫と診断され、切除断端は近接していた。術後経過は良好であった。早期診断、正確な画像評価、完全切除、および予後判定における病理の役割を強調している。",
+    "abstract": "Sacrococcygeal teratomas (SCTs) represent the most frequent congenital tumors in the neonate, and their clinical presentation depends on their size and anatomic extension. Large tumors can present significant diagnostic and therapeutic challenges. We report the case of a female neonate born at 35 weeks of gestation, admitted on day 1 of life for a giant sacrococcygeal mass. Clinical examination revealed a voluminous lesion in both gluteal regions. Magnetic resonance imaging (MRI) demonstrated a large mass with both cystic and solid components, extending into the pelvic cavity, consistent with a type II sacrococcygeal tumor according to the Altman classification. Surgical excision was performed in the neonatal period. Histopathological examination confirmed a high-grade immature sacrococcygeal teratoma with close surgical margins. The postoperative course was clinically favorable with good tolerance to oral feeding. Giant sacrococcygeal teratomas remain rare but potentially severe conditions requiring early diagnosis, accurate imaging assessment, and complete surgical excision. Histopathological analysis plays a key role in determining prognosis and guiding further management.",
+    "abstract_ja": "仙尾部奇形腫（SCT）は新生児で最も頻度の高い先天性腫瘍であり、その臨床像は大きさと解剖学的進展範囲によって異なる。大きな腫瘍は診断および治療上の重大な課題となりうる。在胎35週で出生し、巨大な仙尾部腫瘤のため生後1日目に入院した女児の新生児例を報告する。診察では両殿部に及ぶ大きな病変を認めた。磁気共鳴画像法(MRI)では、嚢胞成分と充実成分の両方を有し骨盤腔内へ進展する大きな腫瘤を認め、Altman分類のII型仙尾部腫瘍に一致した。新生児期に外科的切除を行った。病理組織学的検査により、切除断端が近接した高悪性度の未熟仙尾部奇形腫と確定診断された。術後経過は臨床的に良好で、経口哺乳の耐容性も良好であった。巨大仙尾部奇形腫はまれであるが重篤化しうる病態であり、早期診断、正確な画像評価、完全な外科的切除を要する。病理組織学的解析は予後の判定とその後の管理方針の決定に重要な役割を果たす。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "新生児の巨大仙尾部奇形腫（Altman II型、未熟奇形腫）の症例報告であり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "sacrococcygeal",
+      "sx": "female",
+      "ag": "infant",
+      "hi": [
+        "immature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "diagnosis_imaging"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43108994",
+    "title": "Subinguinal Orchidectomy for Testicular Tumour: A Regional Analysis of Oncological Control and Postoperative Outcomes.",
+    "title_ja": "精巣腫瘍に対する鼠径下精巣摘除術：腫瘍学的制御と術後成績に関する地域的解析",
+    "authors": [
+      "Gibson M",
+      "Amanulla I",
+      "Dhanoya G",
+      "Mubarak M",
+      "Paez E"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43108994",
+    "doi": "10.7759/cureus.118838",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This retrospective single-arm study of 52 consecutive patients (54 oncological units) who underwent subinguinal orchidectomy at a tertiary urology center in 2016–2025 assessed oncological control and complications. Of 44 malignant tumors, 30 were germ cell tumors. All margins were negative; spermatic cord involvement occurred in 7.7%. Three patients (5.8%) had nodal-only recurrence and none had local or scrotal recurrence. Complications occurred in 19.2% (Clavien-Dindo IIIb in 9.6%), with no chronic pain or hernia. Median follow-up was only 1.35 years.",
+    "summary_ja": "2016〜2025年に三次医療機関で鼠径下精巣摘除術を受けた連続52例（54腫瘍）を後方視的に解析した単群研究。悪性44例中30例が胚細胞腫瘍であった。断端陽性はなく、精索浸潤は7.7%、再発は5.8%でいずれもリンパ節のみで局所・陰嚢内再発はなかった。合併症は19.2%（Clavien-Dindo IIIbが9.6%）。追跡期間中央値は1.35年と短い。",
+    "abstract": "Introduction Radical inguinal orchidectomy (RIO) is the standard surgical approach to treating testicular tumours. Subinguinal orchidectomy (SIO) is a modified approach, wherein the inguinal canal is spared from exploration and the spermatic cord is ligated as close as possible to the superficial inguinal ring. Theoretically, it offers the advantage of avoiding the complications related to inguinal canal exploration whilst maintaining sufficient oncological control. However, contemporary primary data on both outcomes remain limited. Methods This is a retrospective single-arm study of 52 consecutive patients who underwent SIO at a tertiary urology centre from 2016 to 2025. Parameters explored included patient demographics, tumour laterality, and biochemical and histopathological staging. Primary outcomes were positive surgical margins, disease recurrence, and postoperative complications including wound infection, chronic pain, and phantom testis syndrome. Data analysis was carried out using SPSS v29 (IBM Corp., Armonk, NY). Results Fifty-two patients were analysed (median age: 42.5 years; IQR: 31.5-58.25 years). Bilateral and synchronous tumours were each reported in one case, yielding a total of 54 oncological units for analysis, of which 44 were malignant and 10 were benign Thirty out of the 44 malignant cases were germ cell tumours (seminoma and non-seminomatous germ cell tumours) on histology (68.2%). Postoperative staging revealed nodal disease in 31% and metastatic disease in 14.3%. All surgical margins were negative. Four patients had spermatic cord involvement (SCI; 7.7%). Three patients (5.8%) developed recurrence, exclusively nodal, at a mean of 20.3 ± 13.8 months; no local or scrotal recurrence was observed. Postoperative complications occurred in 10 patients (19.2%), including Clavien-Dindo grade IIIb complications in five patients (9.6%). No chronic pain or hernia was reported. Median follow-up was 1.35 years. Conclusion SIO provided good oncological control, with no positive surgical margins, a low recurrence rate, and acceptable morbidity. These results suggest that it may provide acceptable oncological and postoperative outcomes in selected patients.",
+    "abstract_ja": "はじめに：根治的鼠径部精巣摘除術（RIO）は精巣腫瘍に対する標準的な外科的アプローチである。鼠径下精巣摘除術（SIO）は変法であり、鼠径管の検索を行わず、精索を浅鼠径輪のできるだけ近くで結紮する。理論的には、十分な腫瘍学的制御を保ちつつ、鼠径管の検索に伴う合併症を回避できる利点がある。しかし、両方の転帰に関する最近の一次データは限られている。方法：2016年から2025年に三次泌尿器科センターでSIOを受けた連続52例を対象とした後方視的単群研究である。患者背景、腫瘍の左右、生化学的および病理組織学的病期を検討した。主要評価項目は、切除断端陽性、疾患の再発、および創感染、慢性疼痛、幻精巣症候群を含む術後合併症とした。データ解析はSPSS v29（IBM Corp.、米国ニューヨーク州アーモンク）を用いて行った。結果：52例を解析した（年齢中央値42.5歳、四分位範囲31.5〜58.25歳）。両側性腫瘍と同時性腫瘍がそれぞれ1例ずつあり、解析対象は計54腫瘍単位となった。このうち44例が悪性、10例が良性であった。悪性44例のうち30例（68.2%）が病理組織学的に胚細胞腫瘍（セミノーマおよび非セミノーマ性胚細胞腫瘍）であった。術後の病期分類では、リンパ節転移を31%、遠隔転移を14.3%に認めた。切除断端はすべて陰性であった。4例（7.7%）に精索浸潤（SCI）を認めた。3例（5.8%）が平均20.3 ± 13.8か月で再発し、すべてリンパ節再発であった。局所再発や陰嚢内再発はみられなかった。術後合併症は10例（19.2%）に生じ、そのうちClavien-Dindo分類IIIbの合併症が5例（9.6%）であった。慢性疼痛やヘルニアの報告はなかった。フォローアップ(経過観察)期間の中央値は1.35年であった。結論：SIOは、断端陽性がなく、再発率が低く、許容できる合併症率で、良好な腫瘍学的制御をもたらした。これらの結果は、選択された患者においてSIOが許容できる腫瘍学的成績および術後成績をもたらしうることを示唆している。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣腫瘍に対する鼠径下精巣摘除術の腫瘍学的成績と術後成績を解析した研究であり、症例の多くが胚細胞腫瘍である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "hi": [
+        "seminoma_germinoma",
+        "nonseminomatous_gct"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 52,
+      "th": [
+        "surgery"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-43109031",
+    "title": "Adhesion molecule with IgG-like domain 2 promotes oxidative phosphorylation in choriocarcinoma through ETS1-mediated activation of cytochrome c oxidase subunit 6B2.",
+    "title_ja": "IgG様ドメイン含有接着分子2はETS1を介したシトクロムcオキシダーゼサブユニット6B2の活性化により絨毛癌の酸化的リン酸化を促進する",
+    "authors": [
+      "Zhang K",
+      "Xie X",
+      "Guan H",
+      "Chen Y",
+      "Jiang J"
+    ],
+    "journal": "J Cell Commun Signal",
+    "year": 2026,
+    "pmid": "43109031",
+    "doi": "10.1002/ccs3.70118",
+    "url": "",
+    "tags": [
+      "基礎・トランスレーショナル"
+    ],
+    "summary_en": "Using public datasets, RNA sequencing, JEG-3 and JAR choriocarcinoma cells and nude-mouse xenografts, this study found that AMIGO2 is upregulated in gestational choriocarcinoma and activates PI3K-Akt signaling, which increases ETS1 expression and DNA binding. ETS1 directly transactivates the mitochondrial complex IV subunit COX6B2, enhancing oxidative phosphorylation, ATP production and mitochondrial membrane potential; ETS1 knockdown reversed AMIGO2-driven effects. The AMIGO2-PI3K-Akt-ETS1-COX6B2 axis is proposed as a therapeutic target.",
+    "summary_ja": "公開データ、RNAシーケンス、絨毛癌細胞株（JEG-3、JAR）、ヌードマウス異種移植モデルを用い、妊娠性絨毛癌でAMIGO2が高発現し、PI3K-Aktシグナルを介して転写因子ETS1を活性化することを示した。ETS1はミトコンドリア複合体IVのCOX6B2を直接活性化し、酸化的リン酸化を高めた。AMIGO2-PI3K-Akt-ETS1-COX6B2経路が治療標的になりうると提案している。",
+    "abstract": "Gestational choriocarcinoma is an aggressive malignancy where metabolic dependencies remain incompletely defined. We investigated the role of adhesion molecule with IgG-like domain 2 (AMIGO2) in driving mitochondrial oxidative phosphorylation (OXPHOS). Through bioinformatics analysis of public datasets, RNA sequencing, and functional assays in JEG-3 and JAR choriocarcinoma cells, alongside subcutaneous xenograft models in BALB/c nude mice, we elucidated the underlying molecular mechanism. AMIGO2 was upregulated in choriocarcinoma and activated PI3K-Akt signaling, which, in turn, upregulated the transcription factor ETS1 and enhanced the DNA-binding activity of ETS1. ETS1 directly transactivated the mitochondrial complex IV subunit COX6B2, enhancing OXPHOS, adenosine triphosphate (ATP) production, and mitochondrial membrane potential. Importantly, AMIGO2-driven metabolic and oncogenic effects were reversed by ETS1 knockdown. These findings reveal a novel AMIGO2-PI3K-Akt-ETS1-COX6B2 cascade that promotes choriocarcinoma progression by reprogramming mitochondrial metabolism, highlighting this axis as a therapeutic target.",
+    "abstract_ja": "妊娠性絨毛癌は悪性度の高い腫瘍であり、その代謝依存性は十分に明らかにされていない。本研究では、ミトコンドリアの酸化的リン酸化（OXPHOS）を促進するIgG様ドメイン含有接着分子2（AMIGO2）の役割を検討した。公開データセットのバイオインフォマティクス解析、RNAシーケンス、JEG-3およびJAR絨毛癌細胞を用いた機能解析、BALB/cヌードマウスの皮下異種移植モデルにより、その分子機序を解明した。AMIGO2は絨毛癌で発現が亢進しており、PI3K-Aktシグナルを活性化し、それにより転写因子ETS1の発現が上昇し、ETS1のDNA結合活性が増強された。ETS1はミトコンドリア複合体IVのサブユニットであるCOX6B2を直接転写活性化し、OXPHOS、アデノシン三リン酸（ATP）産生、ミトコンドリア膜電位を高めた。重要なことに、AMIGO2による代謝および腫瘍促進効果は、ETS1のノックダウンにより打ち消された。これらの知見は、ミトコンドリア代謝の再プログラム化によって絨毛癌の進行を促す新たなAMIGO2-PI3K-Akt-ETS1-COX6B2カスケードを明らかにし、この経路が治療標的となりうることを示している。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛癌細胞の代謝を制御する分子機序の基礎研究であり、本サイトの対象である妊娠性絨毛性疾患が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00"
+  },
+  {
+    "id": "pmid-43109875",
+    "title": "Robotic Retroperitoneal Lymph Node Dissection: Beyond Feasibility to Oncologic Appropriateness.",
+    "title_ja": "ロボット支援後腹膜リンパ節郭清：実施可能性を超えて腫瘍学的妥当性へ",
+    "authors": [
+      "Barros GG",
+      "Holland L",
+      "Eggener SE",
+      "Hamilton RJ"
+    ],
+    "journal": "Eur Urol Focus",
+    "year": 2026,
+    "pmid": "43109875",
+    "doi": "10.1016/j.euf.2026.10.002",
+    "url": "",
+    "tags": [
+      "その他"
+    ],
+    "summary_en": "In this debate article, the authors argue that robotic retroperitoneal lymph node dissection (R-RPLND) has moved from feasibility to a core part of testicular cancer management. Comparative and multicenter data show less pain, better cosmesis, shorter stay and less blood loss, with encouraging intermediate-term oncologic outcomes in selected patients treated by experienced surgeons. Concerns about atypical and in-field recurrences and publication bias underline the need for proper patient selection, templates and tissue handling: the right patient, operation and surgeon.",
+    "summary_ja": "ロボット支援後腹膜リンパ節郭清（R-RPLND）が精巣がん治療の中核になったと主張する討論形式の論考。比較研究や多施設データでは疼痛、整容性、入院期間、出血量の点で優れ、経験豊富な術者による選択例で中期の腫瘍学的成績も良好とする。非典型的再発や出版バイアスへの懸念から、適切な患者・術式・術者の3条件が重要だと述べている。",
+    "abstract": "Robotic retroperitoneal lymph node dissection (R-RPLND) has evolved from proof of feasibility to a core component of contemporary testicular cancer management. In this debate, we highlight that R-RPLND reduces perioperative morbidity and can reliably reproduce the oncologic operation of open RPLND. Contemporary comparative and multicenter data demonstrate less pain, improved cosmesis, shorter hospitalization, and less blood loss, with encouraging intermediate-term oncologic outcomes in selected patients treated by experienced surgeons. Although concerns persist regarding atypical and in-field recurrences, population-based outcomes, and potential publication bias, these issues underscore the importance of appropriate patient selection, adherence to appropriate surgical templates, and meticulous tissue handling. Ultimately, R-RPLND is appropriate when a critical trifecta is met: the appropriate patient receiving the appropriate oncologic operation by the appropriate surgeon.",
+    "abstract_ja": "ロボット支援後腹膜リンパ節郭清（R-RPLND）は、実施可能性の証明の段階から、現代の精巣がん治療の中核的な構成要素へと発展した。本討論では、R-RPLNDが周術期の合併症を減らし、開腹後腹膜リンパ節郭清と同等の腫瘍学的手術を確実に再現できることを強調する。最近の比較研究および多施設データでは、疼痛の軽減、整容性の向上、入院期間の短縮、出血量の減少が示されており、経験豊富な外科医が治療した選択された患者において中期的な腫瘍学的成績も有望である。非典型的再発や郭清範囲内再発、集団ベースの成績、出版バイアスの可能性に関する懸念は残るものの、これらの問題は適切な患者選択、適切な郭清テンプレートの遵守、細心の組織操作の重要性を強調するものである。最終的に、R-RPLNDは、適切な患者が、適切な外科医によって、適切な腫瘍学的手術を受けるという重要な3条件が満たされる場合に妥当である。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣がんに対するロボット支援後腹膜リンパ節郭清の妥当性を論じる論考であり、胚細胞腫瘍の治療が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "th": [
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43115623",
+    "title": "Delayed peritoneal recurrence of struma ovarii as highly differentiated follicular carcinoma.",
+    "title_ja": "高分化濾胞癌として遅発性に腹膜再発した卵巣甲状腺腫",
+    "authors": [
+      "Mohamed NA",
+      "Pierce S",
+      "Pattison J",
+      "Goare SE"
+    ],
+    "journal": "J Surg Case Rep",
+    "year": 2026,
+    "pmid": "43115623",
+    "doi": "10.1093/jscr/rjag1093",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A 41-year-old woman had left ovarian cystectomy for presumed endometrioma, with pathology showing struma ovarii. Six years later she developed extensive peritoneal implants of HRAS-mutated thyroid follicular tissue, favored to be highly differentiated follicular carcinoma of ovarian origin. She underwent cytoreductive surgery with hysterectomy, bilateral salpingo-oophorectomy, omentectomy and liver wedge resection, plus total thyroidectomy, which showed only follicular adenoma. Radioactive iodine led to undetectable thyroglobulin. Thyroidectomy helps exclude a thyroid primary and enables radioiodine therapy and thyroglobulin surveillance.",
+    "summary_ja": "子宮内膜症性嚢胞と考えて卵巣嚢腫摘出術を行い卵巣甲状腺腫と診断された41歳女性が、6年後にHRAS変異を伴う甲状腺濾胞組織の広範な腹膜播種を来し、卵巣由来の高分化濾胞癌と考えられた。減量手術と甲状腺全摘術（濾胞腺腫のみ）を行い、放射性ヨウ素治療後サイログロブリンは検出感度未満となった。甲状腺全摘は甲状腺原発の除外と術後管理に役立つ。",
+    "abstract": "Struma ovarii is a rare ovarian teratoma composed of thyroid tissue; extraovarian dissemination can occur despite bland histology. A 41-year-old woman underwent left ovarian cystectomy for presumed endometrioma, with pathology showing struma ovarii. Six years later, she developed extensive peritoneal implants containing HRAS-mutated thyroid follicular tissue, favored to represent highly differentiated follicular carcinoma of ovarian origin. HRAS is a RAS-family oncogene whose activating mutations drive follicular-patterned thyroid neoplasms through constitutive MAPK and PI3K/AKT signaling; because these mutations occur in both benign and malignant follicular tumors, they support a clonal thyroid-type neoplasm but don't establish malignancy on their own. After multidisciplinary review, she underwent cytoreductive surgery with hysterectomy, bilateral salpingo-oophorectomy, omentectomy, liver wedge resection, and total thyroidectomy. Thyroid pathology showed follicular adenoma without carcinoma. Radioactive iodine therapy was followed by an undetectable thyroglobulin level. This case illustrates delayed dissemination of struma ovarii and the role of thyroidectomy in excluding a thyroid primary, enabling radioactive iodine therapy, and facilitating thyroglobulin surveillance.",
+    "abstract_ja": "卵巣甲状腺腫は甲状腺組織からなるまれな卵巣奇形腫であり、組織学的に穏やかな像であっても卵巣外への播種が起こりうる。41歳女性が子宮内膜症性嚢胞と推定して左卵巣嚢腫摘出術を受け、病理で卵巣甲状腺腫と診断された。6年後、HRAS変異を有する甲状腺濾胞組織からなる広範な腹膜インプラントを生じ、卵巣由来の高分化濾胞癌と考えられた。HRASはRASファミリーのがん遺伝子であり、その活性化変異は恒常的なMAPKおよびPI3K/AKTシグナルを介して濾胞型甲状腺腫瘍を引き起こす。これらの変異は良性・悪性いずれの濾胞性腫瘍にも生じるため、クローン性の甲状腺型腫瘍であることは支持するものの、それ単独では悪性を確定しない。多職種による検討の後、子宮摘出術、両側付属器摘出術、大網切除術、肝部分切除術を伴う減量手術と甲状腺全摘術を施行した。甲状腺の病理は濾胞腺腫で、癌は認めなかった。放射性ヨウ素治療の後、サイログロブリンは検出感度未満となった。本症例は、卵巣甲状腺腫の遅発性播種と、甲状腺原発の除外、放射性ヨウ素治療の実施、サイログロブリンによる経過観察を可能にする甲状腺全摘術の役割を示している。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣奇形腫の一型である卵巣甲状腺腫の遅発性腹膜再発の症例報告であり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "teratoma_with_malignant_transformation"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "pathology_molecular",
+        "surveillance"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43116939",
+    "title": "Congenital Orbital Teratoma with Intracranial Extension: Combined Transorbital-Endonasal Resection.",
+    "title_ja": "頭蓋内進展を伴う先天性眼窩奇形腫：経眼窩・経鼻内視鏡併用切除",
+    "authors": [
+      "Liu H",
+      "Nakahira S",
+      "Lewis CY",
+      "Levi L",
+      "Galang C",
+      "Lin JH",
+      "Park JK",
+      "Fischbein N",
+      "Fernandez-Miranda JC",
+      "Patel ZM",
+      "Kossler AL"
+    ],
+    "journal": "Ophthalmic Plast Reconstr Surg",
+    "year": 2026,
+    "pmid": "43116939",
+    "doi": "10.1097/IOP.0000000000003318",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A boy with a congenital left orbital teratoma underwent orbitotomy for biopsy and decompression on the day of birth. One year later, enlarging residual orbital and skull-base cystic disease and a rising alpha-fetoprotein prompted multidisciplinary surgery: a superior and medial orbitotomy combined with an endoscopic endonasal extradural skull-base approach. The authors report this as the first orbital teratoma completely resected with a combined transorbital and endonasal endoscopic approach.",
+    "summary_ja": "先天性左眼窩奇形腫の男児に、出生当日に生検と減圧のための眼窩切開を行った。1年後、残存する眼窩・頭蓋底の嚢胞性病変の増大とAFPの上昇を認め、上内側眼窩切開と内視鏡下経鼻硬膜外頭蓋底アプローチを併用して完全切除した。経眼窩・経鼻内視鏡併用で完全切除した眼窩奇形腫の初報告としている。",
+    "abstract": "A 13‑month‑old male with a congenital left orbital teratoma underwent initial orbitotomy for biopsy and decompression on the day of birth. One year later, interval enlargement of residual orbital and skull-base cystic disease on surveillance imaging and a rising alpha-fetoprotein level prompted multidisciplinary surgical intervention. A superior and medial orbitotomy combined with an endoscopic endonasal, extradural skull-base approach was performed. To our knowledge, this is the first reported case of an orbital teratoma successfully managed with a combined transorbital and endonasal endoscopic approach to achieve complete resection.",
+    "abstract_ja": "先天性左眼窩奇形腫を有する生後13か月の男児は、出生当日に生検と減圧のための初回眼窩切開術を受けた。1年後、経過観察の画像検査で残存する眼窩および頭蓋底の嚢胞性病変の増大を認め、αフェトプロテイン値も上昇したため、多職種による外科的介入を行った。上方および内側からの眼窩切開術に、内視鏡下経鼻硬膜外頭蓋底アプローチを組み合わせて施行した。われわれの知る限り、本例は経眼窩および経鼻内視鏡アプローチの併用により完全切除に成功した眼窩奇形腫の最初の報告である。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "眼窩原発の先天性奇形腫（頭蓋内進展あり）の症例報告であり、中枢神経原発ではない胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "male",
+      "ag": "infant",
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43132222",
+    "title": "How to treat seminoma with radiotherapy in the modern era: a practical guide to patient selection, target volume definition, and treatment planning.",
+    "title_ja": "現代におけるセミノーマの放射線療法：患者選択、標的体積の定義、治療計画に関する実践ガイド",
+    "authors": [
+      "Hollmann J",
+      "Buijs M",
+      "Huddart R",
+      "Papachristofilou A"
+    ],
+    "journal": "Radiother Oncol",
+    "year": 2026,
+    "pmid": "43132222",
+    "doi": "10.1016/j.radonc.2026.111893",
+    "url": "",
+    "tags": [
+      "ガイドライン・コンセンサス"
+    ],
+    "summary_en": "An international group of radiation oncologists and a radiation therapist developed this practical guide for radiotherapy in testicular seminoma. Although indications have narrowed, radiotherapy remains important for stage II disease and selected patients in other stages, with growing emphasis on reducing long-term toxicity. Because large randomized trials are limited, the guide combines available evidence with expert opinion to give recommendations on patient selection, target volume definition, dose prescription and treatment delivery across all stages, and discusses emerging de-escalation strategies for stage IIA/B.",
+    "summary_ja": "放射線腫瘍医らの国際グループが作成した、精巣セミノーマに対する放射線療法の実践ガイド。適応は狭まったものの、病期IIでは重要な治療法であり、晩期毒性の軽減が重視されている。大規模ランダム化試験が乏しいため、エビデンスと専門家意見を組み合わせ、全病期の患者選択、標的体積の定義、線量処方、照射法を推奨し、病期IIA/Bの治療軽減戦略も論じている。",
+    "abstract": "Testicular seminoma is a highly curable malignancy predominantly affecting young men. While radiotherapy indications for patients with seminoma have narrowed overall, it remains an important treatment modality for stage II disease and select patients in other stages. The treatment landscape is evolving substantially, with an increased emphasis on reduction of long-term toxicity. Several treatment de-escalation strategies have emerged. Due to the low incidence rates of the disease, large, randomized trials are limited and individualized treatment is both necessary and challenging. This practical guide has therefore been developed to provide radiation oncologists with recommendations for patient selection, treatment planning and treatment delivery across all disease stages, including details on target volume definitions and dose prescriptions. Available evidence is summarized and complemented by expert opinion from an international group of radiation oncologists and a radiation therapist. Emerging de-escalation strategies for stage IIA/B disease are discussed in the context of their current evidence. This guide aims to support clinical decision making and to standardize high-quality radiotherapy delivery for patients with seminoma.",
+    "abstract_ja": "精巣セミノーマは主に若年男性に発生する治癒率の高い悪性腫瘍である。セミノーマ患者に対する放射線療法の適応は全体として狭まっているが、病期IIの疾患や他の病期の一部の患者では依然として重要な治療法である。晩期毒性の軽減がより重視されるようになり、治療の状況は大きく変化しつつある。いくつかの治療軽減戦略が登場している。疾患の発生率が低いため大規模なランダム化試験は限られており、個別化治療が必要であると同時に困難でもある。そこで本実践ガイドは、全病期にわたる患者選択、治療計画、照射の実施について、標的体積の定義や線量処方の詳細を含め、放射線腫瘍医に推奨を提供するために作成された。利用可能なエビデンスを要約し、放射線腫瘍医と放射線治療技師からなる国際グループの専門家意見で補完した。病期IIA/Bの疾患に対する新たな治療軽減戦略についても、現在のエビデンスに照らして論じる。本ガイドは、臨床的意思決定を支援し、セミノーマ患者に対する高品質な放射線療法の実施を標準化することを目的としている。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "セミノーマに対する放射線療法の患者選択・標的体積・治療計画に関する国際専門家による実践ガイドであり、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "th": [
+        "radiotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43135362",
+    "title": "Craniotomy for Hemorrhagic Cerebral Metastatic Choriocarcinoma: A Case Report and Literature Review.",
+    "title_ja": "出血性脳転移性絨毛癌に対する開頭術：症例報告と文献レビュー",
+    "authors": [
+      "Martinez-Rosales ND",
+      "Lázaro Ramirez LY",
+      "Ríos-Galván AP",
+      "Morales-Gómez JA",
+      "Martínez Ponce De Leon A"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43135362",
+    "doi": "10.7759/cureus.119064",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A 36-year-old woman with a prior hydatidiform mole presented with focal motor seizures, left hemiparesis and headache; MRI showed a right frontoparietal intra-axial mass with edema and midline shift. Intracranial disease progressed despite systemic chemotherapy and falling beta-hCG, and after a tonic-clonic seizure with a Glasgow Coma Scale of 8 she underwent urgent craniotomy. She then remained seizure-free, recovered neurologically and continued outpatient chemotherapy. The authors stress early neuroimaging surveillance and timely neurosurgery in high-risk patients.",
+    "summary_ja": "胞状奇胎の既往がある36歳女性が、焦点性運動発作、左片麻痺、頭痛で発症し、MRIで右前頭頭頂葉に脳転移を認めた。全身化学療法でβ-hCGが低下していたにもかかわらず頭蓋内病変が進行し、強直間代発作後に意識障害（GCS 8）となり緊急開頭術を行った。術後は発作なく神経学的に回復し、外来化学療法を継続した。高リスク例での早期画像監視と適時の脳外科介入の重要性を示す。",
+    "abstract": "Gestational trophoblastic neoplasia is a rare aggressive malignancy arising from abnormal placental trophoblastic proliferation. Central nervous system involvement is uncommon, and brain metastases typically present as mass phenomena, also with a high probability of presenting symptoms of intracranial hemorrhage or subdural hematoma. Risk stratification according to the FIGO scoring system guides treatment selection between single-agent and multi-agent chemotherapy. A 36-year-old woman with prior hydatidiform molar pregnancy presented with focal motor seizures involving the left upper extremity, left hemiparesis and intense headache. MRI revealed an intra-axial mass in the right frontoparietal lobe, with perilesional vasogenic edema, mass effect, and midline shift. Intracranial disease progression occurred despite ongoing systemic chemotherapy and declining serum β-hCG levels. During hospitalization, the patient developed a tonic-clonic seizure lasting three minutes, followed by a postictal state with a Glasgow Coma Scale score of 8, prompting urgent neurosurgical intervention. After treatment, the patient remained seizure-free, demonstrated progressive neurological recovery, and continued outpatient chemotherapy. This case highlights the aggressive neurovascular behavior of metastatic choriocarcinoma and the potential for rapid intracranial progression despite systemic therapy. Early neuroimaging surveillance and timely neurosurgical intervention may be critical in selected high-risk patients.",
+    "abstract_ja": "妊娠性絨毛性腫瘍は、胎盤栄養膜細胞の異常増殖から生じるまれで悪性度の高い腫瘍である。中枢神経系への進展はまれであり、脳転移は通常腫瘤性病変として現れ、頭蓋内出血や硬膜下血腫の症状を呈する可能性も高い。FIGOスコアリングシステムによるリスク層別化が、単剤化学療法と多剤化学療法の選択の指針となる。胞状奇胎妊娠の既往のある36歳女性が、左上肢の焦点性運動発作、左片麻痺、強い頭痛を呈した。MRIでは右前頭頭頂葉に脳実質内腫瘤を認め、周囲の血管性浮腫、圧排効果、正中偏位を伴っていた。全身化学療法の継続中で血清β-hCG値が低下していたにもかかわらず、頭蓋内病変は進行した。入院中に3分間の強直間代発作を起こし、その後グラスゴー・コーマ・スケール8点の発作後状態となったため、緊急の脳神経外科的介入を行った。治療後、患者は発作なく経過し、神経学的に徐々に回復し、外来で化学療法を継続した。本症例は、転移性絨毛癌の攻撃的な神経血管学的挙動と、全身治療中にも頭蓋内病変が急速に進行しうることを示している。選択された高リスク患者では、早期の神経画像による監視と適時の脳神経外科的介入がきわめて重要となる可能性がある。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛性腫瘍の脳転移（中枢神経原発ではない）に対する開頭術の症例報告であり、本サイトの対象である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "gestational_choriocarcinoma"
+      ],
+      "tr": [
+        "chemotherapy",
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "chemotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43140228",
+    "title": "Unraveling Molecular Mechanism Underlying Chemo-Resistance of Gestational Choriocarcinoma: Current Evidence and Insufficiency.",
+    "title_ja": "妊娠性絨毛癌の化学療法抵抗性の分子機序の解明：現在のエビデンスと不足点",
+    "authors": [
+      "Wang X",
+      "Wang W",
+      "Xiang Y"
+    ],
+    "journal": "Cancer Med",
+    "year": 2026,
+    "pmid": "43140228",
+    "doi": "10.1002/cam4.72363",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "This review organizes two decades of research on resistance of gestational choriocarcinoma to methotrexate and actinomycin D into a two-tier framework: drug-specific mechanisms (DHFR upregulation, ABC transporter efflux) and a stress-adaptive network (ROS reprogramming, DNA repair, protective autophagy, STAT3/NFIL3 survival signaling), with epigenetic layers such as TET2 deficiency, H19 and a miR-497-5p/SALL4/DNMT loop. It notes heavy reliance on JEG-3, JAR and BeWo cell lines with little clinical validation and calls for multi-omics and organoid studies.",
+    "summary_ja": "妊娠性絨毛癌のメトトレキサートおよびアクチノマイシンD抵抗性に関する20年分の研究を、薬剤特異的機序（DHFR上昇、ABCトランスポーターによる排出）とストレス適応ネットワーク（ROS、DNA修復、オートファジー、STAT3シグナル）の2層で整理した総説。エピジェネティック制御にも触れ、細胞株依存で臨床検証が乏しい点を指摘し、マルチオミクスやオルガノイド研究を提案している。",
+    "abstract": "Gestational choriocarcinoma (GCC) is exceptionally chemosensitive, yet resistance to first-line methotrexate (MTX) and actinomycin D (Act-D) persists with poorly elucidated mechanisms. This review synthesizes two decades of fragmented research into a two-tier framework. Drug-specific mechanisms include DHFR upregulation via gene amplification/post-transcriptional regulation and ABC transporter-mediated efflux controlled by CLIC1, JWA/MAPK/JNK, and AhR. A stress-adaptive network of reprogrammed ROS homeostasis bifurcates into ATR-dependent DNA repair and p62-mediated protective autophagy that diverts ER stress from CHOP-driven apoptosis. These arms converge on an elevated apoptotic threshold reinforced by STAT3/NFIL3 pro-survival signaling and PUMA downregulation. Superimposed epigenetic layers comprise TET2-deficient hypermethylation silencing RASAL1, lncRNA H19/PI3K-AKT-mTOR axis, and a miR-497-5p/SALL4/DNMT loop sustaining stemness. Paradoxically, HLA-G is downregulated in resistant GCC despite interferon signaling, suggesting dedifferentiation toward a cytotrophoblast-like cancer stem cell state with immune evasion. Integrative analysis highlights a mutually reinforcing signaling hub of MAPK/JNK, STAT3, PI3K/AKT, and ABC transporters potentially underlying multidrug resistance. Critically, research relies on cell lines (JEG-3, JAR, BeWo) with minimal clinical validation, obscuring primary versus acquired resistance and neglecting Act-D and immune mechanisms. Archival FFPE specimens are underutilized. Future work should leverage consortium-based multi-omics with single-cell/spatial transcriptomics on retrospective FFPE and prospective paired samples, together with patient-derived organoid drug testing and proteomic/metabolomic profiling to discover actionable biomarkers.",
+    "abstract_ja": "妊娠性絨毛癌（GCC）は化学療法に対する感受性がきわめて高いが、一次治療であるメトトレキサート（MTX）およびアクチノマイシンD（Act-D）に対する抵抗性は依然として存在し、その機序は十分に解明されていない。本総説は、20年にわたる断片的な研究を2層の枠組みに統合する。薬剤特異的機序には、遺伝子増幅や転写後制御によるDHFRの上昇と、CLIC1、JWA/MAPK/JNK、AhRによって制御されるABCトランスポーターを介した薬剤排出が含まれる。ストレス適応ネットワークでは、再プログラム化されたROS恒常性が、ATR依存性のDNA修復と、小胞体ストレスをCHOP誘導性アポトーシスからそらすp62介在性の保護的オートファジーとに分岐する。これらの経路は、STAT3/NFIL3による生存シグナルとPUMAの発現低下によって強化された、上昇したアポトーシス閾値へと収束する。さらにエピジェネティックな層として、RASAL1を抑制するTET2欠損による高メチル化、lncRNA H19/PI3K-AKT-mTOR軸、幹細胞性を維持するmiR-497-5p/SALL4/DNMTループが重なる。逆説的に、抵抗性GCCではインターフェロンシグナルにもかかわらずHLA-Gが低下しており、免疫回避を伴う細胞性栄養膜細胞様のがん幹細胞状態への脱分化が示唆される。統合的解析からは、MAPK/JNK、STAT3、PI3K/AKT、ABCトランスポーターからなる相互に強化し合うシグナル伝達ハブが多剤耐性の基盤となっている可能性が浮かび上がる。重要な点として、研究は細胞株（JEG-3、JAR、BeWo）に依存しており臨床的検証が乏しく、一次性抵抗性と獲得性抵抗性の区別が不明確で、Act-Dや免疫機序が軽視されている。保存されたFFPE検体も十分に活用されていない。今後の研究では、後方視的FFPE検体と前方視的な対応検体を用いた、単一細胞・空間トランスクリプトミクスを含むコンソーシアム型マルチオミクス解析に加え、患者由来オルガノイドによる薬剤試験やプロテオーム・メタボローム解析を活用し、治療標的となりうるバイオマーカーを探索すべきである。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛癌の化学療法抵抗性の分子機序を扱う総説であり、本サイトの方針で対象とする妊娠性絨毛性疾患が主題である。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "th": [
+        "chemotherapy",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43142088",
+    "title": "Anti-NMDA receptor encephalitis: A clinical case report.",
+    "title_ja": "抗NMDA受容体脳炎：臨床症例報告",
+    "authors": [
+      "Bartkowiak CM",
+      "Joisil J",
+      "Tiozzo E",
+      "Gonez LR"
+    ],
+    "journal": "J Family Med Prim Care",
+    "year": 2026,
+    "pmid": "43142088",
+    "doi": "10.4103/jfmpc.jfmpc_1038_26",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A previously healthy 21-year-old woman developed altered mental status, paranoia and orolingual dyskinesias after two weeks of flu-like illness. Initial laboratory tests, MRI and EEG were nondiagnostic. Immunotherapy with steroids and IVIG was started on clinical suspicion, transvaginal ultrasound revealed an ovarian teratoma that was removed, and CSF later confirmed anti-NMDA receptor antibodies. Despite first- and second-line therapy, she required months of long-term care but recovered completely by 24 months. The authors also note possible healthcare worker bias.",
+    "summary_ja": "感冒様症状の2週間後に意識変容、妄想、口舌ジスキネジアを生じた21歳女性。初期検査、MRI、脳波では診断に至らず、抗NMDA受容体脳炎を疑ってステロイドとIVIGを開始し、経腟超音波検査で卵巣奇形腫を発見・摘出した。脳脊髄液で抗体が確認された。一次・二次治療後も長期療養を要したが、24か月で神経学的に完全回復した。",
+    "abstract": "Anti-NMDA receptor encephalitis (ANRE) is an autoimmune encephalitis that often begins with a viral-like prodrome and progresses to prominent psychiatric changes, movement abnormalities, and autonomic instability, making early diagnosis challenging. We present a case of a previously healthy 21-year-old female who developed acute altered mental status, paranoia, and orolingual dyskinesias following 2 weeks of flu-like symptoms. Initial laboratory studies, MRI, and EEG were nondiagnostic. Due to concern for ANRE, immunotherapy with steroids and IVIG was initiated, and transvaginal ultrasound identified an ovarian teratoma, which was subsequently removed. cerebrospinal fluid testing later confirmed anti-NMDA receptor antibodies. Despite appropriate first- and second-line therapy, the patient experienced prolonged neurologic deficits requiring long-term care for several months. However, by 24 months, she demonstrated complete neurologic recovery. This case highlights the importance of early recognition, broad diagnostic evaluation, and continued long-term management as meaningful recovery with ANRE may occur even after protracted illness. Furthermore, this case highlights the potential of healthcare worker biases that may arise alongside these diagnostic challenges.",
+    "abstract_ja": "抗NMDA受容体脳炎（ANRE）は自己免疫性脳炎であり、ウイルス感染様の前駆症状で始まることが多く、顕著な精神症状、運動異常、自律神経不安定へと進行するため、早期診断が難しい。これまで健康であった21歳女性が、2週間のインフルエンザ様症状に続いて急性の意識変容、妄想、口舌ジスキネジアを発症した症例を報告する。初期の血液検査、MRI、脳波では診断に至らなかった。ANREが懸念されたため、ステロイドとIVIGによる免疫療法を開始し、経腟超音波検査で卵巣奇形腫が同定され、その後摘出された。脳脊髄液検査で後に抗NMDA受容体抗体が確認された。適切な一次および二次治療にもかかわらず、患者は遷延する神経学的障害のため数か月にわたる長期療養を要した。しかし24か月までに神経学的に完全に回復した。本症例は、ANREでは長期化した経過の後でも意味のある回復が得られることがあるため、早期の認識、幅広い診断的評価、継続的な長期管理が重要であることを示している。さらに、こうした診断上の困難に伴って生じうる医療従事者のバイアスの可能性も浮き彫りにしている。",
+    "added_at": "2026-12-07",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣奇形腫を伴う抗NMDA受容体脳炎の症例報告であり、非中枢神経原発胚細胞腫瘍の神経合併症として対象に含まれる。",
+    "relevance_reviewed_at": "2026-12-07T07:52:18+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery"
+      ]
+    }
   }
 ]
