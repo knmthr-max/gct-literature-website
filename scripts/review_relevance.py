@@ -145,6 +145,8 @@ def parse_claude_payload(response):
 
 
 def call_claude(rows, model=""):
+    import process_batch  # 既定のモデル以外は使えない(process_batch.require_default_model)
+    process_batch.require_default_model(model)
     if shutil.which("claude") is None:
         raise RuntimeError("Claude Code executable was not found. Install/login before using --claude.")
     command = [

@@ -387,7 +387,20 @@ DEFAULT_MODEL = "claude-haiku-5-5"
 DEFAULT_EFFORT = "low"
 
 
+ALLOW_OTHER_MODEL_ENV = "GCT_ALLOW_OTHER_MODEL"
+
+
+def require_default_model(model):
+    """AI の処理は、既定のモデル(DEFAULT_MODEL)で行う。別のモデルは、比較などの目的で、明示したときだけ使える。
+    (2026-12 に、別のモデルで処理した結果が DB に入った事故の再発防止。env GCT_ALLOW_OTHER_MODEL=1 で許可)"""
+    if model and model != DEFAULT_MODEL and os.environ.get(ALLOW_OTHER_MODEL_ENV) != "1":
+        raise SystemExit(
+            f"モデル {model} は使えません。AI の処理は {DEFAULT_MODEL} で行います(別のモデルを試すときだけ、"
+            f"環境変数 {ALLOW_OTHER_MODEL_ENV}=1 を付けます。結果を DB に入れる処理では付けないでください)。")
+
+
 def call_claude(prompt, model="", max_retries=2, effort=""):
+    require_default_model(model)
     if shutil.which("claude") is None:
         raise RuntimeError("Claude Code executable was not found. Install/login before using --claude.")
     command = [
