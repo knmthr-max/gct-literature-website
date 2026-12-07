@@ -83,6 +83,37 @@ def shard_stats(path):
     return stats
 
 
+# AI の処理は、このモデルで行う(scripts/process_batch.py の DEFAULT_MODEL と同じ。テストで一致を確認)
+EXPECTED_MODEL = "claude-haiku-5-5"
+MODEL_CHECK_SINCE = "2026-11-01"   # これ以降のバッチを調べる(それ以前は、Haiku 4.5 を使っていた時期の記録)
+HANDLED_BATCHES = ("processed", "redo_backup", "handled_batches.txt")   # やり直し済みなど、確認済みのバッチID(1行に1つ)
+
+
+def model_warnings(data_dir):
+    """費用ログで、既定のモデル以外のバッチ、費用が 0 のバッチ(AI のスクリプトを通していない)。確認済みのバッチは除く"""
+    log = data_dir / "master" / "batch_cost_log.jsonl"
+    if not log.is_file():
+        return []
+    handled_file = data_dir.joinpath(*HANDLED_BATCHES)
+    handled = set(handled_file.read_text(encoding="utf-8").split()) if handled_file.is_file() else set()
+    out = []
+    for line in log.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        batch = str(row.get("batch_id", ""))
+        if batch < MODEL_CHECK_SINCE or batch in handled:
+            continue
+        reasons = []
+        if row.get("model") != EXPECTED_MODEL:
+            reasons.append(f"モデルが {row.get('model')}")
+        if not row.get("cost_usd") and row.get("papers"):
+            reasons.append("費用が 0(スクリプトを通していない可能性)")
+        if reasons:
+            out.append((batch, row.get("papers", 0), row.get("model"), "、".join(reasons)))
+    return out
+
+
 def review_runs(data_dir, shard_paths):
     """Each exported review run, and how many of its rows still await an applied decision."""
     runs = []
@@ -177,6 +208,15 @@ def render(data_dir):
                      f"{s['needs_review']:,} | {s['excluded']:,} | {s['kept_untranslated']:,} |")
 
     files, years = reference_summary(data_dir)
+    warnings = model_warnings(data_dir)
+    lines += ["", "## AI 処理の確認", ""]
+    if warnings:
+        lines += [f"⚠ **{EXPECTED_MODEL} 以外、または費用が 0 の記録が {len(warnings)} 件あります。** 内容を確認し、やり直した場合は "
+                  f"`data/processed/redo_backup/handled_batches.txt` にバッチIDを書いてください。", "",
+                  "| バッチ | 件数 | モデル | 理由 |", "|---|---:|---|---|"]
+        lines += [f"| {b} | {n} | {m} | {why} |" for b, n, m, why in warnings]
+    else:
+        lines.append(f"問題なし({MODEL_CHECK_SINCE} 以降の費用ログは、すべて {EXPECTED_MODEL} で、費用の記録があります)。")
     lines += ["", "## JIF(インパクトファクター)", ""]
     if files:
         lines.append(f"参照データ: {len(files)}ファイル / {sum(n for _, n in files):,}行(年ごとに1ファイル)")
