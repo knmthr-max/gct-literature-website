@@ -2,7 +2,7 @@
   {
     "id": "pmid-24096370",
     "title": "Second malignancies in long-term testicular cancer survivors.",
-    "title_ja": "長期精巣がん生存者における二次悪性腫瘍",
+    "title_ja": "精巣がん長期生存者における二次悪性腫瘍",
     "authors": [
       "Ondrus D",
       "Ondrusova M",
@@ -16,10 +16,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "This long-term follow-up study of 1,367 testicular cancer patients examines second malignancy occurrence between 1970 and 2012. Seminoma survivors showed particularly high recurrence of testicular cancer. Results demonstrated increased rates of prostate and kidney cancer developing in younger ages than the general population. Second malignancy incidence was strongly correlated with treatment modality, particularly radiotherapy and chemotherapy, making this data important for managing long-term GCT survivors.",
-    "summary_ja": "1970-2012年における1,367例精巣がん患者の長期フォローアップ研究で二次悪性腫瘍を検討。セミノーマ生存者での精巣がん再発率特に高率。前立腺癌・腎臓がんは一般集団より若年で発症。治療方法、特に放射線療法と化学療法との関連性が明らか。",
+    "summary_en": "This cohort study followed 1,367 patients with primary testicular cancer treated between 1970 and 2012 and assessed second malignancies using standardized incidence ratios. Second malignancies occurred in 7.0% of patients, most often testicular cancer itself, especially after seminoma. Prostate and kidney cancers were also elevated. Second malignancy rates were about 1.5% after orchiectomy alone and 4 to 5% after radiotherapy or chemotherapy, and they occurred at younger ages than in the general population.",
+    "summary_ja": "精巣がん患者1,367例を追跡し、二次悪性腫瘍(SM)を標準化発生比(SIR)で解析した研究である。SMは7.0%に発生し、最も多いのは精巣がん自体の二次発生で、特に原発性セミノーマの後に多かった。精巣摘除術のみでは1.5%、放射線療法や化学療法後では4~5%であり、前立腺がんと腎がんの増加も認められた。",
     "abstract": "PURPOSE: The objective of the present study is to analyze long-term testicular cancer (TC) survivors focusing on the correlation of therapeutic modalities used, the age of patients and second malignancy (SM) occurrence. PATIENTS AND METHODS: A total of 1,367 patients with TC and different subsequent therapeutic procedures were followed up between 1970 and 2012. The occurrence of SM was analyzed by standard incidence ratios (SIR). SM occurred in 96 (7.0 %) patients with primary TC. RESULTS: The most frequent SM was TC (SIR 27.4, n = 64); a significantly higher occurrence was observed after primary testicular seminoma. Prostate cancer appeared in 10 patients (SIR 5.2), with a mean age 54.9 years, while the typical age of patients in Slovakia was 71.4 years. Kidney cancer developed in 6 patients, a significant higher SIR was registered only after primary non-seminomas. The mean patient's age was 48.5 years, while the typical age of all male patients in Slovakia was 62.4 years. Other SM had no significantly higher SIR. Colorectal cancer appeared in 8 patients with primary TC, with a mean age 56.0 years, while the typical age of male patients with primary colorectal cancer in Slovakia was 67.1 years. Other non-testicular tumors appeared in 8 patients. SM occurs in 1.5 % of patients following orchiectomy alone, in 4.3 % following radiotherapy, 5.0 % following chemotherapy and in 4.4 % following combined chemo-radiotherapy. CONCLUSIONS: Preliminary analyses indicate increased SM occurrence in patients with primary TC in comparison with the general population, and it also occurs in younger age at the time of SM diagnosis.",
-    "abstract_ja": "目的：本研究の目的は、治療様式の使用との関連性に焦点を当て、患者の年齢および二次悪性腫瘍発症について長期精巣がん生存者を分析することである。患者と方法：異なるその後の治療処置を有する精巣がん患者1,367例を1970年から2012年の間にフォローアップした。二次悪性腫瘍の発症を標準発生比により分析した。二次悪性腫瘍は一次精巣がんを有する96例（7.0%）患者に発症した。結果：最も頻繁な二次悪性腫瘍は精巣がんであった（標準発生比27.4、n=64）。一次精巣セミノーマ後に有意に高い発症が観察された。前立腺がんは10例の患者に出現し（標準発生比5.2）、平均年齢は54.9歳であり、一方スロバキアの典型的な年齢は71.4歳であった。腎臓がんは6例の患者で発症し、有意に高い標準発生比は一次非セミノーマのみの後に登録された。患者の平均年齢は48.5歳であり、一方スロバキアの全男性患者の典型的な年齢は62.4歳であった。他の二次悪性腫瘍は有意に高い標準発生比を有さなかった。大腸がんは一次精巣がんを有する8例の患者に出現し、平均年齢は56.0歳であり、一方スロバキアの男性患者における一次大腸がんの典型的な年齢は67.1歳であった。他の非精巣腫瘍は8例の患者に出現した。二次悪性腫瘍は精巣摘除術のみの後に患者の1.5%に発症し、放射線療法の後に4.3%に、化学療法の後に5.0%に、合併した化学放射線療法の後に4.4%に発症した。結論：予備的分析は一般集団との比較で一次精巣がんを有する患者における二次悪性腫瘍発症の増加を示唆し、二次悪性腫瘍診断時にもより若年年齢で発症する。",
+    "abstract_ja": "目的：本研究の目的は、異なる治療を受けた精巣がんの長期生存者について、治療法、患者年齢、二次悪性腫瘍(SM)の発生との相関を分析することである。対象と方法：1970年から2012年までに追跡された、異なる後続治療を受けた原発性精巣がんの患者1,367例を対象とした。SMの発生は標準化発生比(SIR)で解析した。結果：原発性精巣がん患者のうち96例(7.0%)でSMが発生した。最も多いSMは精巣がん(SIR 27.4、64例)で、原発性精巣セミノーマの後に有意に高い発生率がみられた。前立腺がんは10例にみられ(SIR 5.2)、平均年齢は54.9歳であったが、スロバキアにおける典型的な発症年齢は71.4歳であった。腎がんは6例にみられ、原発性非セミノーマの後にのみ有意に高いSIRが認められた。平均年齢は48.5歳で、スロバキアの男性全体の典型的な年齢は62.4歳であった。他のSMでは有意に高いSIRはみられなかった。大腸がんは原発性精巣がん患者8例にみられ、平均年齢は56.0歳で、スロバキアの原発性大腸がん男性の典型的な年齢は67.1歳であった。他の非精巣腫瘍は8例にみられた。SMは、精巣摘除術のみの患者では1.5%、放射線療法後では4.3%、化学療法後では5.0%、化学放射線療法後では4.4%に発生した。結論：予備的な解析では、原発性精巣がん患者は一般集団と比べてSMの発生が多く、SMの診断年齢も若いことが示唆された。",
     "added_at": "2026-09-29",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -49,7 +49,7 @@
   {
     "id": "pmid-24095908",
     "title": "Adult immunohistochemical markers fail to detect intratubular germ cell neoplasia in prepubertal boys with cryptorchidism.",
-    "title_ja": "停留精巣を有する思春期前男児の精管内胚細胞新生物検出における成人免疫組織化学マーカーの限界",
+    "title_ja": "停留精巣の男児における成人用免疫組織化学マーカーによる精細管内胚細胞腫瘍のスクリーニングの限界",
     "authors": [
       "Kvist K",
       "Clasen-Linde E",
@@ -65,10 +65,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "This study systematically evaluates immunohistochemical markers for detecting intratubular germ cell neoplasia (ITGCN), a precursor to testicular germ cell cancer in prepubertal boys with cryptorchidism. Testing 236 testicular biopsies from 170 boys, the authors found that adult-standard placental alkaline phosphatase (PLAP) and Oct3/4 markers show high false-positive rates in young children, significantly limiting their diagnostic utility for ITGCN screening before typical orchiopexy age.",
-    "summary_ja": "停留精巣を有する思春期前男児の精管内胚細胞新生物検出における免疫組織化学マーカーの有用性を検討。170例男児の236の精巣生検標本で検証し、成人標準のPLAPおよびOct3/4マーカーは小児では偽陽性率が高く、診断有用性は限定的と判断。",
+    "summary_en": "A study of 236 testicular biopsies from 170 boys aged 1 month to 15 years who underwent surgery for cryptorchidism, assessing immunohistochemical markers used for adult intratubular germ cell neoplasia. Placental-like alkaline phosphatase and C-kit staining were common in infants and declined with age. Oct3/4 and D2-40 staining appeared only up to about 1 year 7 months. The authors conclude that adult IHC markers cannot be used alone to screen for intratubular germ cell neoplasia in male infants with cryptorchidism, because positive staining is common in this age group. They also suggest that fetal origin is implausible.",
+    "summary_ja": "停留精巣で手術を受けた生後1か月から15歳までの男児170例の精巣生検236検体を検討した。成人用の免疫組織化学マーカーは乳児で陽性率が高く、単独では精細管内胚細胞腫瘍のスクリーニングに使えないと結論づけた。胎児期に生じるとは考えにくいとも述べている。",
     "abstract": "PURPOSE: Intratubular germ cell neoplasia is a precursor to testicular germ cell cancer. The condition is characterized by large germ cells with large nuclei with a hyperchromatic, coarse chromatin pattern, large prominent nucleoli and abundant pale cytoplasm. In prepubertal boys these cells are located centrally and peripherally mixed with normal cells in the seminiferous tubules. We evaluated the impact of adult intratubular germ cell neoplasia marking immunohistochemistry in screening for intratubular germ cell neoplasia in boys with cryptorchidism. MATERIALS AND METHODS: Histology sections of 236 testicular biopsies were retrieved from 170 boys 1 month to 15 years old operated on for cryptorchidism (excluding disorders of sex development). Specimens were incubated with primary antibodies, including anti-placental-like alkaline phosphatase, anti-Oct3/4, anti-C-kit and anti-D2-40 receptor. RESULTS: A 1-year, 1-month-old boy had intratubular germ cell neoplasia and all positive markers. The prevalence of placental-like alkaline phosphatase positive staining of germ cells in testicular biopsies was 98% in boys younger than 1 year, 82% in those 1 to less than 2 years old, 74% in those 2 to less than 3 years old and 60% in those 3 to 15 years. Similarly the prevalence of C-kit positive staining was 71% in boys younger than 1 year, 49% in those 1 to less than 2 years, 16% in those 2 to less than 3 years and 34% in those 3 to 15 years. Placental-like alkaline phosphatase negative germ cells did not express any of the other described antigens. In none of the 116 testes from boys older than 1 year and 7 months were any Oct3/4 or D2-40 positive germ cells identified. Up to that age 33% and 8% of biopsies were Oct3/4 and D2-40 positive, respectively. CONCLUSIONS: Adult intratubular germ cell neoplasia/cancer immunohistochemical markers cannot be used alone for intratubular germ cell neoplasia screening in male infants with cryptorchidism because positive immunohistochemistry is commonly seen within this age group, when most orchiopexies are performed. It is generally not plausible that intratubular germ cell neoplasia originates during fetal development in patients with cryptorchidism.",
-    "abstract_ja": "目的：精管内胚細胞新生物は精巣胚細胞腫瘍の前駆体である。この状態は、大きな細胞核を有する大きな胚細胞、過色素性で粗い染色質パターン、大きく著明な核小体、および豊富な淡色細胞質を特徴とする。思春期前男児では、これらの細胞は精細管において正常細胞と混在する中央および末梢に位置している。停留精巣を有する男児における精管内胚細胞新生物スクリーニングにおける成人精管内胚細胞新生物マーキング免疫組織化学の影響を評価した。材料と方法：停留精巣で手術を受けた生後1ヶ月から15歳の170人の男児からの236の精巣生検の組織学的切片を回収した（性分化障害を除く）。標本は、抗胎盤様アルカリホスファターゼ、抗Oct3/4、抗C-kit、および抗D2-40受容体を含む一次抗体とともにインキュベートされた。結果：生後1年1ヶ月の男児は精管内胚細胞新生物およびすべての陽性マーカーを有していた。精巣生検における胎盤様アルカリホスファターゼ陽性染色の有病率は1歳未満の男児で98%、1～2歳未満で82%、2～3歳未満で74%、3～15歳で60%であった。同様にC-kit陽性染色の有病率は1歳未満で71%、1～2歳未満で49%、2～3歳未満で16%、3～15歳で34%であった。胎盤様アルカリホスファターゼ陰性胚細胞は他の記載された抗原を発現しなかった。1年7ヶ月以上の116の精巣のいずれにおいても、Oct3/4またはD2-40陽性胚細胞は同定されなかった。その年齢までは、生検の33%および8%がそれぞれOct3/4およびD2-40陽性であった。結論：成人精管内胚細胞新生物/がん免疫組織化学マーカーは、本年齢群で免疫組織化学が一般的に見られ、ほとんどの精巣固定術が実施される年齢で精管内胚細胞新生物スクリーニングのために男性乳幼児の停留精巣では単独では使用できない。精管内胚細胞新生物が停留精巣の患者で胎児発生中に発症することは一般的にもっともらしくない。",
+    "abstract_ja": "目的：精細管内胚細胞腫瘍は、精巣胚細胞がんの前駆病変である。この病変は、大型の核と粗大な染色質、目立つ大型の核小体、豊富な淡明な細胞質を持つ大型の胚細胞が特徴である。小児では、これらの細胞は精細管の中心部と周辺部に、正常細胞と混在して位置する。停留精巣の男児における精細管内胚細胞腫瘍のスクリーニングに、成人の精細管内胚細胞腫瘍/がんの免疫組織化学マーカーが与える影響を評価した。材料と方法：停留精巣の手術を受けた生後1か月から15歳までの男児170例から、精巣生検標本236検体の組織切片を収集した（性分化疾患を除く）。標本は、胎盤型アルカリホスファターゼ、Oct3/4、C-kit、D2-40受容体に対する一次抗体でインキュベートした。結果：生後1年1か月の男児に精細管内胚細胞腫瘍があり、すべてのマーカーが陽性であった。生検の胚細胞における胎盤型アルカリホスファターゼ陽性染色の割合は、1歳未満で98%、1歳から2歳未満で82%、2歳から3歳未満で74%、3歳から15歳で60%であった。C-kit陽性染色の割合は、1歳未満で71%、1歳から2歳未満で49%、2歳から3歳未満で16%、3歳から15歳で34%であった。胎盤型アルカリホスファターゼ陰性の胚細胞は、他のいずれの抗原も発現していなかった。生後1年7か月を超える男児の116精巣では、Oct3/4またはD2-40陽性の胚細胞は認められなかった。その年齢までは、生検の33%がOct3/4陽性、8%がD2-40陽性であった。結論：成人の精細管内胚細胞腫瘍/がんの免疫組織化学マーカーは、停留精巣の男性乳児において精細管内胚細胞腫瘍のスクリーニングに単独では用いられない。陽性染色はこの年齢層で一般的に見られ、この年齢は最も多くの精巣固定術が行われる時期だからである。停留精巣の患者において、精細管内胚細胞腫瘍が胎児期に生じることは一般的にありえないと考えられる。",
     "added_at": "2026-09-29",
     "jif_tier": "high",
     "relevance_status": "kept",
@@ -91,7 +91,7 @@
   {
     "id": "pmid-32789302",
     "title": "A Unique Case of Orthostasis in a Patient with Testicular Choriocarcinoma.",
-    "title_ja": "精巣絨毛癌患者における起立困難の稀な症例",
+    "title_ja": "精巣絨毛癌患者における起立性低血圧のまれな一例",
     "authors": [
       "Kyrouac D",
       "Lenihan DJ",
@@ -76450,7 +76450,7 @@
   {
     "id": "pmid-23628310",
     "title": "Effect of the timing of orchiectomy on survival in patients with metastatic germ cell tumors of testis.",
-    "title_ja": "精巣転移性胚細胞腫瘍患者における精巣摘除術の施行時期が生存率に及ぼす影響",
+    "title_ja": "転移性精巣胚細胞腫瘍における精巣摘除術の時期が生存に及ぼす影響",
     "authors": [
       "Fedyanin M",
       "Tryakin A",
@@ -76469,10 +76469,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Retrospective analysis of 1,483 metastatic testicular germ cell tumor patients examining orchiectomy timing. Delayed orchiectomy after completion of induction chemotherapy associated with better 3-year overall survival (88%) compared to orchiectomy during chemotherapy (39-67%). Delayed approach maintains chemotherapy dose intensity.",
-    "summary_ja": "進行転移性精巣胚細胞腫瘍患者1,483例を対象に精巣摘除術の施行時期が生存率に及ぼす影響を検討。導入化学療法完了後の精巣摘除術は、導入中の施行と比較して3年全生存率が88%と優れていた。遅延精巣摘除術により化学療法の用量強度を維持。",
+    "summary_en": "This retrospective analysis of 1,483 chemotherapy-naive patients with advanced testicular germ cell tumors treated from 1986 to 2009 examined the effect of delayed orchiectomy on survival. Delayed orchiectomy was performed in 71 patients, most with nonseminomatous tumors, at various points during or after chemotherapy. Patients who underwent orchiectomy after completing chemotherapy had better survival, and their specimens showed mature teratoma or tumor necrosis. The authors conclude that orchiectomy performed with other surgery after induction chemotherapy was associated with better overall survival than orchiectomy during induction.",
+    "summary_ja": "1986〜2009年に治療された進行精巣胚細胞腫瘍1,483例の後方視的解析。化学療法中の遅延精巣摘除術の時期と生存を検討した。化学療法終了後に摘除した群で予後が良好であり、病理では成熟奇形腫や腫瘍壊死が認められた。化学療法中の摘除は、治療強度の低下を招いた可能性がある。",
     "abstract": "OBJECTIVES: Classically, orchiectomy (OE) is the first step of treatment in patients with metastatic germ cell tumors (mGCTs) of testis. However, some patients have severe symptoms of disease, which require immediate beginning of chemotherapy (CT) followed by OE. This retrospective analysis was performed to find the effect of time constraints of delayed OE on survival in patients with mGCT. METHODS AND MATERIALS: We analyzed the data of 1,483 CT-naive patients with advanced mGCT of the testis treated in our Department from 1986 to 2009. Delayed OE was performed on 71 (4.8%) patients: seminoma in 8 patients (11.2%), nonseminomatous tumor in 50 patients (70.4%), and unknown tumor histology in 13 patients (18.4%). Twenty percent, 40%, and 40% of patients belonged to good, intermediate, and poor International Germ Cell Cancer Consensus Group prognostic groups, respectively. Median time from the beginning of the CT to OE was 18 (range, 1-250) days. OE was performed on 39 (55%), 21 (29.5%), and 11 (15.5%) patients during cycle 1, cycle 2 to completion of CT, and after the finishing of induction CT, respectively. Median follow-up time was 156 (range, 3-241) months. Etoposide and cisplatin-based CTs were received by 66 patients (93%). RESULTS: Three-year overall survival (OS) of all 1,483 patients was 75%. An excellent primary tumor response to CT was observed among the patients, who had delayed OE after completion of CT (n = 11): only mature teratoma (n = 4) and tumor necrosis (n = 7) were found. The 3-year OS in patients with delayed OE was 63%. OE performed after completion of CT was associated with better prognosis. The 3-year OS in patients with delayed OE performed during the cycle 1 (group 1) was 67%, cycle 2 to completion of CT (group 2) was 39%, and after finishing of CT (group 3) was 88% (groups 1 vs. 3: hazard ratio 3.7, 95% confidence interval 0.69-10.1, P = 0.15; groups 2 vs. 3: P = 0.01, hazard ratio 8.1, 95% confidence interval 1.32-18.,72). It seems that if OE had been performed during CT, the beginning of the successive cycle was delayed and dose intensity of CT was decreased. CONCLUSIONS: In case of severe symptoms of disease, which require an immediate start of CT, performing OE simultaneously with other surgeries after completion of induction CT was associated with better OS, when compared with performing OE during induction CT.",
-    "abstract_ja": "【目的】古典的に精巣転移性胚細胞腫瘍(mGCT)患者における精巣摘除術(OE)は治療の最初のステップ。しかし一部患者は疾患の重篤な症状があり、化学療法(CT)の即座の開始が必要で、その後OEが行われる。本後方視的分析はmGCT患者における遅延OEが生存率に及ぼす影響を明らかにするために実施。【方法】1986年から2009年に当科で治療された精巣の進行mGCT患者1,483例のCT未治療患者のデータを分析。遅延OEは71例(4.8%)で実施。【結果】全1,483患者の3年全生存率(OS)は75%。CT完了後に遅延OEを受けた患者(n=11)に優れた初期腫瘍CTへの反応が観察:成熟奇形腫(n=4)および腫瘍壊死(n=7)のみが認められた。遅延OE患者の3年OSは63%。CT完了後に実施されたOEはより良い予後と関連。サイクル1中に実施された遅延OE患者の3年OS(グループ1)は67%、サイクル2からCT完了まで(グループ2)は39%、CT完了後(グループ3)は88%。OEがCT中に実施された場合、次のサイクルの開始が遅延し、CTの用量強度が低下。【結論】疾患の重篤な症状がありCTの即座の開始を必要とする場合、導入CT完了後にOEを実施することはより良いOSと関連。",
+    "abstract_ja": "目的:精巣の転移性胚細胞腫瘍(mGCT)の治療では、通常、精巣摘除術(OE)が最初の治療ステップとなる。しかし、重篤な症状を有する患者では、速やかに化学療法(CT)を開始し、その後にOEを行う必要がある。本後方視的解析は、mGCTの患者において、OEを遅らせた場合の生存への影響を明らかにするために行った。方法と材料:1986年から2009年に当科で治療された、精巣の進行mGCTを有する化学療法未治療の1,483例のデータを解析した。遅延OEは71例(4.8%)で行われた。組織型は、セミノーマ8例(11.2%)、非セミノーマ性腫瘍50例(70.4%)、組織型不明13例(18.4%)であった。International Germ Cell Cancer Consensus Group(IGCCCG)の予後分類では、良好群20%、中間群40%、不良群40%であった。CT開始からOEまでの期間の中央値は18日(範囲1〜250日)であった。OEは、1サイクル目で39例(55%)、2サイクル目からCT完了までに21例(29.5%)、CT終了後に11例(15.5%)で施行された。追跡期間の中央値は156か月(範囲3〜241か月)であった。71例中66例(93%)はエトポシドおよびシスプラチンを基にしたCTを受けた。結果:全1,483例の3年全生存期間(全生存率)は75%であった。CT終了後にOEを施行した患者(11例)では、原発腫瘍のCTに対する反応は優れていた。成熟奇形腫(4例)と腫瘍壊死(7例)のみが認められた。遅延OEを受けた患者の3年全生存期間(全生存率)は63%であった。CT完了後にOEを施行した群は予後が良好であった。1サイクル目に遅延OEを施行した群(群1)の3年全生存期間(全生存率)は67%、2サイクル目からCT完了までの群(群2)は39%、CT終了後の群(群3)は88%であった(群1対群3:ハザード比3.7、95%信頼区間0.69〜10.1、P=0.15;群2対群3:P=0.01、ハザード比8.1、95%信頼区間1.32〜18.72)。OEをCT中に行った場合、次サイクルの開始が遅れ、CTの用量強度が低下したと考えられる。結論:重篤な症状のためCTを速やかに開始する必要がある場合、導入CT完了後にOEを他の手術と同時に行うことは、導入CT中にOEを行う場合と比べて、全生存期間の改善と関連していた。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76501,7 +76501,7 @@
   {
     "id": "pmid-23694758",
     "title": "Paraneoplastic neurological disorders in children with benign ovarian tumors.",
-    "title_ja": "良性卵巣腫瘍を有する小児における傍腫瘍性神経学的障害",
+    "title_ja": "良性卵巣腫瘍を有する小児における腫瘍随伴性神経疾患",
     "authors": [
       "Hsu MH",
       "Huang CC",
@@ -76521,10 +76521,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Retrospective study of paraneoplastic neurological disorders (PND) in 133 children with benign ovarian tumors, mostly mature teratomas. Six patients (4.5%) developed neuropsychiatric manifestations; 2.2% had serious PND including anti-NMDAR encephalitis. Tumor removal and immunotherapy improved outcomes.",
-    "summary_ja": "良性卵巣腫瘍(主に成熟奇形腫)を有する小児133例における傍腫瘍性神経学的疾患の発生頻度を調査。6例(4.5%)が神経精神症状を呈し、2.2%が重篤なPND(anti-NMDAR脳炎を含む)を発症。腫瘍摘除と免疫療法で予後が改善。",
+    "summary_en": "This retrospective chart review of 133 girls with benign ovarian tumors, mostly mature teratomas, found neuropsychiatric paraneoplastic disorders in 4.5% and serious paraneoplastic neurological disorders in 2.2%, including anti-NMDA receptor encephalitis in two. All serious cases improved after tumor removal, but the child who did not receive immunotherapy had lasting sequelae. The authors recommend searching for ovarian tumors in adolescent girls with unexplained subacute neurological presentations and including immunotherapy in treatment.",
+    "summary_ja": "良性卵巣腫瘍(主に成熟奇形腫)を有する小児133例の後方視的検討である。神経精神症状は4.5%に、重篤な腫瘍随伴性神経疾患は2.2%(抗NMDA受容体脳炎2例を含む)に認められた。腫瘍摘出後に改善したが、免疫療法を行わなかった1例では後遺症が残った。原因不明の亜急性神経症状を呈する思春期女子では卵巣腫瘍の検索と免疫療法の併用を勧めている。",
     "abstract": "AIM: Paraneoplastic neurological diseases (PND) are rare, but potentially treatable disorders. Paraneoplastic encephalitis is rapidly emerging as an important but likely under-recognized condition in children. The aim of this study was to assess the prevalence and spectrum of PND in children with benign ovary tumor and the long-term outcome. PATIENTS AND METHODS: We retrospectively reviewed the charts of all female patients below 18years of age diagnosed with a benign ovarian tumor proven by pathology between January 1993 and December 2010. All the clinical symptoms developed within 5years of tumor diagnosis and the related investigations were recorded. RESULTS: There were total 133 children and adolescents with benign ovarian tumors, mostly mature teratoma. Six patients (4.5%) had neuropsychiatric manifestations and all but one were beyond age 10years. The most common neuropsychiatric presentations were depression or low mood (84%), headache (50%), mutism (50%), hypoventilation (50%), seizures (30%), hallucination (30%), vomiting and hypersalivation (30%). Three patients (2.2%) had serious PND including acute disseminated encephalomyelitis in 1 and anti-N-methyl-d-aspartate receptor (NMDAR) encephalitis in 2. Although all of three improved after tumor removal, one without immunotherapy had neurological sequelae and prolonged ICU stay. CONCLUSION: The prevalence of PND in benign ovary tumor is not so uncommon in children. It is important to survey ovary tumors in female adolescents with subacute presentation of multiple-level involvement of neuraxis where no clear alternate diagnosis is possible. Treatment of serious PND associated with ovary tumors should include immunotherapy in addition to tumor removal.",
-    "abstract_ja": "【目的】傍腫瘍性神経学的疾患(PND)は稀であるが潜在的に治療可能。傍腫瘍性脳炎は小児における重要な被認識過少条件として急速に出現。本研究は良性卵巣腫瘍を有する小児のPNDの有病率とスペクトラムおよび長期転帰を評価。【方法】1993年1月から2010年12月の間に病理学的に証明された良性卵巣腫瘍と診断された18歳未満の全女性患者のカルテを後方視的にレビュー。【結果】良性卵巣腫瘍を有する小児および思春期は合計133例で主に成熟奇形腫。6患者(4.5%)が神経精神症状を呈しており、全て10歳以上。最も一般的な神経精神的プレゼンテーションは抑うつまたは落ち込み(84%)、頭痛(50%)、緘黙(50%)、低換気(50%)、痙攣(30%)。3患者(2.2%)が重篤なPND(急性散在性脳髄炎1例およびanti-NMDAR脳炎2例)を有していた。3例すべてが腫瘍摘除後に改善。【結論】良性卵巣腫瘍におけるPNDの有病率は小児ではそれほど一般的ではない。明確な代替診断のない神経軸の複数レベル関与の亜急性発症を有する思春期女性における卵巣腫瘍の調査が重要。",
+    "abstract_ja": "目的：腫瘍随伴性神経疾患(PND)は稀だが治療可能な疾患である。腫瘍随伴性脳炎は、小児において重要であるが見過ごされがちな疾患として急速に認識されつつある。本研究の目的は、良性卵巣腫瘍を有する小児におけるPNDの有病率と病態の範囲、および長期予後を評価することであった。対象と方法：1993年1月から2010年12月までに、病理学的に良性卵巣腫瘍と診断された18歳未満の女性患者全員のカルテを後方視的に調べた。診断から5年以内に発症したすべての臨床症状と関連する検査を記録した。結果：良性卵巣腫瘍を有する小児・思春期患者は計133例で、大部分は成熟奇形腫であった。6例(4.5%)に神経精神症状が認められ、1例を除く全例が10歳以上であった。最も多い神経精神症状は、抑うつまたは気分の低下(84%)、頭痛(50%)、無言症(50%)、低換気(50%)、けいれん(30%)、幻覚(30%)、嘔吐と唾液分泌過多(30%)であった。3例(2.2%)に重篤なPNDが認められ、急性散在性脳脊髄炎が1例、抗NMDA受容体脳炎(抗NMDAR脳炎)が2例であった。3例とも腫瘍摘出後に改善したが、免疫療法を行わなかった1例では神経学的後遺症と長期のICU滞在が残った。結論：良性卵巣腫瘍に伴うPNDの有病率は小児でも稀ではない。思春期女子で、神経軸の複数レベルに及ぶ亜急性の症状があり、他に明確な鑑別診断がつかない場合は、卵巣腫瘍の検索が重要である。卵巣腫瘍に関連する重篤なPNDの治療には、腫瘍摘出に加えて免疫療法を含めるべきである。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76563,10 +76563,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case report of 9-year-old girl with anti-NMDAR encephalitis associated with ovarian teratoma. Presented with behavioral changes and severe extrapyramidal symptoms of this paraneoplastic neurological syndrome. Following immunomodulating therapies and tumor management, patient made slow but good recovery.",
-    "summary_ja": "卵巣奇形腫に関連する抗NMDA受容体脳炎を有する9歳女児の症例報告。腫瘍随伴性神経症候群の行動変化と重度の錐体外路症状で発症。免疫調節療法と腫瘍管理後、患者はゆっくりながら良好な回復を遂げた。",
+    "summary_en": "This case report describes a 9-year-old girl with behavioral changes and severe extrapyramidal symptoms caused by anti-NMDA receptor encephalitis associated with an ovarian teratoma. The authors review the syndrome, which is frequently linked to ovarian teratoma and is increasingly recognized in children and adolescents. Favorable prognostic factors include the presence of a tumor, prompt treatment and avoidance of intensive care admission. She received several immunomodulatory therapies and made a slow but good recovery.",
+    "summary_ja": "卵巣奇形腫に伴う抗NMDA受容体脳炎を発症した9歳女児の症例報告。行動変化と重度の錐体外路症状を呈した。複数の免疫調節療法により、ゆっくりではあるが良好に回復した。予後良好因子として腫瘍の存在や速やかな治療が挙げられ、小児でも早期認識が重要とされている。",
     "abstract": "Anti-N-methyl-D-aspartate receptor (anti-NMDAR) encephalitis is an auto-immune and paraneoplastic encephalitis which generally affects young adults. It is a multistage illness, with prominent extrapyramidal, neuropsychiatric and autonomic symptoms. The syndrome is frequently associated with an ovarian teratoma. Recently, it has become evident that anti-NMDAR encephalitis is more common in children and adolescents than was previously believed. Prognostic factors that determine a good outcome are presence of a tumour, prompt treatment and no need for admission to an intensive care unit. Increased awareness among paediatricians of this potentially life-threatening disease is important because early recognition and treatment will improve the patients' chances of a good clinical outcome. In this case report, we describe a 9-year-old girl with behavioural changes and severe extrapyramidal symptoms due to anti-NMDAR encephalitis associated with an ovarian teratoma. She was treated with a variety of immunomodulating therapies and made a slow, but good recovery.",
-    "abstract_ja": "抗N-メチル-D-アスパラギン酸受容体(抗NMDA受容体)脳炎は自己免疫性および腫瘍随伴性脳炎であり、一般的に若年成人に影響を与える多段階的な疾患である。錐体外路症状、精神神経症状および自律神経症状が顕著である。本症候群は頻繁に卵巣奇形腫に関連している。最近、抗NMDA受容体脳炎は以前に信じられていたより小児および青少年にはるかに多く認められることが明らかになった。良好な転帰を決定する予後因子は腫瘍の存在、迅速な治療、および集中治療室への入院の必要がないことである。小児科医の間でこの潜在的に生命を脅かす疾患に対する認識の向上は重要である。なぜなら早期認識と治療により患者の良好な臨床転帰の可能性が改善されるからである。本症例報告では、抗NMDA受容体脳炎に関連する卵巣奇形腫による行動変化と重度の錐体外路症状を有する9歳の女児について述べる。彼女は様々な免疫調節療法で治療を受け、ゆっくりではあるが良好な回復を遂げた。",
+    "abstract_ja": "抗N-メチル-D-アスパラギン酸受容体(抗NMDAR)脳炎は、自己免疫性かつ傍腫瘍性の脳炎であり、一般的に若年成人に生じる。多段階の経過をたどる疾患であり、錐体外路症状、神経精神症状、自律神経症状が顕著である。本症候群は卵巣奇形腫と高頻度に関連する。近年、抗NMDAR脳炎は従来考えられていたよりも小児や思春期の患者に多いことが明らかになってきた。良好な転帰を決める予後因子は、腫瘍の存在、速やかな治療、集中治療室への入室が不要であることである。小児科医がこの生命を脅かしうる疾患を認識することが重要であり、早期の認識と治療が良好な臨床転帰の可能性を高める。本症例報告では、卵巣奇形腫に伴う抗NMDAR脳炎を発症した9歳女児の、行動変化と重度の錐体外路症状について記述する。様々な免疫調節療法により治療し、ゆっくりではあるが良好に回復した。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76618,7 +76618,7 @@
   {
     "id": "pmid-23797234",
     "title": "SPECT/CT of metastatic struma ovarii.",
-    "title_ja": "転移性卵巣甲状腺腫のSPECT/CT",
+    "title_ja": "転移性卵巣甲状腺腫のSPECT/CT所見",
     "authors": [
       "Koo PJ",
       "Klingensmith WC 3rd",
@@ -76633,10 +76633,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case report of 41-year-old female with metastatic struma ovarii stage IV. Imaging revealed multiple right lower quadrant masses initially thought to be metastatic follicular thyroid cancer. Thyroidectomy showed no primary malignancy; ovarian evaluation confirmed struma ovarii diagnosis. SPECT/CT imaging identified I-131-avid peritoneal nodules.",
-    "summary_ja": "41歳女性の転移性卵巣甲状腺腫の症例。右下腹部に多発腫瘤を認め、甲状腺がんと推定されたが、甲状腺全摘術で原発巣を認めず、卵巣検査で卵巣甲状腺腫と診断。第二回放射性ヨウ素治療後のSPECT/CTで転移性卵巣甲状腺腫の複数の腹膜結節を認めた。",
+    "summary_en": "This case report describes a 41-year-old woman with metastatic struma ovarii, initially presenting with masses consistent with metastatic follicular thyroid cancer. After thyroidectomy and two radioiodine treatments, SPECT/CT detected multiple iodine-avid peritoneal nodules. One nodule near the spleen would likely have been missed without hybrid imaging. The case highlights the value of SPECT/CT in detecting small metastatic lesions in patients with struma ovarii.",
+    "summary_ja": "41歳女性の転移性卵巣甲状腺腫の症例報告である。甲状腺全摘後、2回のヨウ素131治療を受け、その後のSPECT/CTで多数のヨウ素集積性腹膜結節が検出された。脾臓近傍の1病変は、ハイブリッド画像がなければ見落とされたと考えられる。小さな転移病変の検出におけるSPECT/CTの有用性を示す。",
     "abstract": "A 41-year-old woman presented with multiple right lower quadrant masses which were removed and consistent with metastatic follicular thyroid cancer. Thyroidectomy revealed no primary malignancy and evaluation of her ovaries was positive for struma ovarii. The patient was diagnosed with metastatic struma ovarii stage IV. Nine days following the patient's second therapy with I for recurrent disease, planar and SPECT/CT imaging demonstrated multiple I avid peritoneal nodules. At least one of them, located along the medial margin of the spleen, would have been difficult to diagnose without hybrid SPECT/CT imaging.",
-    "abstract_ja": "41歳女性は右下腹部の多発腫瘤を呈して来院。腫瘤は除去され転移性甲状腺濾胞がんと一致していた。甲状腺全摘術により原発悪性腫瘍を認めず、卵巣評価で卵巣甲状腺腫が陽性だった。患者は転移性卵巣甲状腺腫ステージIVと診断。患者の再発疾患に対する2回目のヨウ素131治療の9日後、平面およびSPECT/CT画像検査で複数の集積腹膜結節を示した。脾臓の内側辺縁に沿って位置する結節はハイブリッドSPECT/CT画像検査がなければ診断が困難であったであろう。",
+    "abstract_ja": "41歳の女性が、右下腹部の複数の腫瘤で受診した。これらを切除したところ、転移性濾胞性甲状腺癌と矛盾しない所見であった。甲状腺全摘術では原発性悪性腫瘍は認められなかったが、卵巣の評価で卵巣甲状腺腫が認められた。患者は転移性卵巣甲状腺腫(病期IV)と診断された。再発疾患に対する2回目のヨウ素131(I-131)治療の9日後、平面像とSPECT/CT画像で、複数のヨウ素集積性腹膜結節が認められた。そのうち少なくとも1つは脾臓の内側縁に沿って位置しており、ハイブリッドSPECT/CT画像がなければ診断は困難であったと考えられる。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76659,7 +76659,7 @@
   {
     "id": "pmid-23828847",
     "title": "Acquired supravalvular pulmonary stenosis due to extrinsic compression by a mediastinal dermoid cyst.",
-    "title_ja": "縦隔類皮嚢腫による外部圧迫に伴う後天性肺弁上狭窄症",
+    "title_ja": "縦隔類皮嚢腫による外部からの圧迫に起因した後天性弁上部肺動脈狭窄",
     "authors": [
       "Singh J",
       "Singh H",
@@ -76674,10 +76674,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case report of 23-year-old female with anterior mediastinal cystic mass compressing main pulmonary artery. Patient presented with 6-month history of dull aching chest pain. Echocardiography demonstrated compression. Surgical resection via left anterolateral thoracotomy performed with uneventful recovery.",
-    "summary_ja": "前縦隔に位置する嚢胞性腫瘤により肺動脈が圧迫された23歳女性の症例。6ヶ月間の鈍痛を主訴に来院。心エコーで主肺動脈を圧迫する前縦隔腫瘤を認めた。左前側方開胸術により腫瘤を摘除。",
+    "summary_en": "This case report describes a 23-year-old woman with six months of chest pain caused by a large anterior mediastinal cystic mass that compressed the main pulmonary artery, producing acquired supravalvular pulmonary stenosis. The mass was identified on echocardiography, and the authors note that such compression rarely causes murmurs, which makes diagnosis difficult. The lesion was a mediastinal dermoid cyst, and she underwent surgery via a left anterolateral thoracotomy with an uneventful recovery. The report highlights mediastinal tumors as a rare cause of acquired pulmonary stenosis.",
+    "summary_ja": "縦隔の類皮嚢腫(成熟奇形腫)が主肺動脈を外から圧迫し、後天性の弁上部肺動脈狭窄を生じた23歳女性の症例報告。胸痛が6か月続き、心エコーで大きな前縦隔嚢胞性腫瘤が確認された。左前側方開胸で切除され、経過は良好であった。縦隔腫瘍は後天性肺動脈狭窄の稀な原因である。",
     "abstract": "Acquired pulmonary stenosis is rare. When it occurs, it usually results from compression of the pulmonary artery or the heart by a mediastinal tumour. As these masses rarely cause compression that results in murmurs, it is hard to make a diagnosis. We describe a 23-year-old female patient who presented with dull, aching chest pain lasting for 6 months. Echocardiography showed a large anterior mediastinal cystic mass compressing the main pulmonary artery. She was operated through a left anterolateral thoracotomy and had an uneventful recovery.",
-    "abstract_ja": "後天性肺狭窄は稀である。発生する場合、通常は縦隔腫瘍による肺動脈または心臓の圧迫に由来する。これらの腫瘤が圧迫により雑音をもたらすことはまれであるため、診断は困難である。6ヶ月間続く鈍い胸痛を呈した23歳女性患者について述べる。心エコーで主肺動脈を圧迫する大きな前縦隔嚢胞性腫瘤を示した。患者は左前側方開胸術により手術。",
+    "abstract_ja": "後天性肺動脈狭窄はまれである。生じる場合、通常は縦隔腫瘍による肺動脈または心臓の圧迫が原因である。このような腫瘤は雑音を生じるほどの圧迫を起こすことがまれであるため、診断は困難である。23歳の女性が、6か月間続く鈍痛性の胸痛を訴えて受診した。心エコー検査で、主肺動脈を圧迫する大きな前縦隔嚢胞性腫瘤が認められた。左前側方開胸術を施行し、術後経過は順調であった。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76743,7 +76743,7 @@
   {
     "id": "pmid-23857215",
     "title": "CD10 is frequently expressed in classical seminomas.",
-    "title_ja": "古典的セミノーマにおけるCD10頻繁発現",
+    "title_ja": "古典的セミノーマにおけるCD10の高頻度発現",
     "authors": [
       "Del Sordo R",
       "Ascani S",
@@ -76760,10 +76760,10 @@
     "tags": [
       "基礎・トランスレーショナル"
     ],
-    "summary_en": "Immunohistochemistry study of CD10 expression in 135 testicular germ cell tumors. CD10 positive in 92% of seminomas and intratubular germ cell neoplasia but negative in embryonal carcinoma, teratoma, and spermatocytic seminoma. CD10 useful marker to differentiate seminoma from other GCT forms.",
-    "summary_ja": "135例の精巣胚細胞腫瘍におけるCD10発現に関する免疫組織化学的研究。92%のセミノーマおよび精細管内胚細胞新生物で陽性、胎児性癌、奇形腫、精子細胞セミノーマで陰性。CD10は胚細胞腫瘍形態の鑑別に有用。",
+    "summary_en": "This immunohistochemical study evaluates CD10 expression in 135 testicular germ cell tumors. CD10 was positive in 92% of pure seminomas and 67% of seminomatous components of mixed tumors, and was consistently present in intratubular germ cell neoplasia. Embryonal carcinoma, teratoma and anaplastic seminoma were negative. The authors suggest CD10 may help distinguish seminoma from other testicular germ cell tumors and assess the seminomatous component of mixed tumors.",
+    "summary_ja": "精巣胚細胞腫瘍135例で免疫組織化学的にCD10の発現を検討した研究である。セミノーマの92%、混合型腫瘍のセミノーマ成分の67%で陽性であった。胎児性癌や奇形腫は陰性であった。CD10はセミノーマの鑑別や、混合型腫瘍中のセミノーマ成分の評価に有用である可能性を示す。",
     "abstract": "CD10 is a cell surface metalloproteinase widely expressed in various normal tissue and in epithelial, stromal or both components of various malignancies. The aim of our study was to investigate, for the first time, the expression of CD10 in a series of 135 cases of testicular germ cell tumours in order to asses its possible diagnostic and biologic significance. The expression of CD10 was studied, using immunohistochemistry, in 96 pure forms and 39 mixed forms of germinal cell tumours of the testis. Immunostaining for CD10 was positive in 68/74 (92%) seminomas and 16/24 (67%) seminomatous component of mixed germ cell tumours. The intratubular germ cell neoplasia of the unclassified type always expressed CD10. Anaplastic seminomas, embryonal carcinomas, teratoma and spermatocytic seminomas were negative for CD10. Our findings indicate that only seminomas and intratubular germ cell neoplasia, the precursors of germ cell tumours, express CD10, but when they differentiate along embryonal, somatic, trophoblastic, yolk sac lines they lose CD10 expression. CD10 could be considered a useful marker to differentiate seminoma from other forms of testicular germ cell tumours and for a better estimation of the seminomatous component in mixed germ cell tumours.",
-    "abstract_ja": "CD10は様々な正常組織および様々な悪性腫瘍の上皮成分、間質成分、またはその両方で広く発現している細胞表面メタロプロテアーゼである。本研究の目的は、精巣の胚細胞腫瘍の一連の135例におけるCD10の発現を初めて調査し、その診断的および生物学的意義を評価することであった。免疫組織化学を用いて、精巣の96例の純粋な形態と39例の混合型胚細胞腫瘍におけるCD10の発現を検討した。CD10免疫染色は68/74(92%)のセミノーマと16/24(67%)の混合型胚細胞腫瘍のセミノーマ様成分で陽性であった。未分類型の精細管内胚細胞新生物は常にCD10を発現した。形成不全セミノーマ、胎児性癌、奇形腫および精子細胞セミノーマはCD10陰性であった。本知見は、セミノーマおよび胚細胞腫瘍の前駆体である精細管内胚細胞新生物のみがCD10を発現することを示唆しており、胎児性、体細胞性、栄養膜性、卵黄嚢系に沿って分化する時にCD10発現を失う。CD10は他の精巣胚細胞腫瘍の形態からセミノーマを区別し、混合型胚細胞腫瘍におけるセミノーマ様成分をより良く推定するための有用なマーカーとして考慮されてもよい。",
+    "abstract_ja": "CD10は、正常組織や様々な悪性腫瘍の上皮成分・間質成分に広く発現する細胞表面メタロプロテアーゼである。本研究の目的は、精巣胚細胞腫瘍135例におけるCD10の発現を検討し、その診断的・生物学的意義を評価することであった。純粋型96例と混合型39例の胚細胞腫瘍について、免疫組織化学的にCD10の発現を検討した。CD10はセミノーマ68/74例(92%)、混合型胚細胞腫瘍のセミノーマ成分16/24例(67%)で陽性であった。未分類型の精細管内胚細胞腫瘍は常にCD10陽性であった。未分化セミノーマ、胎児性癌、奇形腫、精母細胞性セミノーマはCD10陰性であった。結論として、セミノーマと精細管内胚細胞腫瘍(胚細胞腫瘍の前駆病変)のみがCD10を発現し、胎児性、体細胞性、絨毛性、卵黄嚢性の系統へ分化すると発現を失う。CD10は、セミノーマと他の精巣胚細胞腫瘍の鑑別、および混合型胚細胞腫瘍におけるセミノーマ成分のより適切な評価に有用なマーカーとなりうる。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76773,7 +76773,7 @@
   {
     "id": "pmid-23864559",
     "title": "Experience with plerixafor for hematopoietic cell mobilization in nine patients with germ cell tumors.",
-    "title_ja": "胚細胞腫瘍患者9人における造血細胞動員のためのプレリキサフォルの経験",
+    "title_ja": "胚細胞腫瘍患者9例におけるプレリキサホルによる造血幹細胞動員の経験",
     "authors": [
       "Daphne O'Hara VJ",
       "Karr AH",
@@ -76788,10 +76788,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case series of nine germ cell tumor patients receiving plerixafor plus G-CSF for hematopoietic cell mobilization during high-dose chemotherapy. Plerixafor significantly improved CD34+ cell harvest. All nine patients received high-dose chemotherapy with autologous stem cell transplantation.",
-    "summary_ja": "大量化学療法中の造血細胞動員のためプレリキサフォルとG-CSFを投与された胚細胞腫瘍患者9人の症例集積。プレリキサフォルはCD34+細胞採取を有意に改善。9人全員が自己幹細胞移植を伴う大量化学療法を受けた。",
+    "summary_en": "This case series describes nine heavily pretreated patients with germ cell tumors who received plerixafor as just-in-time therapy after poor stem cell mobilization with G-CSF alone. Adding plerixafor to G-CSF increased CD34-positive cell harvests, and most patients needed fewer apheresis days. All patients then received high-dose carboplatin and etoposide followed by autologous stem cell transplantation, with timely neutrophil and platelet engraftment. The authors conclude that plerixafor helps patients with germ cell tumors pursue potentially curative high-dose chemotherapy.",
+    "summary_ja": "多くの前治療を受けた胚細胞腫瘍患者9例で、G-CSF単独では動員不良だった際にプレリキサホルを併用した症例集積です。CD34陽性細胞の採取量が増え、アフェレーシス日数も短縮されました。全例が大量化学療法後に自家造血幹細胞移植を受けました。根治を目指す治療の実施を助けると結論されています。",
     "abstract": "STUDY OBJECTIVE: To evaluate the efficacy of plerixafor as a just-in-time therapy for patients with germ cell tumors who were identified as poor hematopoietic cell mobilizers after the initiation of apheresis. DESIGN: Case series. SETTING: National Cancer Institute-designated cancer center. PATIENTS: Nine patients with germ cell tumors who received plerixafor as an adjunct to granulocyte colony-stimulating factor (G-CSF) for hematopoietic cell mobilization in an attempt to prevent mobilization failure between January 2009 and December 2012. MEASUREMENTS AND MAIN RESULTS: Patients were heavily pretreated, having received at least four prior treatment cycles. A median of three total apheresis days (range 1-4 days) was required for all patients, but a median of two apheresis days (range 1-2 days) was needed after the initiation of plerixafor. A median of 0.9 × 10⁶ CD34⁺ cells/kg (range 0.3-1.5 × 10⁶ CD34⁺ cells/kg) was harvested with G-CSF mobilization alone; in addition, a median of 2.6 × 10⁶ CD34⁺ cells/kg (range 0.6-32 × 10⁶ CD34⁺ cells/kg) was harvested using plerixafor. All nine patients received high-dose carboplatin and etoposide followed by hematopoietic cell transplantation. The median time to neutrophil engraftment was 11 days (range 8-12 days). The median time to platelet engraftment was 16 days (range 10-22 days). CONCLUSIONS: The use of plerixafor in addition to G-CSF as just-in-time therapy permits patients with germ cell tumors to pursue potentially curative therapy with high-dose chemotherapy followed by autologous stem cell rescue.",
-    "abstract_ja": "研究目的:アフェレーシス開始後に造血細胞の動員が不良と判定された胚細胞腫瘍患者に対する治療オプションとしてのプレリキサフォルの有効性を評価すること。デザイン:症例集積。設定:米国国立がん研究所指定がんセンター。患者:2009年1月から2012年12月の間に、造血細胞動員を目的として顆粒球コロニー刺激因子(G-CSF)の補助薬としてプレリキサフォルを投与された胚細胞腫瘍患者9人。測定および主結果:患者は重度の前治療を受けており、少なくとも4サイクル以上の先行治療を受けていた。全患者に対してアフェレーシスの中央値は3日間(範囲1-4日)が必要であったが、プレリキサフォル開始後は中央値2日間(範囲1-2日)が必要であった。G-CSF動員単独で0.9 × 10⁶ CD34⁺細胞/kg(範囲0.3-1.5 × 10⁶ CD34⁺細胞/kg)の中央値が採取され、プレリキサフォル使用時には2.6 × 10⁶ CD34⁺細胞/kg(範囲0.6-32 × 10⁶ CD34⁺細胞/kg)の中央値が採取された。9人全員がカルボプラチンとエトポシドの大量化学療法に続いて造血細胞移植を受けた。好中球生着までの中央値は11日間(範囲8-12日)であり、血小板生着までの中央値は16日間(範囲10-22日)であった。結論:G-CSFへの追加としてのプレリキサフォルの使用は、胚細胞腫瘍患者が大量化学療法に続く自己幹細胞救済による潜在的に治癒的治療を追求することを可能にする。",
+    "abstract_ja": "研究目的: 胚細胞腫瘍患者において、アフェレーシス開始後に造血細胞動員不良と判定された患者に対するジャストインタイム治療としてのプレリキサホルの有効性を評価すること。\nデザイン: 症例集積。\n設定: 米国国立がん研究所（NCI）指定がんセンター。\n患者: 2009年1月から2012年12月の間に、造血細胞動員の不成功を防ぐ目的で顆粒球コロニー刺激因子(G-CSF)にプレリキサホルを併用された胚細胞腫瘍患者9例。\n測定と主な結果: 患者は少なくとも4サイクルの前治療を受けており、前治療歴が多かった。全患者で中央値3日（範囲1〜4日）のアフェレーシスを要したが、プレリキサホル開始後は中央値2日（範囲1〜2日）で済んだ。G-CSF単独による動員では、中央値0.9×10⁶ CD34陽性細胞/kg（範囲0.3〜1.5×10⁶）が採取され、プレリキサホル併用では中央値2.6×10⁶ CD34陽性細胞/kg（範囲0.6〜32×10⁶）が採取された。9例全例がカルボプラチンとエトポシドによる大量化学療法の後に造血細胞移植を受けた。好中球生着までの期間の中央値は11日（範囲8〜12日）、血小板生着までの期間の中央値は16日（範囲10〜22日）であった。\n結論: G-CSFに加えてプレリキサホルをジャストインタイム療法として用いることで、胚細胞腫瘍患者は、大量化学療法と自家造血幹細胞救援による根治を目指す治療を受けることが可能となる。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76814,7 +76814,7 @@
   {
     "id": "pmid-23904199",
     "title": "Increased incidence of retroperitoneal teratomas and decreased incidence of sacrococcygeal teratomas in infants with Down syndrome.",
-    "title_ja": "ダウン症乳児における後腹膜奇形腫の発生頻度増加と仙尾部奇形腫の発生頻度減少",
+    "title_ja": "ダウン症候群の乳児における後腹膜奇形腫の発生率増加と仙尾部奇形腫の発生率減少",
     "authors": [
       "Kobayashi T",
       "Sakemi Y",
@@ -76828,10 +76828,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Literature review examining teratoma incidence in Down syndrome infants. Study found higher incidence of retroperitoneal teratomas but lower incidence of sacrococcygeal teratomas in Down syndrome infants compared to general population.",
-    "summary_ja": "ダウン症乳児における奇形腫の発生頻度パターンの変化を検討した文献レビュー。後腹膜奇形腫の発生頻度は一般集団と比較して高い一方、仙尾部奇形腫の発生頻度は低かった。",
+    "summary_en": "This report describes two infants with Down syndrome who developed retroperitoneal teratomas, followed by a literature review of teratomas in Down syndrome. Infants with Down syndrome had a higher incidence of retroperitoneal teratomas and a lower incidence of sacrococcygeal teratomas than the general population. This pattern contrasts with the overall lower rate of solid tumors seen in Down syndrome.",
+    "summary_ja": "ダウン症候群の乳児に後腹膜奇形腫が2例認められたことを契機に、文献上の奇形腫の部位分布を検討した研究である。ダウン症候群の乳児では、一般集団と比べて後腹膜奇形腫が多く、仙尾部奇形腫が少ないことが示された。ダウン症候群では固形腫瘍全体の発生率は低いとされている。",
     "abstract": "Individuals with Down syndrome (DS) have a unique profile of neoplasms, with a higher incidence of leukemias and a lower incidence of solid tumors than seen in the general population. We recently encountered two cases of infants with DS with retroperitoneal teratoma. After reviewing the literature on teratomas in DS, we found that the incidence of retroperitoneal teratomas was higher and the incidence of sacrococcygeal teratomas was lower in infants with DS than in the general population.",
-    "abstract_ja": "ダウン症(DS)患者は白血病の発生率が高い一方、固形腫瘍の発生率は一般人口よりも低く、腫瘍プロフィールが独特である。最近DS乳児の後腹膜奇形腫の2症例を経験。DS患者の奇形腫に関する文献をレビューした結果、DS乳児では一般人口と比較して後腹膜奇形腫の発生率が高く、仙尾部奇形腫の発生率が低いことが判明した。",
+    "abstract_ja": "ダウン症候群(DS)の人々には、白血病の発生率が高く、固形腫瘍の発生率が一般集団より低いという独特の腫瘍プロファイルがある。我々は後腹膜奇形腫を発症したDSの乳児を2例経験した。DSにおける奇形腫の文献を調べたところ、DSの乳児では一般集団と比べて後腹膜奇形腫の発生率が高く、仙尾部奇形腫の発生率が低いことがわかった。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76849,7 +76849,7 @@
   {
     "id": "pmid-23911683",
     "title": "Effect of the time from the presentation of symptoms to medical consultation on primary tumor size and survival in patients with testicular cancer: Shift in the last 2 decades.",
-    "title_ja": "精巣がん患者における初発症状から医療相談までの時間が腫瘍サイズと生存率に及ぼす影響：過去20年間の推移",
+    "title_ja": "精巣がん患者における症状出現から受診までの期間が原発腫瘍サイズと生存に与える影響：過去20年間の変化",
     "authors": [
       "Kobayashi K",
       "Saito T",
@@ -76867,10 +76867,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Retrospective study of 175 testicular cancer patients (124 seminoma, 51 non-seminoma) examining effect of diagnostic delay on outcomes. Longer time to consultation (>6 months) associated with poorer overall survival and larger primary tumors. Diagnostic delay emerged as independent prognostic factor.",
-    "summary_ja": "精巣がん患者175例(セミノーマ124例、非セミノーマ51例)を対象に診断遅延の転帰への影響を検討。診断相談までの時間が6ヶ月を超える患者は全生存率が低く、原発腫瘍がより大きかった。診断遅延は全生存率の独立した予後因子として抽出。",
+    "summary_en": "This retrospective single-institution study of 175 men with testicular cancer examined how the time from symptom onset to medical consultation affects primary tumor size and survival. Men who waited more than six months had poorer overall survival, especially those with nonseminoma, and consultation delay was an independent risk factor. Consultation delay correlated strongly with primary tumor size. Patients registered in 2001 to 2010 consulted sooner and had smaller tumors than those registered in 1991 to 2000, although survival did not differ between periods. The authors emphasize prompt medical evaluation.",
+    "summary_ja": "精巣がん175例を対象に、症状出現から受診までの期間が原発腫瘍サイズと生存に与える影響を後方視的に検討しました。6か月を超えて受診が遅れた例は、特に非セミノーマで全生存期間が短く、独立した危険因子でした。受診遅延は腫瘍サイズと強く相関しました。早期受診の重要性が強調されています。",
     "abstract": "OBJECTIVES: To clarify the effect of the time from the presentation of symptoms to medical consultation (time to consultation) on oncological outcomes in men with testicular cancer and to examine whether the recent improvement of delays in consultation has led to better outcomes. METHODS: We reviewed 175 consecutive patients registered for testicular cancer (124 men with seminoma and 51 men with nonseminoma) at a single institution between 1991 and 2010. RESULTS: Men with the time to consultation of>6 months (n = 56) had a poorer overall survival than those with the time to consultation of ≤ 6 months (log-rank test, P = 0.028), despite similar disease stage between them (P = 0.897) and less prevalent nonseminoma in the former (P = 0.032). Although the negative effect of consultation delay on overall survival was significant only in nonseminoma histology (log-rank test, P = 0.004), the time to consultation of>6 months was an independent risk factor associated with poorer overall survival (hazard ratio [HR] = 18.0, 95% confidence interval [CI]: 1.78-182, P = 0.014), in addition to nonseminoma histology (HR = 17.4, 95% CI: 1.38-219, P = 0.027) and stage II or higher disease (HR = 12.9, 95% CI: 1.36-123, P = 0.026) in all the patients. The time to consultation was positively correlated with the primary tumor size (P<0.001). The time to consultation was shorter and the primary tumor size was seemingly smaller in patients registered between 2001 and 2010 (n = 104) than in those registered between 1991 and 2000 (median 74 d vs. 109 d, P = 0.042 and 5.8 ± 2.6 cm vs. 6.7 ± 3.3 cm, P = 0.068, respectively), although disease stage and overall survival were not different between the 2 periods (P = 0.233 and log-rank test, P = 0.719, respectively). CONCLUSIONS: The time to consultation and primary tumor size showed a strong positive correlation in men with testicular cancer. Delays in consultation had a negative effect on their survival, particularly in those with nonseminoma. The time to consultation significantly shortened and the primary tumor size was reduced with a borderline significance in men registered between 2001 and 2010 compared with those between 1991 and 2000, although stage migration or survival improvement in recent years was not observed.",
-    "abstract_ja": "【目的】初発症状から医療相談までの時間が精巣がん男性の腫瘍学的転帰に及ぼす影響を明らかにし、診断相談遅延の改善が転帰の改善につながったかを検討。【方法】1991年から2010年に単一機関で登録された連続精巣がん患者175例を検討。【結果】診断相談時間が6ヶ月を超える患者は6ヶ月以下の患者より全生存率が有意に低かった。非セミノーマ組織型のみで診断遅延の負の影響が有意。診断相談時間6ヶ月超は全患者で全生存率の独立した危険因子。診断相談時間は原発腫瘍サイズと正の相関。2001年から2010年に登録された患者では診断相談時間がより短く、原発腫瘍サイズが一見してより小さかった。【結論】精巣がん男性では診断相談時間と原発腫瘍サイズが強い正相関を示した。診断相談遅延は特に非セミノーマ患者で生存率に悪影響を及ぼした。",
+    "abstract_ja": "目的: 精巣がん患者において、症状の出現から医療機関への受診までの期間（受診までの期間）が原発腫瘍のサイズと全生存期間（全生存率）に与える影響を明らかにすること、そして受診遅延の近年の改善が転帰の改善につながったかを検討すること。\n方法: 1991年から2010年の間に単一施設に登録された、精巣がんの連続175例（セミノーマ124例、非セミノーマ51例）を後方視的に検討した。\n結果: 受診までの期間が6か月を超えた例（56例）は、受診までの期間が6か月以下の例と比較して、病期がほぼ同じであったにもかかわらず（P = 0.897）、全生存期間が不良であった（ログランク検定、P = 0.028）。また、非セミノーマの割合は前者で少なかった（P = 0.032）。受診遅延が全生存期間に与える負の影響は、非セミノーマの組織型でのみ有意であったが（ログランク検定、P = 0.004）、受診までの期間が6か月を超えることは、全例において全生存期間が不良となる独立した危険因子であった（ハザード比(HR) = 18.0、95%CI: 1.78–182、P = 0.014）。非セミノーマの組織型（HR = 17.4、95%CI: 1.38–219、P = 0.027）および病期II以上（HR = 12.9、95%CI: 1.36–123、P = 0.026）も同様であった。受診までの期間は原発腫瘍サイズと正の相関を示した（P<0.001）。2001〜2010年に登録された例（104例）は、1991〜2000年に登録された例と比較して、受診までの期間が短く（中央値74日 対 109日、P = 0.042）、原発腫瘍サイズもわずかに小さい傾向があった（5.8±2.6 cm 対 6.7±3.3 cm、P = 0.068）。ただし、病期と全生存期間は両期間で差はなかった（P = 0.233、ログランク検定 P = 0.719）。\n結論: 精巣がん患者では、受診までの期間と原発腫瘍サイズの間に強い正の相関が認められた。受診の遅れは、特に非セミノーマにおいて生存に負の影響を与えた。2001〜2010年に登録された患者では、受診までの期間が有意に短縮し、原発腫瘍サイズも境界域の有意差で縮小したが、近年の病期移行や生存改善は認められなかった。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76894,7 +76894,7 @@
   {
     "id": "pmid-23924991",
     "title": "Gestational choriocarcinoma metastasis to the extraocular muscle: a case report.",
-    "title_ja": "妊娠性絨毛癌の眼外筋転移：症例報告",
+    "title_ja": "妊娠性絨毛癌の外眼筋転移：症例報告",
     "authors": [
       "Dhrami-Gavazi E",
       "Lo C",
@@ -76911,10 +76911,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case report of biopsy-proven gestational choriocarcinoma metastasis to medial rectus muscle. Immunohistochemistry confirmed diagnosis. Following seven cycles of chemotherapy including etoposide, methotrexate, actinomycin-D, cyclophosphamide, and vincristine, patient showed orbital improvement.",
-    "summary_ja": "妊娠性絨毛癌が眼外筋(内直筋)に転移した症例。免疫組織化学で絨毛癌を確認。エトポシド、メトトレキサート、アクチノマイシン-D、シクロホスファミド、ビンクリスチンの化学療法7サイクル後に眼窩の改善を認めた。",
+    "summary_en": "This case report describes a biopsy-proven metastasis of gestational choriocarcinoma to the medial rectus muscle. Evaluation included ophthalmologic examination, MRI, abdominal and pelvic ultrasonography, blood tests and CT of the chest, abdomen and pelvis, and immunohistochemistry confirmed the diagnosis. After seven cycles of multi-agent chemotherapy, the patient improved both systemically and in the orbit. The authors conclude that gestational choriocarcinoma can metastasize to the orbit, and a regimen of etoposide, methotrexate, actinomycin-D, cyclophosphamide and vincristine can treat intraorbital disease.",
+    "summary_ja": "生検で確認された妊娠性絨毛癌の内直筋転移の症例報告である。MRIや全身画像検査、免疫組織化学で診断を確認した。7コースの多剤併用化学療法後に全身状態と眼窩病変が改善した。妊娠性絨毛癌は眼窩に転移しうること、また多剤併用レジメンが有効であることを示している。",
     "abstract": "This case report describes a biopsy-proven metastasis of gestational choriocarcinoma to the medial rectus muscle. Patient evaluation and follow up included comprehensive ophthalmologic history and examination, external and fundus photography, immunohistochemistry preparations of the medial rectus muscle specimen, MRI, ultrasound of the abdomen and pelvis, comprehensive blood tests, and CT scans of the chest, abdomen, and pelvis. The tissue specimen was obtained via a medial perilimbal conjunctival peritomy. MRI revealed a mass intrinsic to the right medial rectus muscle. Immunohistochemical staining confirmed gestational choriocarcinoma metastasis in medial rectus muscle biopsy. The patient showed general and orbital improvement following 7 subsequent cycles of chemotherapy. In conclusion, gestational choriocarcinoma may metastasize to the orbit in addition to the previously reported ocular site, the choroid. A chemotherapy regimen of etoposide, methotrexate, actinomycin-D, cyclophosphamide, and vincristine can effectively treat the intraorbital component of the disease.",
-    "abstract_ja": "本症例報告は妊娠性絨毛癌の内直筋への生検証明された転移について記載している。患者の評価には包括的な眼科的病歴と検査、MRI、腹部および骨盤の超音波検査、血液検査、および胸部・腹部・骨盤のCTが含まれた。組織標本は内側周辺結膜剥離を介して取得。MRIは右内直筋内に腫瘤を認めた。免疫組織化学的染色により内直筋生検から妊娠性絨毛癌転移が確認。患者は化学療法の7サイクル後に全身および眼窩の改善を示した。妊娠性絨毛癌は眼窩に転移する可能性がある。エトポシド、メトトレキサート、アクチノマイシン-D、シクロホスファミド、およびビンクリスチンからなる化学療法は疾患の眼窩内成分を効果的に治療することができる。",
+    "abstract_ja": "この症例報告は、生検で証明された妊娠性絨毛癌の内直筋への転移を記述する。患者の評価と経過観察には、包括的な眼科的病歴と診察、外眼部および眼底の写真撮影、内直筋標本の免疫組織化学的染色、MRI、腹部・骨盤の超音波検査、包括的血液検査、胸部・腹部・骨盤のコンピュータ断層撮影(CT)が含まれた。組織検体は内側輪部周囲の結膜切開により採取した。MRIでは右内直筋内の腫瘤が認められた。免疫組織化学染色により、内直筋生検で妊娠性絨毛癌の転移が確認された。患者は7コースの化学療法の後、全身的にも眼窩においても改善を示した。妊娠性絨毛癌は、従来報告されている脈絡膜に加えて眼窩にも転移しうる。エトポシド、メトトレキサート、アクチノマイシンD、シクロホスファミド、ビンクリスチンの化学療法レジメンは、眼窩内病変に有効である。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76939,7 +76939,7 @@
   {
     "id": "pmid-23940114",
     "title": "Salvage therapy for refractory or recurrent pediatric germ cell tumors: the French SFCE experience.",
-    "title_ja": "難治性または再発小児胚細胞腫瘍に対する救済療法：フランスSFCE経験",
+    "title_ja": "小児の再発または難治性胚細胞腫瘍に対するサルベージ療法:フランスSFCEの経験",
     "authors": [
       "Faure-Conter C",
       "Orbach D",
@@ -76964,10 +76964,10 @@
     "tags": [
       "非ランダム化試験"
     ],
-    "summary_en": "Prospective study of 19 pediatric patients with refractory or recurrent extracranial non-seminomatous germ cell tumors. Five-year event-free and overall survival rates 26% and 32% respectively. Complete tumor excision at first relapse associated with improved survival; high-dose chemotherapy benefit remains debated.",
-    "summary_ja": "難治性または再発の頭蓋外非セミノーマ性胚細胞腫瘍の小児19例を対象とした前向き研究。救済療法後の5年無増悪生存率26%、全生存率32%。初回再発時の完全腫瘍切除は生存率向上と関連。",
+    "summary_en": "This prospective study, part of the French TGM95 protocol for non-seminomatous germ cell tumors, examined 19 children with refractory or relapsed extracranial NSGCT to identify prognostic factors and the best salvage treatment. Most events occurred within two years of diagnosis, including metastatic relapse with brain involvement in some patients. Salvage combined surgery with various chemotherapies, including high-dose chemotherapy in ten cases. Survival was limited overall. Complete surgical excision at first relapse was associated with better survival, while high-dose chemotherapy showed no clear benefit.",
+    "summary_ja": "フランスのTGM95プロトコルに含まれた小児の非セミノーマ性胚細胞腫瘍19例を前向きに検討した研究。多くは診断後2年以内に再発した。外科手術と化学療法を組み合わせたサルベージ治療を行い、完全切除は生存と関連したが、大量化学療法の有益性は明らかでなかった。",
     "abstract": "PURPOSE: Some children with extracranial germ cell tumors (GCT) relapse after or do not respond to first-line treatment combining chemotherapy and surgery, of whom very few experience long-term survival despite multimodal salvage treatment. METHODS: This prospective study, part of the French TGM95 Protocol for non-seminomatous GCT (NSGCT), included 19 (7%) children with malignant refractory or recurrent extracranial NSGCT who were studied to identify prognostic factors and determine the best salvage treatment. RESULTS: At the end of the first-line treatment, 10 and 9 children were in complete and incomplete remission, respectively. Events occurred within 2 years (5-23 months) after initial diagnosis. A progression was observed in 13 patients at least in one site initially involved. Two patients had a purely biological relapse (increase in isolated markers), and four patients had a purely metastatic relapse (brain location in three cases). After salvage treatment combining surgery and various types of chemotherapy (including high-dose chemotherapy (HDCT) in 10 cases), the 5-year event-free survival and overall survival rates were of 26% (95%CI: 9.6-46.8%) and 32% (95%CI: 12.9-52.2%), respectively. Patients who underwent complete surgery (or without any detectable tumor) had higher survival rate than patients who underwent partial surgery or for whom surgery was not feasible (P = 0.0003) at first relapse while this rate was similar between patients treated or not with HDCT. CONCLUSION: In pediatric recurrent or refractory NSGCT, complete excision of the tumor appears essential. The role of HDCT remains debated.",
-    "abstract_ja": "【目的】頭蓋外胚細胞腫瘍(GCT)の一部の小児は初回治療に対して再発または奏効不十分である。【方法】難治性または再発性頭蓋外非セミノーマ性胚細胞腫瘍(NSGCT)の小児19例を対象とし予後因子を同定した。【結果】初回治療終了時、10例と9例がそれぞれ完全奏効と部分奏効を達成。初診より2年以内に事象が発生。13例で進行を認めた。手術と化学療法を組み合わせた救済療法後、5年無増悪生存率26%、全生存率32%を達成。完全腫瘍切除例は部分切除例より初回再発時の生存率が有意に高かった。【結論】小児の再発・難治性NSGCTでは完全腫瘍切除が必須と考えられる。",
+    "abstract_ja": "目的:頭蓋外胚細胞腫瘍(GCT)の小児の一部は、化学療法と外科手術を組み合わせた初回治療後に再発、または治療抵抗性を示す。そのうち長期生存を得られる例はごくわずかであり、多モーダルなサルベージ治療を行っても予後は限られる。方法:本前向き研究はフランスのTGM95プロトコル(非セミノーマ性GCT用)の一部であり、悪性の難治性または再発性の頭蓋外非セミノーマ性GCTを有する小児19例(7%)を対象として、予後因子と最適なサルベージ治療を明らかにすることを目的とした。結果:初回治療終了時点で、10例は完全寛解、9例は不完全寛解であった。イベントは初回診断後2年以内(5〜23か月)に発生した。13例で少なくとも1か所の初回病変に進行が認められた。生化学的マーカーのみの再発が2例、転移のみの再発が4例(うち3例は脳転移)であった。外科手術と各種化学療法(10例では大量化学療法(HDCT)を含む)を組み合わせたサルベージ治療後の5年無イベント生存率は26%(95%CI:9.6〜46.8%)、5年全生存率は32%(95%CI:12.9〜52.2%)であった。初回再発時に完全切除(または検出可能な腫瘍がない状態での手術)を受けた患者は、部分切除または手術不能であった患者より高い生存率を示した(P=0.0003)。一方、HDCTを受けた群と受けなかった群では生存率に差はなかった。結論:小児の再発または難治性非セミノーマ性GCTでは、腫瘍の完全切除が不可欠と考えられる。HDCTの役割は議論の余地がある。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -76995,7 +76995,7 @@
   {
     "id": "pmid-23958546",
     "title": "Histologic variants of seminoma mimicking lymphatic malignancies of the testis: a literature review with a report of case series focusing on problems in differential diagnosis.",
-    "title_ja": "精巣のリンパ系悪性腫瘍を模倣するセミノーマの組織学的亜型：鑑別診断の問題に焦点を当てた文献レビューおよび症例報告",
+    "title_ja": "精巣のセミノーマの組織学的亜型と、リンパ系悪性腫瘍との鑑別診断：文献レビューと症例集積",
     "authors": [
       "Raspollini MR"
     ],
@@ -77007,8 +77007,8 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case series addressing diagnostic challenges in differentiating seminoma variants from other testicular malignancies. Emphasizes morphologic and clinical similarities between seminoma histologic variants, spermatocytic seminoma, high-mitotic rate seminoma, plasmocytic testicular lymphoma, and plasmacytoma.",
-    "summary_ja": "精巣セミノーマの組織学的亜型と精巣リンパ腫などの他の悪性腫瘍との鑑別診断における臨床的・形態学的類似点を論じた研究。セミノーマ亜型、精子細胞性セミノーマ、高分裂セミノーマとの鑑別上の困難な点を強調。",
+    "summary_en": "A literature review combined with a case series that focuses on the clinical and morphologic similarities between histologic variants of seminoma and mimics that may cause misdiagnosis. The authors highlight differences between spermatocytic seminoma, high-mitotic-rate seminoma, plasmacytic testicular lymphoma and testicular plasmacytoma. They emphasise the difficult points in differential diagnosis and discuss problems encountered in the reported cases. The paper is a descriptive, diagnostically oriented report without formal statistical analysis, and it is relevant to testicular germ cell tumour pathology.",
+    "summary_ja": "セミノーマの組織学的亜型と、これに類似して誤診を招きうるリンパ系腫瘍との鑑別を、文献レビューと症例集積により検討した。精母細胞性セミノーマ、高分裂能セミノーマ、形質細胞性精巣リンパ腫、精巣形質細胞腫の相違を示した。精巣胚細胞腫瘍の病理診断に関連する。",
     "abstract": "We focused on the clinical and morphologic similarities that may cause a misdiagnosis between histologic variants of seminoma and we highlighted the differences between spermatocytic seminoma and high-mitotic rate seminoma or plasmocytic testicular lymphoma or plasmacytoma of the testis. We emphasized on the difficult points in the differential diagnosis, with a critical review of the literature, reporting a case series to discuss problems in differential diagnosis.",
     "abstract_ja": "精巣セミノーマの組織学的亜型の臨床的および形態学的類似性による誤診の可能性に焦点を当て、精子細胞性セミノーマと高分裂率セミノーマ、形質細胞性精巣リンパ腫、形質細胞腫との相違点を強調した。文献の批判的レビューと症例集積報告により、鑑別診断における困難な点を論じた。",
     "added_at": "2026-10-11",
@@ -77031,7 +77031,7 @@
   {
     "id": "pmid-23959088",
     "title": "microRNA-199a-3p, DNMT3A, and aberrant DNA methylation in testicular cancer.",
-    "title_ja": "マイクロRNA-199a-3p、DNMT3A、および精巣がんにおける異常なDNAメチル化",
+    "title_ja": "マイクロRNA(miRNA)miR-199a-3p、DNMT3A、および精巣がんにおける異常なDNAメチル化",
     "authors": [
       "Chen BF",
       "Gu S",
@@ -77047,10 +77047,10 @@
     "tags": [
       "基礎・トランスレーショナル"
     ],
-    "summary_en": "Study investigates miR-199a-3p as direct target of DNMT3A in testicular cancer cells. Research showed miR-199a-3p negatively regulates DNA methylation by targeting de novo methyltransferase DNMT3A. Overexpression restored tumor-suppressor gene expression, suggesting therapeutic potential for testicular germ cell tumors.",
-    "summary_ja": "精巣がん細胞(NT2)を対象に、miR-199a-3pがDNMT3Aの直接的ターゲットであることを同定。miR-199a-3pの過剰発現はAPC、MGMT腫瘍抑制遺伝子の発現を回復。TGCT治療における合成miR-199a-3pオリゴヌクレオチドの治療的有用性を示唆。",
+    "summary_en": "This laboratory study investigates miR-199a-3p in testicular germ cell tumor cell lines and clinical samples. The authors identify DNMT3A as a direct target of miR-199a-3p, show DNMT3A2 is overexpressed in malignant testicular tumors and inversely correlated with miR-199a-3p, and demonstrate that miR-199a-3p restores APC and MGMT tumor suppressor expression through effects on DNA methylation. They suggest synthetic miR-199a-3p oligonucleotides may be a therapeutic hypomethylating approach.",
+    "summary_ja": "精巣胚細胞腫瘍の細胞株と臨床検体を用いた基礎研究である。miR-199a-3pがDNMT3Aを直接標的とし、悪性精巣腫瘍ではDNMT3A2が過剰発現して両者は逆相関することを示した。miR-199a-3pはDNAメチル化を介してAPCとMGMTの発現を回復させ、合成オリゴヌクレオチドの治療応用を示唆している。",
     "abstract": "It was previously demonstrated that miR-199a was downregulated in testicular germ cell tumor (TGCT), probably due to hypermethylation of its promoter. Further study found that re-expression of miR-199a in testicular cancer cells (NT2) led to suppression of cell growth, cancer migration, invasion and metastasis. More detailed analyses showed that these properties of miR-199a could be assigned to miR-199a-5p, one of its two derivatives. The biological role of the other derivative, miR-199a-3p in TGCT, remains largely uncharacterized. In this report, we identified DNA (cytosine-5)-methyltransferase 3A (DNMT3A), the de novo methyltransferase, as a direct target of miR-199a-3p using a 3'-UTR reporter assay. Transient expression of miR-199a-3p in NT2 cells led to decrease, while knocking down of miR-199a-3p in a normal human testicular cell line (HT) led to elevation, of DNMT3A2 (DNMT3A gene isoform 2) mRNA and protein levels. In clinical samples, DNMT3A2 was significantly overexpressed in malignant testicular tumor, and the expression of DNMT3A2 was inversely correlated with the expression of miR-199a-3p. However, DNMT3A did not affect miR-199a expression in NT2 cells. Further characterization of miR-199a-3p revealed that it negatively regulated DNA methylation, partly through targeting DNMT3A. Overexpression of miR-199a-3p restored the expression of APC and MGMT tumor-suppressor genes in NT2 cells by affecting DNA methylation of their promoter regions. Our studies demonstrated the deregulation of miR-199a-3p expression in TGCT may provide novel mechanistic insights into TGCT carcinogenesis and suggested a potentially therapeutic use of synthetic miR-199a-3p oligonucleotides as effective hypomethylating compounds in the treatment of TGCT.",
-    "abstract_ja": "miR-199aがTGCTで低下していることが以前に報告され、プロモーター領域のメチル化によるものと考えられた。精巣がん細胞(NT2)でのmiR-199aの再発現は細胞増殖、遊走、浸潤、転移を抑制した。詳細な解析により、miR-199a-5pの特性が同定されたが、miR-199a-3pの生物学的役割はまだ十分に明らかにされていない。本研究では3'-UTRレポーターアッセイを用いてDNMT3AがmiR-199a-3pの直接的ターゲットであることを明らかにした。NT2細胞へのmiR-199a-3pの一過的発現はDNMT3A2 mRNAおよび蛋白質レベルを低下させたが、正常精巣細胞株(HT)でのmiR-199a-3pのノックダウンは上昇させた。臨床試料では、DNMT3A2は悪性精巣腫瘍で有意に過剰発現しており、その発現はmiR-199a-3pの発現と逆相関していた。一方、DNMTAはNT2細胞でのmiR-199a発現に影響しなかった。miR-199a-3pはDNMT3Aをターゲットにすることで部分的にDNAメチル化を負に制御し、NT2細胞でのAPC及びMGMT腫瘍抑制遺伝子の発現を回復させた。本研究はTGCTにおけるmiR-199a-3p発現の異常制御がTGCT発がんの新規な機序を提供し、合成miR-199a-3pオリゴヌクレオチドの治療的使用がTGCT治療における効果的な低メチル化剤となる可能性を示唆した。",
+    "abstract_ja": "以前の研究で、miR-199aは精巣胚細胞腫瘍(TGCT)でダウンレギュレーションされており、プロモーターの高メチル化が原因と考えられた。さらなる研究で、精巣がん細胞株(NT2)でmiR-199aを再発現させると、細胞増殖、がん細胞の遊走、浸潤、転移が抑制されることがわかった。これらの作用はmiR-199aの2つの派生体のうち、miR-199a-5pに帰せられた。もう一方の派生体であるmiR-199a-3pのTGCTにおける生物学的役割は、ほとんど解明されていない。本研究では、DNA(シトシン-5)メチルトランスフェラーゼ3A(DNMT3A)、すなわちde novoメチル化酵素が、3'-UTRレポーターアッセイにより、miR-199a-3pの直接の標的であることを同定した。NT2細胞でmiR-199a-3pを一過性に発現させるとDNMT3A2(DNMT3A遺伝子のアイソフォーム2)のmRNAとタンパク質が減少し、正常ヒト精巣細胞株(HT)でmiR-199a-3pをノックダウンすると増加した。臨床検体では、DNMT3A2は悪性精巣腫瘍で有意に過剰発現しており、その発現はmiR-199a-3pの発現と逆相関していた。一方、DNMT3AはNT2細胞においてmiR-199aの発現に影響しなかった。miR-199a-3pをさらに解析したところ、DNMT3Aを一部標的としてDNAメチル化を負に制御することがわかった。miR-199a-3pの過剰発現は、NT2細胞においてAPCとMGMTのプロモーター領域のDNAメチル化を変化させ、これらの腫瘍抑制遺伝子の発現を回復させた。TGCTにおけるmiR-199a-3pの発現異常は、TGCTの発がんに関する新たな機序的知見をもたらし、合成miR-199a-3pオリゴヌクレオチドがTGCTの治療に有効な脱メチル化化合物として使える可能性を示唆する。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77060,7 +77060,7 @@
   {
     "id": "pmid-23989446",
     "title": "The additional value of attenuation correction CT acquired during 18F-FDG PET/CT in differentiating mature from immature teratomas.",
-    "title_ja": "成熟奇形腫と未熟奇形腫の鑑別における18F-FDG PET/CT時に撮影された減弱補正CTの追加的価値",
+    "title_ja": "18F-FDG PET/CTの減弱補正CTによる成熟奇形腫と未熟奇形腫の鑑別における付加的価値",
     "authors": [
       "Cho A",
       "Kim SW",
@@ -77077,10 +77077,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Retrospective PET/CT study of 34 patients (44 masses) comparing mature and immature teratomas. Immature teratomas showed higher FDG uptake (SUVmax 7.8 vs 2.1). Characteristic fat and calcification patterns on attenuation-correction CT critical for differentiation, reducing false-positive interpretations from FDG uptake alone.",
-    "summary_ja": "34患者(44個腫瘤)のPET/CT後方視的研究。未熟奇形腫はより高いFDG摂取を示した(SUVmax 7.8 vs 2.1、P<0.001)。減弱補正CT上の特徴的な脂肪および石灰化の分布パターンは、FDG摂取のみによる偽陽性を減らし、成熟と未熟奇形腫の鑑別に極めて有用。",
+    "summary_en": "A retrospective study of 34 patients (44 teratomas, mean age 32 years, range 0.2 to 70) who underwent F-FDG PET/CT before surgical resection. Attenuation-correction CT images were reviewed for fat and calcification patterns. Immature teratomas had significantly higher F-FDG uptake than mature teratomas. The authors found that a high SUVmax alone produced false positives, but characteristic fat and calcification on attenuation-correction CT markedly reduced them. The authors conclude these CT patterns help distinguish mature from immature teratomas, especially mature teratomas with increased FDG uptake, and could reduce the need for additional contrast-enhanced CT.",
+    "summary_ja": "PET/CTの減弱補正CTにおける脂肪と石灰化のパターンを、成熟奇形腫と未熟奇形腫の鑑別に用いた後方視的研究。未熟奇形腫ではF-FDG集積が高かったが、集積のみでは偽陽性が多かった。特徴的なCT所見は偽陽性を減らし、不要な造影CTを減らせる可能性がある。",
     "abstract": "INTRODUCTION: Increased F-FDG uptake is often seen in soft-tissue components or in neuronal components of teratomas, which makes differentiation of mature and immature teratoma difficult using only F-FDG uptake. The distribution pattern of fat and calcification in teratomas is characteristic on CT, which can also be well seen on attenuation correction CT (AC-CT). We hypothesize that the fat and calcification distribution patterns on AC-CT taken during PET/CT will provide additional diagnostic information in differentiating between mature and immature teratomas. PATIENTS AND METHODS: This retrospective study included 34 patients (44 masses; mean age 32 ± 16.3 years, range 0.2-70 years) who underwent F-FDG PET/CT before surgical resection for teratomas. F-FDG equal to or higher than the liver was visually considered positive. AC-CT images acquired during PET/CT were reviewed for calcification and fat distribution patterns. AC-CT findings for immature teratomas were scattered fat and/or disperse coarse calcification. Pathologic results were categorized into mature and immature teratomas. SUVmax and AC-CT findings were correlated with pathologic results. RESULTS: Out of the 44 lesions, 11 teratomas were immature, with higher F-FDG uptake in these tumors (7.8 ± 4.10 vs. 2.1 ± 2.28, P < 0.001). SUVmax higher than 2.8 were 91% accurate, but fat and/or calcification patterns on AC-CT were extremely helpful in reducing false-positive findings based on F-FDG uptake alone. CONCLUSION: Characteristic fat and calcification patterns on AC-CT of PET/CT were extremely helpful in differentiating mature from immature teratomas, especially in mature teratomas with increased F-FDG uptake. This can potentially reduce unnecessary radiation exposure from additional contrast-enhanced CT.",
-    "abstract_ja": "導入：増加したF-FDG摂取はしばしば奇形腫の軟部組織成分または神経成分に認められるため、F-FDG摂取のみでは成熟奇形腫と未熟奇形腫の鑑別が困難である。奇形腫における脂肪および石灰化の分布パターンはコンピュータ断層撮影(CT)で特徴的であり、減弱補正CT(AC-CT)でも良好に描出される。我々は、PET/CT時に撮影されたAC-CTの脂肪および石灰化分布パターンが成熟奇形腫と未熟奇形腫の鑑別に追加的な診断情報を提供すると仮説立てた。患者および方法：本後方視的研究には、外科的切除前にF-FDG PET/CTを受けた患者34名（44個の腫瘤；平均年齢32±16.3歳、範囲0.2～70歳）が含まれた。肝臓以上のF-FDG摂取を視覚的に陽性と判定した。PET/CT時に撮影されたAC-CT画像を石灰化および脂肪分布パターンについて検討した。未熟奇形腫のAC-CT所見は散在性脂肪および/または分散性粗い石灰化であった。病理結果は成熟奇形腫および未熟奇形腫に分類された。SUVmaxおよびAC-CT所見を病理結果と相関させた。結果：44個の病変のうち、11個の奇形腫が未熟であり、これらの腫瘍でより高いF-FDG摂取を認めた(7.8 ± 4.10 vs 2.1 ± 2.28、P < 0.001)。SUVmax > 2.8は91%の精度を有したが、AC-CT上の脂肪および/または石灰化パターンはF-FDG摂取のみに基づく偽陽性所見を減らすのに極めて有用であった。結論：PET/CTのAC-CT上の特徴的な脂肪および石灰化パターンは成熟奇形腫と未熟奇形腫の鑑別に極めて有用であり、特にF-FDG摂取が増加している成熟奇形腫で有用である。これは追加的なコンピュータ断層撮影(CT)検査からの不要な放射線被ばくを減らす可能性がある。",
+    "abstract_ja": "はじめに：奇形腫の軟部組織成分や神経成分にF-FDGの集積がしばしば認められ、F-FDG集積のみで成熟奇形腫と未熟奇形腫を区別することは困難である。奇形腫における脂肪と石灰化の分布パターンは、CTで特徴的であり、PET/CTの減弱補正CT（AC-CT）でもよく観察できる。我々は、PET/CTの際に取得したAC-CTの脂肪と石灰化の分布パターンが、成熟奇形腫と未熟奇形腫の鑑別に付加的な診断情報をもたらすと仮定した。患者と方法：本後方視的研究には、切除術の前にF-FDG PET/CTを受けた奇形腫の患者34例（44病変；平均年齢32±16.3歳、範囲0.2～70歳）を含めた。肝臓と同等以上のF-FDG集積を陽性とみなした。PET/CTの際に取得したAC-CT画像を、石灰化と脂肪の分布パターンについて検討した。未熟奇形腫のAC-CT所見は、散在性の脂肪および/またはびまん性の粗大石灰化であった。病理結果は成熟奇形腫と未熟奇形腫に分類した。SUVmaxとAC-CT所見を病理結果と比較した。結果：44病変のうち11病変が未熟奇形腫であり、これらはF-FDG集積が高かった（7.8±4.10 対 2.1±2.28、P<0.001）。SUVmaxが2.8を超えると正確度は91%であったが、AC-CTの脂肪や石灰化のパターンは、F-FDG集積のみに基づく偽陽性の所見を減らすのに非常に有用であった。結論：PET/CTのAC-CTにおける特徴的な脂肪と石灰化のパターンは、成熟奇形腫と未熟奇形腫の鑑別に非常に有用であり、特にF-FDG集積の増加した成熟奇形腫で有用であった。これにより、造影CTを追加する不必要な放射線被曝を減らせる可能性がある。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77101,7 +77101,7 @@
   {
     "id": "pmid-23992111",
     "title": "Markedly increased incidence and improved survival of testicular cancer in the Netherlands.",
-    "title_ja": "オランダにおける精巣がんの著明な罹患率増加と生存率改善",
+    "title_ja": "オランダにおける精巣がんの罹患率の著しい増加と生存率の改善",
     "authors": [
       "Verhoeven RH",
       "Karim-Kos HE",
@@ -77119,10 +77119,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Analysis of Dutch cancer registry data (1970-2009) showing testicular cancer incidence increased 3.9% annually 1989-2009 for both seminoma and non-seminoma. Stage distribution shifted toward localized disease. Five-year survival improved in most groups. Mortality dropped sharply 1970s-1980s, remaining stable thereafter.",
-    "summary_ja": "オランダがん登録データ(1970-2009年)の解析により精巣がん罹患率は1989-2009年にセミノーマと非セミノーマの両方で年間3.9%増加。病期分布は局所化疾患へシフト。5年生存率は多くのグループで改善。死亡率は1970-1980年代に急低下し安定。",
+    "summary_en": "This Dutch population study examines testicular cancer incidence, treatment, survival and mortality from 1970 to 2009, using cancer registry data and national statistics. Incidence rose by 3.9% annually from 1989 to 2009 across all stages of seminoma and non-seminoma. Five-year relative survival improved in most stages and histologies, and mortality fell sharply in the 1970s and 1980s. The authors highlight the growing demand for care of patients with testicular cancer.",
+    "summary_ja": "1970年から2009年までのオランダにおける精巣がんの罹患率、治療、生存率、死亡率を、がん登録データと国の統計で解析した研究である。1989年以降、年3.9%の増加が認められ、5年相対生存率は多くの病期で改善した。死亡率は1970~80年代に急減し、医療需要の増大を指摘している。",
     "abstract": "BACKGROUND: Worldwide marked changes have been observed in the incidence and survival of testicular cancer (TC) during the last decades. We conducted a study on trends in TC incidence, treatment, survival, and mortality in the Netherlands during the period 1970-2009 with specific focus on trends according to age, histology and stage of disease. METHODS: Data from the Eindhoven cancer registry, the Netherlands cancer registry and Statistics Netherlands was used. Age-standardized incidence and mortality rates and five-year relative survival were calculated. Treatment was categorized into five major groups. RESULTS: TC incidence showed a substantial annual increase of 3.9% in the period 1989-2009. The incidence increased for all stages of both seminoma and non-seminoma TC. Stage distribution for the non-seminoma patients shifted towards more localized disease. Most patients received primary treatment according to the guidelines. Five-year relative survival improved (non-significantly) for most groups of stage and histology. TC mortality dropped sharply in the 1970s and 1980s and remained relatively stable thereafter. CONCLUSION: This study shows that incidence of TC has increased sharply in the Netherlands. Relative survival is high and improved in most disease stages. There is a growing demand for medical care of newly diagnosed TC patients and for the rapidly increasing number of prevalent TC patients.",
-    "abstract_ja": "背景:過去数十年間にわたって精巣がんの罹患率と生存率に世界的な著明な変化が観察されている。我々は1970-2009年の期間におけるオランダにおける精巣がんの罹患率、治療、生存率および死亡率の傾向に関する研究を実施し、年齢、組織学および病期に従った傾向に特に焦点を当てた。方法:アインドホーフェンがん登録、オランダがん登録およびオランダ統計からのデータを使用した。年齢調整罹患率および死亡率ならびに5年相対生存率を計算した。治療を5つの主要なグループに分類した。結果:精巣がんの罹患率は1989-2009年の期間において3.9%の年間増加を示した。罹患率はセミノーマおよび非セミノーマの精巣がんの両方のすべての病期で増加した。非セミノーマ患者の病期分布はより局所化した疾患へのシフトを示した。ほとんどの患者は指針に従った一次治療を受けた。5年相対生存率は大部分の病期および組織学グループで改善した(統計的に有意ではない)。精巣がんの死亡率は1970年代および1980年代に急激に低下し、その後比較的安定した。結論:本研究はオランダにおける精巣がんの罹患率が急激に増加したことを示している。相対生存率は高く、ほとんどの疾患病期で改善した。新たに診断された精巣がん患者の医療需要の増加と急速に増加する有病精巣がん患者のための医療需要の増加がある。",
+    "abstract_ja": "背景：精巣がん(TC)の罹患率と生存率は、過去数十年間に世界的に大きく変化している。我々は、1970年から2009年までのオランダにおけるTCの罹患率、治療、生存率、死亡率の推移を、年齢、組織型、病期に特に注目して検討した。方法：エイントホーフェン癌登録、オランダ癌登録、オランダ統計局のデータを用いた。年齢調整罹患率と死亡率、5年相対生存率を算出し、治療を5つの主要群に分類した。結果：TCの罹患率は1989年から2009年にかけて年3.9%と大きく増加した。セミノーマと非セミノーマのすべての病期で罹患率が増加した。非セミノーマ患者の病期分布は、より限局性の疾患へとシフトした。ほとんどの患者は、ガイドラインに従って初回治療を受けていた。5年相対生存率は、ほとんどの病期と組織型で改善したが、有意ではなかった。TCの死亡率は1970年代と1980年代に急激に低下し、その後は比較的安定していた。結論：本研究はオランダにおいてTCの罹患率が急激に増加していることを示している。相対生存率は高く、ほとんどの病期で改善している。新たに診断されたTC患者、および急増する有病TC患者に対する医療需要が高まっている。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77145,7 +77145,7 @@
   {
     "id": "pmid-23996573",
     "title": "Trans- and extraperitoneal retroperitoneal lymph node dissection (RPLND) in the treatment for nonseminomatous germ cell testicular tumors (NSGCT): a single Chinese center's retrospective analysis.",
-    "title_ja": "非セミノーマ性精巣胚細胞腫瘍の治療における経腹膜的および後腹膜外性後腹膜リンパ節郭清:単一中国施設の後方視的分析",
+    "title_ja": "非セミノーマ性胚細胞精巣腫瘍に対する経腹膜および腹膜外アプローチによる後腹膜リンパ節郭清(RPLND)：中国単施設の後方視的解析",
     "authors": [
       "Tong S",
       "Chen M",
@@ -77164,10 +77164,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Comparison of transperitoneal and extraperitoneal laparoscopic RPLND in 39 patients with nonseminomatous germ cell tumors. Extraperitoneal approach superior in operative time (178 vs 207 min), blood loss (87 vs 111 ml), and intestinal function recovery (1.2 vs 2.4 days). No differences in lymph node yield or outcomes at 45-month follow-up.",
-    "summary_ja": "非セミノーマ性胚細胞腫瘍患者39人における経腹膜的および後腹膜外腹腔鏡下後腹膜リンパ節郭清の比較。後腹膜外アプローチは手術時間(178対207分)、出血量(87対111 mL)、腸機能回復(1.2対2.4日)で優れていた。45ヶ月フォローアップでリンパ節採取数や転帰に差なし。",
+    "summary_en": "This single-centre retrospective study compared transperitoneal and extraperitoneal laparoscopic retroperitoneal lymph node dissection in 39 men with nonseminomatous germ cell testicular tumors. Extraperitoneal dissection was associated with shorter operative time, less blood loss, and faster recovery of intestinal function, with no difference in the number of lymph nodes resected. No conversions to open surgery occurred. No regional relapse was observed during a median follow-up of 45 months, and patients with clinical stage II disease received postoperative platinum-based chemotherapy. The authors conclude that the extraperitoneal approach is safe and feasible.",
+    "summary_ja": "非セミノーマ性精巣胚細胞腫瘍39例に対する腹腔鏡下後腹膜リンパ節郭清（RPLND）の経腹膜と腹膜外アプローチを比較した後方視的研究です。腹膜外アプローチは手術時間と出血量が少なく、腸管機能の回復が早い結果でした。リンパ節の郭清数に差はありませんでした。腹膜外アプローチは安全で実施可能と結論されています。",
     "abstract": "PURPOSE: To evaluate the role of two different approaches to perform laparoscopic RPLND: transperitoneal laparoscopic retroperitoneal lymph node dissection (TL-RPLND) and extraperitoneal laparoscopic retroperitoneal lymph node dissection (EL-RPLND). MATERIALS AND METHODS: Between February 2003 and April 2013, 39 patients with nonseminomatous germ cell testicular tumors were treated by RPLND in our center. Twenty-one patients had TL-RPLND, and 18 patients had EL-RPLND. We performed a comprehensive retrospective study comparing TL-RPLND and EL-RPLND. Certain parameters, including operative time, estimated blood loss, perioperative complications, resected lymph nodes, postoperative intestinal function recovery time, ejaculation, and postoperative tumor markers, were abstracted and compared. RESULTS: In the EL-RPLND and TL-RPLND groups, the operation times were 178 ± 31 and 207 ± 25 min; the amounts of estimated blood loss were 87 ± 26 and 111 ± 21 ml; the postoperative intestinal function recovery times were 1.2 ± 0.7 and 2.4 ± 0.6 days; the postoperative hospital stays were 5.8 ± 1.1 and 5.5 ± 1.4 days; and the numbers of resected lymph nodes were 16.2 ± 1.5 and 15.8 ± 1.6, respectively. No conversion from laparoscopic to open surgery occurred. No patient in either group received an intraoperative blood transfusion. Overall, two patients developed postoperative fever, and one developed abdominal distension. After a median follow-up of 45 months, no regional relapse or metastases occurred, but 4 patients at clinical stage II were treated successfully by three cycles of platinum-based postoperative chemotherapy. Currently, all patients show no evidence of disease. CONCLUSION: Our results demonstrate that EL-RPLND was superior to the transperitoneal approach in terms of the operation time, estimated blood loss, and postoperative intestinal function recovery time, whereas no differences were observed in the number of lymph nodes resected. EL-RPLND was demonstrated to be safe and feasible, with satisfactory clinical outcomes when performed by experienced laparoscopic surgeons. Larger cohorts of patients with longer term follow-up are needed for further studies to determine the role of different approaches to L-RPLND.",
-    "abstract_ja": "目的:腹腔鏡下後腹膜リンパ節郭清を施行するための2つの異なるアプローチの役割を評価すること:経腹膜腹腔鏡下後腹膜リンパ節郭清(TL-RPLND)および後腹膜外腹腔鏡下後腹膜リンパ節郭清(EL-RPLND)。対象および方法:2003年2月から2013年4月の間に、39人の非セミノーマ性精巣胚細胞腫瘍患者が当センターで後腹膜リンパ節郭清により治療された。21人の患者がTL-RPLNDを受け、18人の患者がEL-RPLNDを受けた。TL-RPLNDとEL-RPLNDを比較する包括的な後方視的研究を実施した。手術時間、出血量推定値、周術期合併症、切除リンパ節数、術後腸機能回復時間、射精および術後腫瘍マーカーを含む特定のパラメータを抽象化し比較した。結果:EL-RPLNDおよびTL-RPLNDグループでは、手術時間はそれぞれ178±31および207±25分;推定出血量は87±26および111±21 mL;術後腸機能回復時間は1.2±0.7および2.4±0.6日;術後入院期間は5.8±1.1および5.5±1.4日;切除リンパ節数は16.2±1.5および15.8±1.6であった。腹腔鏡から開腹手術への変換は発生しなかった。どちらのグループの患者も術中輸血を受けなかった。全体的に2人の患者が術後発熱を発症し、1人が腹部膨満を発症した。45ヶ月の中央値フォローアップ後、地域再発または転移は発生しなかったが、臨床病期IIの4人の患者は3サイクルの白金ベース術後化学療法で成功裏に治療された。現在すべての患者は無病状態である。結論:結果はEL-RPLNDが経腹膜的アプローチと比較して手術時間、推定出血量および術後腸機能回復時間の点で優れていることを示した。一方、切除リンパ節数には差異は観察されなかった。EL-RPLNDは経験豊富な腹腔鏡外科医により施行された場合、安全で実行可能であり、満足のいく臨床転帰を有することが示された。患者のより大きなコホートとより長期のフォローアップが、異なるアプローチの役割を決定するための追加研究に必要である。",
+    "abstract_ja": "目的: 腹腔鏡下後腹膜リンパ節郭清（RPLND）の2つのアプローチ、すなわち経腹膜的腹腔鏡下後腹膜リンパ節郭清（TL-RPLND）と腹膜外腹腔鏡下後腹膜リンパ節郭清（EL-RPLND）の有用性を評価する。\n方法: 2003年2月から2013年4月の間に、当施設で非セミノーマ性胚細胞精巣腫瘍（NSGCT）の39例がRPLNDで治療された。21例がTL-RPLND、18例がEL-RPLNDを受けた。TL-RPLNDとEL-RPLNDを比較する包括的な後方視的研究を行った。手術時間、推定出血量、周術期合併症、切除したリンパ節数、術後の腸管機能回復時間、射精、術後の腫瘍マーカーなどのパラメータを抽出して比較した。\n結果: EL-RPLND群とTL-RPLND群の手術時間はそれぞれ178±31分と207±25分、推定出血量は87±26 mlと111±21 mlであった。術後の腸管機能回復時間は1.2±0.7日と2.4±0.6日、術後の在院日数は5.8±1.1日と5.5±1.4日、切除リンパ節数は16.2±1.5個と15.8±1.6個であった。腹腔鏡手術から開腹手術への移行はなかった。どちらの群でも術中の輸血は受けなかった。全体では、2例が術後発熱、1例が腹部膨満を生じた。中央値45か月の追跡後、局所再発や転移は生じず、臨床病期II の4例は術後プラチナ系化学療法3サイクルで良好に治療された。現在、全例で無病の証拠を認めている。\n結論: EL-RPLNDは、手術時間、推定出血量、術後の腸管機能回復時間の点でTL-RPLNDより優れており、切除リンパ節数には差が見られなかった。経験豊富な腹腔鏡外科医が行えば、EL-RPLNDは安全で実施可能であり、満足できる臨床転帰が得られた。アプローチの違いの役割を明らかにするには、より長期の長期フォローアップを伴うより大規模な症例群が必要である。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77193,7 +77193,7 @@
   {
     "id": "pmid-24026852",
     "title": "Ultrasound demonstration of testicular microlithiasis in pediatric patients: is there an association with testicular germ cell tumors?",
-    "title_ja": "小児患者における精巣微小石灰化の超音波所見:精巣胚細胞腫瘍との関連があるか?",
+    "title_ja": "小児の精巣微小石灰化の超音波所見:精巣胚細胞腫瘍との関連はあるか",
     "authors": [
       "Volokhina YV",
       "Oyoyo UE",
@@ -77207,10 +77207,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Retrospective ultrasound study of 2,625 exams in 2,266 children examining association between testicular microlithiasis and germ cell tumors. Among 87 with microlithiasis, 1 had GCT (1.2%); among 2,179 without, 8 had GCT (0.38%). No statistically significant association established between testicular microlithiasis and GCT.",
-    "summary_ja": "2,266人の小児における2,625の検査を対象とした精巣微小石灰化と胚細胞腫瘍の関連を調べた後方視的超音波検査。微小石灰化87人中1人が胚細胞腫瘍(1.2%)、ない2,179人中8人が胚細胞腫瘍(0.38%)。精巣微小石灰化と胚細胞腫瘍間に統計学的関連なし。",
+    "summary_en": "This retrospective pediatric study reviewed testicular ultrasound examinations in 2,266 children from 2000 to 2011 to assess the association between testicular microlithiasis and testicular germ cell tumors. Microlithiasis was found in a small minority of boys, and germ cell tumor occurrence was compared between children with and without microlithiasis. The relative risk was higher in the microlithiasis group, but the confidence intervals were wide and included 1. The authors concluded that no association was demonstrated, and noted the limited number of studies available for meta-analysis.",
+    "summary_ja": "2000〜2011年に小児の精巣超音波を後方視的に検討し、精巣微小石灰化と精巣胚細胞腫瘍の関連を評価した研究。微小石灰化群で腫瘍の相対危険度は高めだったが、信頼区間は広く有意差はなかった。関連は認められないと結論された。症例数が少なく、解釈には限界がある。",
     "abstract": "BACKGROUND: There is suggestion that testicular microlithiasis predicts risk of testicular malignancy, especially testicular germ cell tumors. This association remains uncertain. OBJECTIVE: We retrospectively reviewed testicular germ cell tumor occurrence in patients with testicular microlithiasis to assess this association and determined the prevalence of testicular microlithiasis in symptomatic boys. MATERIALS AND METHODS: This study was IRB and HIPAA compliant. Two-thousand six-hundred twenty-five testicular US exams performed on 2,266 children (younger than 19 years of age) in our institution from 2000 through 2011 were reviewed for presence of testicular microlithiasis and masses. Testicular microlithiasis was defined as presence of five or more testicular microcalcifications on a single US image. Incidence of testicular germ cell tumors was calculated in a group of patients with testicular microlithiasis and in a control group without testicular microlithiasis. Relative risk, odds ratio, 90% and 95%CI were calculated. RESULTS: Eighty-seven patients out of 2,266 had testicular microlithiasis. One child was found to have both testicular germ cell tumor and testicular microlithiasis. In 2,179 children without testicular microlithiasis, 8 had testicular germ cell tumors. Incidence of testicular microlithiasis was 3.8%. Incidence of testicular germ cell tumors in testicular microlithiasis patients was 1.2%, and 0.38% in non-testicular microlithiasis patients. Relative risk of testicular germ cell tumors in testicular microlithiasis patients vs. non-testicular microlithiasis patients was 3.13 (90%CI: 0.55-17.76; 95%CI: 0.40-24.76), odds ratio 3.16 (90%CI: 0.55-18.32; 95%CI: 0.39-25.5). CONCLUSION: There is no association between testicular microlithiasis and testicular germ cell tumors. We had hoped to do a meta-analysis, but only two studies had a sufficient case control group of non-testicular microlithiasis patients.",
-    "abstract_ja": "背景:精巣微小石灰化が精巣悪性腫瘍のリスク、特に精巣胚細胞腫瘍を予測することが示唆されている。この関連は不確実なままである。目的:精巣微小石灰化患者における精巣胚細胞腫瘍の発生を後方視的に審査し当該関連を評価し、症状のある男児における精巣微小石灰化の有病率を決定した。対象および方法:本研究はIRB およびHIPAA準拠である。2000年から2011年まで当施設で施行された19歳未満の2,266人の小児における2,625の精巣超音波検査を精巣微小石灰化および腫瘤の有無について審査した。精巣微小石灰化は単一の超音波画像における5個以上の精巣微小石灰化の存在として定義した。精巣胚細胞腫瘍の罹患率を精巣微小石灰化を有する患者グループおよび精巣微小石灰化を有しないコントロールグループで計算した。相対リスク、オッズ比、90%および95%信頼区間を計算した。結果:2,266人のうち87人の患者が精巣微小石灰化を有していた。1人の小児が精巣胚細胞腫瘍と精巣微小石灰化の両方を有することが発見された。精巣微小石灰化のない2,179人の小児では8人が精巣胚細胞腫瘍を有していた。精巣微小石灰化の罹患率は3.8%であった。精巣微小石灰化患者における精巣胚細胞腫瘍の罹患率は1.2%であり、精巣微小石灰化なし患者では0.38%であった。精巣微小石灰化患者対精巣微小石灰化なし患者における精巣胚細胞腫瘍の相対リスクは3.13(90%信頼区間:0.55-17.76;95%信頼区間:0.40-24.76)であり、オッズ比は3.16(90%信頼区間:0.55-18.32;95%信頼区間:0.39-25.5)であった。結論:精巣微小石灰化と精巣胚細胞腫瘍の間に関連はない。我々はメタ解析を実施することを望んでいたが、精巣微小石灰化なし患者の十分なケースコントロール群を有する2つの研究のみであった。",
+    "abstract_ja": "背景:精巣微小石灰化は精巣悪性腫瘍、特に精巣胚細胞腫瘍のリスクを予測すると示唆されているが、その関連は不確かである。目的:精巣微小石灰化患者における精巣胚細胞腫瘍の発生を後方視的に検討して、この関連を評価するとともに、症状のある男児における精巣微小石灰化の有病率を明らかにすること。対象と方法:本研究は施設内審査委員会(IRB)およびHIPAAに準拠して実施された。2000年から2011年に当施設で19歳未満の小児2,266例に対して行われた精巣超音波検査2,625件を検討し、精巣微小石灰化と腫瘤の有無を確認した。精巣微小石灰化は、1枚の超音波画像上で5個以上の精巣内微小石灰化の存在と定義した。精巣微小石灰化患者群と、精巣微小石灰化のない対照群について、精巣胚細胞腫瘍の発生率を算出した。相対危険度、オッズ比、90%および95%信頼区間を算出した。結果:2,266例のうち87例が精巣微小石灰化を有していた。精巣微小石灰化と精巣胚細胞腫瘍の両方を有する小児は1例であった。精巣微小石灰化のない2,179例のうち8例が精巣胚細胞腫瘍を有していた。精巣微小石灰化の有病率は3.8%であった。精巣微小石灰化患者における精巣胚細胞腫瘍の発生率は1.2%、精巣微小石灰化のない患者では0.38%であった。精巣微小石灰化患者と非患者の精巣胚細胞腫瘍の相対危険度は3.13(90%信頼区間0.55〜17.76、95%信頼区間0.40〜24.76)、オッズ比は3.16(90%信頼区間0.55〜18.32、95%信頼区間0.39〜25.5)であった。結論:精巣微小石灰化と精巣胚細胞腫瘍の間に関連は認められない。メタ解析を試みたが、非精巣微小石灰化患者からなる十分な症例対照群を持つ研究は2件のみであったため、実施できなかった。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77268,7 +77268,7 @@
   {
     "id": "pmid-24035725",
     "title": "Current and future biologic markers for disease progression and relapse in testicular germ cell tumors: a review.",
-    "title_ja": "精巣胚細胞腫瘍における疾患進行と再発の現在および将来の生物学的マーカー：レビュー",
+    "title_ja": "精巣胚細胞腫瘍における病勢進行と再発の生物学的マーカー：現状と将来",
     "authors": [
       "Masterson TA",
       "Rice KR",
@@ -77282,10 +77282,10 @@
     "tags": [
       "総説"
     ],
-    "summary_en": "Review of current and future biologic markers in testicular germ cell tumors for monitoring disease progression and predicting relapse. Testicular GCTs exquisitely sensitive to platinum-based chemotherapy and suited for surgical metastasectomy. Discusses integration of biomarkers in staging, risk stratification, and molecular understanding.",
-    "summary_ja": "精巣胚細胞腫瘍における疾患進行と再発を監視する現在および将来の生物学的マーカーのレビュー。精巣GCTはプラチナ製剤化学療法に極めて感受性があり、手術的転移切除に適している。バイオマーカーの段階分類、リスク評価、分子機序の理解への統合を論述している。",
+    "summary_en": "This review summarizes current and emerging biologic markers for monitoring disease and detecting relapse in testicular germ cell tumors. The authors note these tumors are highly sensitive to platinum-based chemotherapy and curable with metastasectomy, and that biologic markers are used to stage disease and assign risk. The review also considers markers that offer insight into the molecular mechanisms underlying tumor biology.",
+    "summary_ja": "精巣胚細胞腫瘍の病勢モニタリングと再発の検出に用いられる現在および将来の生物学的マーカーを概説する。白金製剤による化学療法への感受性が高く、転移切除術で治癒しうる本疾患では、マーカーが病期分類とリスク分類に用いられている。腫瘍生物学の分子機構への理解を深めるマーカーにも焦点を当てる。",
     "abstract": "Testicular germ cell tumors represent a biologically unique disease process. These tumors are exquisitely sensitive to platinum-based chemotherapy, can be cured with surgical metastasectomy, and are known for the integration of biologic markers to stage and assign risk. Exploring further biologic markers that offer insight into the molecular mechanisms that contribute to disease biology is important. In this review, we attempt to summarize the utility of the current and some future biologic markers for disease monitoring and relapse.",
-    "abstract_ja": "精巣胚細胞腫瘍は生物学的に独特な疾患プロセスを表す。これらの腫瘍はプラチナベースの化学療法に極めて感受性があり、手術的転移切除で治癒でき、段階分類およびリスク割り当てへのバイオマーカー統合で知られている。疾患生物学に寄与する分子機構への洞察を提供するさらなるバイオマーカーを探索することが重要である。本レビューでは、疾患監視と再発のための現在および将来のバイオマーカーの有用性をまとめることを試みる。",
+    "abstract_ja": "精巣胚細胞腫瘍は生物学的に特異な疾患プロセスである。これらの腫瘍は白金製剤を基にした化学療法に非常に感受性が高く、外科的転移切除術で治癒しうる。また、病期分類とリスク分類に生物学的マーカーを用いることで知られている。腫瘍の分子機構への理解を深める、さらなる生物学的マーカーを探索することは重要である。本総説では、疾患のモニタリングと再発に対する現在および将来の生物学的マーカーの有用性を要約する。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77302,7 +77302,7 @@
   {
     "id": "pmid-24051171",
     "title": "Outcome of gestational trophoblastic neoplasia: experience from a tertiary cancer centre in India.",
-    "title_ja": "妊娠性絨毛性腫瘍の転帰:インドの三次がんセンターからの経験",
+    "title_ja": "インドの三次がんセンターにおける妊娠性絨毛性腫瘍の転帰：経験から",
     "authors": [
       "Gulia S",
       "Bajpai J",
@@ -77322,10 +77322,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Retrospective review of 70 gestational trophoblastic neoplasia patients stratified by WHO risk score: 48 low-risk (68%) treated with methotrexate, 22 high-risk (32%) with EMA/CO regimen. Low-risk achieved 100% OS, high-risk 88.8%. Risk-stratified treatment yielded outcomes comparable to international standards with acceptable toxicity.",
-    "summary_ja": "WHO危険度スコアで層別化された70人の妊娠性絨毛性腫瘍患者の後方視的審査:48人低リスク(68%)メトトレキサート、22人高リスク(32%)EMA/COレジメン治療。低リスク全生存率100%、高リスク88.8%。危険度層別化治療は許容毒性で国際標準と比較可能な転帰。",
+    "summary_en": "This retrospective study reviewed patients with gestational trophoblastic neoplasia treated at an Indian tertiary cancer centre between 2001 and 2008. Patients were stratified into low- and high-risk groups using a modified WHO scoring system. Low-risk patients received single-agent methotrexate or EMA/CO, while high-risk patients received EMA/CO, with salvage therapies for refractory disease. Lung was the most common metastatic site. Most patients achieved complete response with acceptable toxicity. The authors conclude that risk-stratified treatment yielded outcomes comparable with international standards in a developing-country setting.",
+    "summary_ja": "2001〜2008年にインドの三次がんセンターで治療された妊娠性絨毛性腫瘍（GTN）の後方視的解析です。改訂WHOスコアで低リスク群と高リスク群に分類されました。肺が最も多い転移部位でした。リスク層別化治療は許容可能な毒性で、国際的基準に匹敵する成績でした。",
     "abstract": "AIMS: Gestational trophoblastic neoplasms (GTN) comprise a spectrum of interrelated conditions originating from the placenta. With sensitive assays for human chorionic gonadotropin (β-hCG) and current approaches to chemotherapy, most women with GTN can be cured with preservation of reproductive potential. The purpose of this analysis was to address the outcome of GTN from a developing country, as data are largely sparse from this region. MATERIALS AND METHODS: We undertook a retrospective review of GTN cases treated at our centre from 2001 to 2008. Patients of GTN were assigned to low-risk (score ≤ 6) or high-risk (score ≥ 7) categories as per the modified World Health Organization scoring system. The low-risk group was treated with single-agent methotrexate (MTX) and the high-risk group received the EMA/CO regimen. Salvage therapies were EMA/EP or BEP. Treatment was continued until serum β-hCG values were normal for three consecutive chemotherapy cycles, after which the patients were kept on follow-up. RESULTS: In total, 70 GTN patients were treated at our institution during this period; 48 (68%) were low-risk and 22 (32%) were in the high-risk category. The median β-hCG level was 50 000 IU/l. The lung was the most common site of metastasis, seen in 15 (21%) patients. Among 48 low-risk patients, 37 (77%) received chemotherapy, of whom 25 (68%) were treated with MTX and 24 (96%) achieved a complete response. Twelve low-risk patients (32%) received EMA/CO therapy; 10 (83%) achieved a complete response. The 22 high-risk patients received EMA/CO and of these 16 (73%) achieved a complete response, two (9%) progressed, two (9%) died of progressive disease and two (9%) were lost to follow-up. Grade 3/4 toxicities with MTX included mucositis in two (8%) and neutropenia in five (21%) patients. At a median follow-up of 16.6 months, overall survival in the low- and high-risk groups was 100 and 88.8%, respectively. CONCLUSION: Risk-stratified treatment of GTN was associated with acceptable toxicity and resulted in outcome that was comparable with international standards.",
-    "abstract_ja": "目的:妊娠性絨毛性腫瘍(GTN)は胎盤に由来する相互に関連した一連の病態を含む。ヒト絨毛性ゴナドトロピン(hCG)に対する感度の高いアッセイと化学療法への現在のアプローチにより、生殖能力の保存を伴い大部分の妊娠性絨毛性腫瘍の女性は治癒することができる。本分析の目的は発展途上国からの妊娠性絨毛性腫瘍の転帰に対処することであり、この地域からのデータは主に乏しい。対象および方法:2001年から2008年に当センターで治療されたGTN症例の後方視的審査を実施した。GTN患者を改訂版世界保健機関スコアリングシステムに従って低リスク(スコア≤6)または高リスク(スコア≥7)カテゴリーに割り当てた。低リスクグループは単剤メトトレキサート(MTX)で治療し、高リスクグループはEMA/COレジメンを受けた。救済療法はEMA/EPまたはBEPとした。治療は血清β-hCG値が3回連続の化学療法サイクルで正常になるまで継続し、その後患者をフォローアップした。結果:本期間中70人のGTN患者が当施設で治療された;48人(68%)は低リスク、22人(32%)は高リスクカテゴリーであった。血清β-hCG値の中央値は50,000 IU/Lであった。肺が最も一般的な転移部位であり、15人(21%)の患者で認められた。48人の低リスク患者のうち、37人(77%)が化学療法を受け、そのうち25人(68%)はメトトレキサートで治療され、24人(96%)は完全奏効を達成した。12人の低リスク患者(32%)はEMA/CO療法を受け、10人(83%)が完全奏効を達成した。22人の高リスク患者はEMA/COを受け、そのうち16人(73%)が完全奏効を達成し、2人(9%)は進行、2人(9%)は進行性疾患で死亡、2人(9%)はフォローアップ中に喪失した。メトトレキサートを用いたグレード3/4毒性には2人(8%)の口内炎と5人(21%)の患者における好中球減少が含まれた。16.6ヶ月の中央値フォローアップで、低リスクおよび高リスクグループの全生存期間はそれぞれ100および88.8%であった。結論:妊娠性絨毛性腫瘍のリスク階層化治療は許容可能な毒性と関連して、国際的基準と比較可能な転帰をもたらした。",
+    "abstract_ja": "目的: 妊娠性絨毛性腫瘍（GTN）は、胎盤に由来する一連の関連した病態からなる。感度の高いβ-hCG測定法と現在の化学療法の手法により、ほとんどのGTN患者は妊孕性を温存したまま治癒しうる。本解析の目的は、データが乏しい発展途上国からのGTNの転帰を明らかにすることである。\n対象と方法: 2001年から2008年に当施設で治療されたGTN症例を後方視的に検討した。患者は、改訂WHOスコアリングシステムを用いて低リスク（スコア6以下）または高リスク（スコア7以上）に分類した。低リスク群は単剤のメトトレキサート（MTX）で治療し、高リスク群はEMA/CO療法を受けた。救済療法はEMA/EPまたはBEPであった。血清β-hCG値が3回連続の化学療法サイクルで正常化するまで治療を継続し、その後は経過観察とした。\n結果: この期間に当施設で70例のGTN患者が治療された。48例（68%）が低リスク、22例（32%）が高リスクであった。β-hCGの中央値は50,000 IU/lであった。肺が最も多い転移部位で、15例（21%）に認められた。低リスク48例のうち37例（77%）が化学療法を受け、そのうち25例（68%）がMTXで治療され、24例（96%）が完全奏効を得た。低リスク患者12例（32%）はEMA/CO療法を受け、10例（83%）が完全奏効を得た。高リスク22例はすべてEMA/CO療法を受け、そのうち16例（73%）が完全奏効を得た。2例（9%）は進行し、2例（9%）は進行性疾患で死亡、2例（9%）は追跡不能となった。MTXによるグレード3/4の毒性として、粘膜炎が2例（8%）、好中球減少が5例（21%）に認められた。経過観察期間の中央値16.6か月で、全生存期間（全生存率）は低リスク群と高リスク群でそれぞれ100%および88.8%であった。\n結論: リスク層別化した治療は、許容可能な毒性と、国際的基準に匹敵する転帰をもたらした。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77347,7 +77347,7 @@
   {
     "id": "pmid-24051698",
     "title": "Sacrococcygeal teratomas: clinico-pathological characteristics and isochromosome 12p status.",
-    "title_ja": "仙尾部奇形腫：臨床病理学的特性と12p等腕染色体の状態",
+    "title_ja": "仙尾部奇形腫の臨床病理学的特徴と等染色体12p(i12p)の状態",
     "authors": [
       "Gurda GT",
       "VandenBussche CJ",
@@ -77365,10 +77365,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Series of 19 sacrococcygeal teratomas analyzed for clinicopathological characteristics and isochromosome 12p status. Included 16 mature (11 prepubertal, 5 postpubertal) and 3 immature (all prepubertal) cases. All tumors negative for i12p; 100% survival with median 6-year follow-up regardless of age or sex.",
-    "summary_ja": "仙尾部奇形腫19例の臨床病理学的特性と12p等腕染色体の状態を分析。成熟奇形腫16例（思春期前11例、思春期後5例）と未熟奇形腫3例（すべて思春期前）を含む。全例でi12p陰性。年齢や性別にかかわらず100%の生存率で、中央値6年の追跡期間。",
+    "summary_en": "This pathology archive series reviewed 19 sacrococcygeal teratomas diagnosed from 1990 to 2012, including mature and immature tumors. Fluorescence in situ hybridization was used to assess chromosome 12p gains and isochromosome 12p, and none of the tumors showed i12p. Recurrence was more common in adults than in prepubertal patients, although only pediatric recurrences received postoperative chemotherapy. All patients survived with a median follow-up of six years. The authors conclude that pre- and postpubertal sacrococcygeal teratomas have a favorable outcome regardless of age or sex.",
+    "summary_ja": "1990〜2012年に診断された仙尾部奇形腫19例を検討した病理学的研究。12p染色体の増加と等染色体12p(i12p)をFISHで評価し、全例で陰性だった。成人では再発が多かった。化学療法は小児の再発例のみに施行された。年齢や性別によらず予後は良好と結論づけられている。",
     "abstract": "The biological behavior of teratomas is highly variable, and morphologic features alone are insufficient to predict their clinical course. Prognostic factors that influence behavior include the following: patient sex, age, anatomic site, coincident neoplasm, and cytogenetic abnormalities. Gonadal teratomas have been well-characterized; postpubertal testicular teratomas are commonly associated with isochromosome 12p (i12p) and considered to nearly always carry a potential for malignant behavior, whereas ovarian and prepubertal testicular teratomas are i12p negative and predominantly benign in behavior. For extragonadal sites, such as sacrum and coccyx, clinical characteristics and i12p status are yet to be adequately characterized. As part of this study, we identified 19 sacrococcygeal teratomas in our surgical pathology archives from 1990 to 2012. Clinical records and slides were reviewed to confirm the original diagnosis. Gains in chromosome 12p, including i12p status were assessed in representative paraffin sections by fluorescence in situ hybridization. Our cases included 16 mature sacrococcygeal teratomas (11 prepubertal and 5 postpubertal) and three immature saccrococygeal teratomas (all prepubertal). Among mature teratomas, the average tumor size was larger in adults compared with prepubertal patients. A higher number of adult cases were recurrences (80% vs 21%), but only pediatric recurrences were managed with postoperative chemotherapy. All examined tumors were negative for i12p. 100% survival was documented in our cohort with a median follow-up of 6 years. We present a large series of sacrococcygeal teratomas and the first series to examine postpubertal adults at this anatomic site. All tumors lacked chromosome 12p gains, including i12p. Both pre- and postpubertal sacrococcygeal teratomas had a favorable outcome regardless of age or sex.",
-    "abstract_ja": "奇形腫の生物学的行動は高度に可変であり、形態学的特徴のみは臨床経過を予測するのに不十分である。行動に影響を与える予後因子には以下が含まれる：患者の性別、年齢、解剖学的部位、偶然の新生物、および細胞遺伝学的異常。性腺奇形腫は十分に特性化されている。思春期後精巣奇形腫は12p等腕染色体（i12p）と一般的に関連し、ほぼ常に悪性行動の可能性を有すると考えられている一方、卵巣および思春期前精巣奇形腫はi12p陰性で、主に良性行動である。仙骨および尾骨などの性腺外部位については、臨床特性およびi12p状態はまだ適切に特性化されていない。本研究の一部として、我々は1990～2012年の手術病理学的アーカイブで19個の仙尾部奇形腫を特定した。臨床記録とスライドを見直して、元の診断を確認した。12p染色体の増加（i12p状態を含む）は、代表的なパラフィン切片で蛍光インサイトハイブリダイゼーションによって評価された。我々の症例には、16個の成熟仙尾部奇形腫（思春期前11個、思春期後5個）および3個の未熟仙尾部奇形腫（すべて思春期前）が含まれた。成熟奇形腫の中では、腫瘍サイズは思春期前患者と比較して成人でより大きかった。より多くの成人症例は再発であったが（80％対21％）、思春期前の再発のみが術後化学療法で管理された。検査されたすべての腫瘍はi12p陰性であった。我々のコホートで100%の生存率が文書化され、中央値6年のフォローアップであった。我々は仙尾部奇形腫の大規模なシリーズを提示し、この解剖学的部位での思春期後成人での最初のシリーズである。すべての腫瘍は12p染色体の増加（i12pを含む）を欠いていた。思春期前および思春期後の仙尾部奇形腫は、年齢または性別にかかわらず好ましい転帰を有していた。",
+    "abstract_ja": "仙尾部奇形腫は、生物学的挙動が非常に多様で、形態学的特徴だけでは臨床経過を予測できない。予後に影響する因子には、患者の性別・年齢・解剖学的部位・併存腫瘍・細胞遺伝学的異常などがある。性腺の奇形腫は詳しく特徴づけられており、思春期後の精巣奇形腫は多くで等染色体12p(i12p)を伴い、悪性挙動の可能性がほぼ常にあるとされる。一方、卵巣と思春期前の精巣奇形腫はi12p陰性で、主に良性の挙動を示す。仙尾部や尾骨などの性腺外部位では、臨床的特徴とi12pの状態はまだ十分に明らかにされていない。本研究では、1990年から2012年の病理アーカイブから仙尾部奇形腫19例を同定した。臨床記録とスライドを再検討し、元の診断を確認した。代表的なパラフィン切片でFISH法を用い、12p染色体の増加(i12pを含む)を評価した。症例は、成熟仙尾部奇形腫16例(思春期前11例、思春期後5例)と未熟仙尾部奇形腫3例(いずれも思春期前)であった。成熟奇形腫では、成人の腫瘍径は思春期前の患者より大きかった。再発は成人で多かった(80%対21%)が、化学療法は小児の再発例にのみ術後に施行された。検討した腫瘍はすべてi12p陰性であった。中央値6年の経過観察で全例が生存していた。本研究は、この部位の大規模な症例群であり、思春期後の成人を検討した初めての報告である。思春期前および思春期後の仙尾部奇形腫は、年齢や性別にかかわらず良好な予後を示した。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77398,7 +77398,7 @@
   {
     "id": "pmid-24053222",
     "title": "Erectile dysfunction in men treated for testicular cancer.",
-    "title_ja": "精巣がん治療を受けた男性における勃起不全",
+    "title_ja": "精巣がん治療後の男性における勃起機能障害",
     "authors": [
       "Tal R",
       "Stember DS",
@@ -77414,10 +77414,10 @@
     "tags": [
       "観察研究"
     ],
-    "summary_en": "Study of 76 men treated for testicular cancer with erectile dysfunction. All had normal penile hemodynamics on duplex ultrasound suggesting adrenaline-mediated ED. 88% responded to phosphodiesterase type 5 inhibitors. Study demonstrates mostly psychological basis of ED in TC survivors despite normal vascular function.",
-    "summary_ja": "勃起不全の精巣がん治療を受けた76人の男性の研究。全員が超音波検査で正常な陰茎血流力学を示し、アドレナリン媒介ED示唆。88%がホスホジエステラーゼ5型阻害剤に反応。正常血管機能にもかかわらず精巣がん生存者のほとんどEDは心理学的基礎。",
+    "summary_en": "An institutional database study of 76 men treated for testicular cancer who presented with erectile dysfunction (ED), with a mean age of 29 years. Most had seminoma or non-seminomatous germ cell tumour. Penile Doppler ultrasonography was normal in all patients, and haemodynamics did not differ by hypogonadism status. Most patients complained of loss of erection-sustaining capability. Most responded to phosphodiesterase type 5 inhibitors, but a significant minority did not. The authors suggest that ED after testicular cancer is adrenaline-mediated rather than vasculogenic.",
+    "summary_ja": "精巣がんの治療後に勃起機能障害を訴えた男性76例を施設データベースで検討した。全例で陰茎ドップラー超音波検査は正常で、血行動態は性腺機能低下の有無で差がなかった。多くの生存者はPDE5阻害薬に反応したが、反応しない少数例も存在した。",
     "abstract": "OBJECTIVE: To study the unique characteristics of erectile dysfunction (ED) in a population of men who developed ED after testicular cancer (TC) diagnosis and treatment. PATIENTS AND METHODS: All men treated for TC who presented for sexual function evaluation were included in an institutional database. All men underwent standard evaluation including a history/physical examination, completion of the International Index of Erectile Function (IIEF) questionnaire, testosterone/gonadotropin measurement and penile duplex Doppler ultrasonography (DUS). RESULTS: The study population comprised 76 men whose mean (SD) age was 29 (8) years and of whom 25% were married/had a partner. In all, 39% of the patients had seminoma and 61% had non-seminomatous germ-cell tumour (NSGCT). A total of 66% of patients with seminoma underwent radiation therapy. Of the patients with NSGCT, 79% received chemotherapy, 18% underwent primary retroperitoneal lymph node dissection (RPLND) and 20% underwent post-chemotherapy RPLND. The mean (SD) time before seeking sexual medicine consultation was 12 (7) months after treatment completion, the median (range) number of vascular risk factors was 0 (0-2) and the mean (SD) remaining testis volume was 16 (8) mL. Mean (SD) total testosterone, luteinizing hormone, follicle-stimulating hormone levels were 312 (186) ng/dL, 9 (7) IU/mL, 17 (12) IU/mL. A total of 26% of patients had total testosterone levels <300 ng/dL. In all, 84% of patients complained primarily of loss of erection-sustaining capability and 24% had episodes of transient ED before TC diagnosis. The mean (SD) IIEF erectile function domain score was 16 (7). All the patients (100%) had a normal DUS. Mean (SD) peak systolic and end-diastolic velocities were 48 (16) and 1.2 (2.2) cm/s, respectively. A total of 88% of patients responded to phosphodiesterase type 5 inhibitor (PDE5i) use with erections sufficient for penetration, but 12% did not (mean [SD] erectile function domain score 27 [5] vs 17 [6]). There were no differences in haemodynamics between those men with and without hypogonadism. CONCLUSIONS: Men with TC presenting with ED after treatment appear uniformly to have normal erectile haemodynamics, suggesting adrenaline-mediated ED. While the majority of TC survivors with ED respond successfully to PDE5i, a significant minority do not.",
-    "abstract_ja": "目的:精巣がん(TC)診断および治療後に勃起不全(ED)を発症した男性の集団において勃起不全の独特な特性を研究すること。患者および方法:性機能評価のためにTC治療を受けたすべての男性を機関データベースに含めた。すべての男性は病歴/身体診察、国際勃起機能指数(IIEF)質問票の完成、テストステロン/ゴナドトロピン測定および陰茎二重超音波検査(DUS)を含む標準的な評価を受けた。結果:研究集団は平均(SD)年齢29(8)歳で、25%が既婚/パートナーを有する76人の男性で構成された。全体で患者の39%がセミノーマを有し、61%が非セミノーマ性胚細胞腫瘍(NSGCT)を有していた。セミノーマを有する患者の66%が放射線療法を受けた。NSGCTを有する患者のうち、79%が化学療法を受け、18%が一次後腹膜リンパ節郭清を受け、20%が化学療法後後腹膜リンパ節郭清を受けた。治療完了前の性医学相談を求めるまでの平均(SD)時間は12(7)ヶ月であり、血管危険因子の中央値(範囲)数は0(0-2)であり、平均(SD)残存精巣容積は16(8)mLであった。平均(SD)総テストステロン、黄体形成ホルモン、卵胞刺激ホルモンレベルはそれぞれ312(186)ng/dL、9(7)IU/mL、17(12)IU/mLであった。患者の26%が総テストステロンレベル<300 ng/dLを有していた。全体で患者の84%は主に勃起を保持する能力の喪失を訴え、24%はTC診断前に一過性EDのエピソードを有していた。平均(SD)IIEF勃起機能領域スコアは16(7)であった。全患者(100%)は正常なDUSを有していた。平均(SD)ピーク収縮期および拡張末期速度はそれぞれ48(16)および1.2(2.2)cm/sであった。患者の88%がホスホジエステラーゼ5型阻害剤(PDE5i)の使用に対して挿入に十分な勃起で応答したが、12%は応答しなかった(平均[SD]勃起機能領域スコア27[5]対17[6])。低ゴナドトロピン血症を有する男性と有さない男性の間に血流力学に差がなかった。結論:TC治療後に勃起不全で呈示するTC生存者は均一に正常な勃起血流力学を有しており、アドレナリン媒介勃起不全を示唆している。TC生存者のED患者の大多数はPDE5iに成功で応答するが、有意な少数派は応答しない。",
+    "abstract_ja": "目的：精巣がん（TC）の診断と治療後に勃起機能障害（ED）を発症した男性の特徴を検討すること。患者と方法：精巣がんで治療を受け、性機能評価のために受診したすべての男性を施設データベースに登録した。全員に、病歴と身体診察、国際勃起機能指数（IIEF）質問票、テストステロン・ゴナドトロピン測定、陰茎ドップラー超音波検査（DUS）を含む標準的な評価を行った。結果：対象は76人で、平均（SD）年齢は29（8）歳、25%が既婚またはパートナーがいた。全体の39%がセミノーマ、61%が非セミノーマ性胚細胞腫瘍（NSGCT）であった。セミノーマ患者の66%が放射線療法を受けた。NSGCT患者の79%が化学療法を受け、18%が初回後腹膜リンパ節郭清（RPLND）、20%が化学療法後RPLNDを受けた。性機能の専門外来を受診するまでの平均期間は、治療終了後12（7）か月であった。血管危険因子の数の中央値（範囲）は0（0-2）、残存精巣容積の平均（SD）は16（8）mLであった。総テストステロン、黄体形成ホルモン、卵胞刺激ホルモンの平均（SD）値は、それぞれ312（186）ng/dL、9（7）IU/mL、17（12）IU/mLであった。総テストステロンが300 ng/dL未満の患者は26%であった。84%が主に勃起維持能力の低下を訴え、24%が精巣がん診断前に一過性のEDを経験していた。IIEFの勃起機能ドメインスコアの平均（SD）は16（7）であった。全患者（100%）でDUSは正常であった。収縮期最大血流速度と拡張末期血流速度の平均（SD）は、それぞれ48（16）cm/秒、1.2（2.2）cm/秒であった。ホスホジエステラーゼ5阻害薬（PDE5i）の使用に対して88%の患者が挿入に十分な勃起を得たが、12%は得られなかった（勃起機能ドメインスコアの平均［SD］は27［5］対17［6］）。性腺機能低下症の有無による血行動態の差はなかった。結論：治療後にEDを呈した精巣がん患者は、一様に正常な勃起血行動態を示すようであり、アドレナリン介在性のEDが示唆される。精巣がん生存者のEDの大半はPDE5iに良好に反応するが、少数ながら反応しない者も相当数いる。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77447,7 +77447,7 @@
   {
     "id": "pmid-24054441",
     "title": "Early prenatal detection of an intra-abdominal cryptorchid testicular teratoma.",
-    "title_ja": "腹腔内潜在精巣睾丸奇形腫の出生前早期診断",
+    "title_ja": "腹腔内停留精巣奇形腫の早期出生前検出",
     "authors": [
       "Janda GM",
       "Najdzionek JS",
@@ -77463,10 +77463,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case report of fifth prenatally detected intra-abdominal cryptorchid testicular teratoma discovered as fetal cystic mass. Mass underwent torsion later in pregnancy before delivery. Case illustrates increased detection of uncommon testicular neoplasms through enhanced prenatal ultrasonography.",
-    "summary_ja": "出生前超音波で胎児腹部嚢胞性腫瘤として検出された腹腔内潜在精巣睾丸奇形腫の症例。妊娠中後期に捻転を生じた。出生前超音波検査の増加に伴い、稀な精巣腫瘍の検出例が増加していることを示す。",
+    "summary_en": "The authors report the fifth case of a prenatally detected intra-abdominal cryptorchid testicular teratoma. The mass was identified early in pregnancy as a cystic lesion in the fetal abdomen and later underwent torsion before delivery. The report highlights how increasing use of prenatal ultrasonography has enabled detection of these rare intra-abdominal testicular neoplasms, which can be found and followed in utero.",
+    "summary_ja": "出生前に検出された腹腔内停留精巣奇形腫の5例目の報告である。妊娠早期に胎児腹部の嚢胞性腫瘤として見つかり、妊娠後期に捻転を起こして分娩前に経過をたどった。出生前超音波検査の普及により、稀な腹腔内精巣腫瘍の早期発見が可能になったことを示す。",
     "abstract": "Intra-abdominal prenatally detected testicular neoplasms are rare; however, increased use of prenatal ultrasonography has led to the discovery of these uncommon neoplasms. We report the fifth case of a prenatally detected intra-abdominal testicular teratoma, which, in this instance, was detected early in pregnancy as a cystic mass within the fetal abdomen that subsequently underwent torsion later in pregnancy before delivery.",
-    "abstract_ja": "腹腔内出生前に検出された精巣腫瘍は稀であるが、出生前超音波検査の利用の増加により、これらの一般的でない腫瘍の発見につながっている。我々は出生前に検出された腹腔内潜在精巣睾丸奇形腫の5番目の症例を報告し、この例では胎児腹部内に嚢胞性腫瘤として妊娠早期に検出されたが、その後妊娠中に捻転を受け、分娩前に検出された。",
+    "abstract_ja": "腹腔内で出生前に検出される精巣腫瘍は稀である。しかし、出生前超音波検査の使用が増えたことで、こうした稀な腫瘍が発見されるようになった。我々は、出生前に検出された腹腔内精巣奇形腫の5例目を報告する。本症例は妊娠早期に胎児腹腔内の嚢胞性腫瘤として検出され、その後妊娠後期に捻転を起こし、分娩前の経過をたどった。",
     "added_at": "2026-10-11",
     "jif_tier": "moderate",
     "relevance_status": "kept",
@@ -77487,7 +77487,7 @@
   {
     "id": "pmid-24064342",
     "title": "Seminoma with bronchial involvement and superior vena cava syndrome: a rare combination.",
-    "title_ja": "気管支浸潤と上大静脈症候群を伴うセミノーマ：稀な合併",
+    "title_ja": "気管支浸潤と上大静脈症候群を伴うセミノーマ：稀な組み合わせ",
     "authors": [
       "Landete P",
       "Chiner E",
@@ -77504,10 +77504,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case of 45-year-old male with superior vena cava syndrome from metastatic testicular seminoma with rare bronchial involvement. Fibrobronchoscopy revealed endobronchial tumor with identical seminoma histology to testicular primary. Treated with surgery, chemotherapy, and radiotherapy with clinical improvement.",
-    "summary_ja": "気管支浸潤を伴う転移性精巣セミノーマから上大静脈症候群を呈した45歳男性の症例。気管支鏡で気管支内腫瘍を認め、精巣原発巣と同一のセミノーマ組織型であった。手術、化学療法、放射線療法により臨床的改善を認めた。",
+    "summary_en": "This case report describes a 45-year-old man with superior vena cava syndrome, collateral circulation, and a large testicular mass. Fibrobronchoscopy revealed an endobronchial tumor, which histopathology identified as seminoma matching the testicular biopsy. Treatment with surgery, chemotherapy, and radiotherapy produced major clinical improvement. The authors emphasize that superior vena cava syndrome should be considered in relation to less common neoplasms such as germ cell tumors, particularly when bronchial involvement is present.",
+    "summary_ja": "上大静脈症候群と大きな精巣腫瘤を呈した45歳男性の症例報告です。気管支鏡で見つかった気管支内腫瘍は、精巣生検と同様のセミノーマと診断されました。手術、化学療法、放射線療法で臨床症状は大きく改善しました。胚細胞腫瘍などのまれな腫瘍による上大静脈症候群に注意すべきと述べています。",
     "abstract": "We describe the case of a 45-year-old male who was admitted with clinical signs of superior vena cava syndrome (SVCS). Physical examination showed collar of Stokes and extensive collateral circulation in the neck and anterosuperior thoracic region, as well as a large testicular mass. Fibrobronchoscopy revealed an endobronchial tumour, histopathologically diagnosed as seminoma, with the same characteristics as the testicular biopsy. Treatment was initiated with surgery, chemotherapy and radiotherapy, resulting in a major clinical improvement. We indicate the importance of considering SVCS as an entity related with less common neoplasms such as germ cell tumours.",
-    "abstract_ja": "我々は、上大静脈症候群（SVCS）の臨床徴候で入院した45歳の男性の症例を記載する。身体診察ではストークスの襟および頸部と上前胸部の広範な側副循環、ならびに大型の精巣腫瘤が示された。気管支鏡検査では気管支内腫瘍が明らかになり、精巣生検と同一の特性を持つセミノーマと組織病理学的に診断された。手術、化学療法、放射線療法による治療が開始され、主要な臨床改善をもたらした。我々は、SVCSを胚細胞腫瘍などのより一般的でない新生物に関連する実体として考慮することの重要性を示唆している。",
+    "abstract_ja": "45歳の男性が上大静脈症候群の臨床所見を呈して入院した。ストークスの襟（collar of Stokes）と、首および前上胸部の広範な側副循環を認め、大きな精巣腫瘤も認めた。気管支ファイバースコピーで気管支内腫瘍が見つかり、病理組織学的に精巣生検と同じ特徴を持つセミノーマと診断された。手術、化学療法、放射線療法により、臨床的に大きな改善が得られた。胚細胞腫瘍のような、頻度の低い腫瘍に関連する上大静脈症候群を考慮することの重要性を示した。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77571,7 +77571,7 @@
   {
     "id": "pmid-24076744",
     "title": "Metastastic choriocarcinoma in a term pregnancy: a case study.",
-    "title_ja": "正期妊娠における転移性絨毛癌：症例報告",
+    "title_ja": "placeholder",
     "authors": [
       "Hensley JG",
       "Shviraga BA"
@@ -77584,10 +77584,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case study of pregnant adolescent with metastatic gestational choriocarcinoma diagnosed at term. Gestational trophoblastic disease spectrum ranges from molar pregnancy to malignant choriocarcinoma. Discusses presentation, imaging, and treatment emphasizing high chemotherapy responsiveness (>90% remission rate) and implications for nursing care.",
-    "summary_ja": "正期に転移性妊娠性絨毛癌と診断された妊娠中の思春期の症例報告。妊娠性絨毛性疾患は胞状奇胎妊娠から悪性絨毛癌までの範囲にわたります。高い化学療法反応性(>90%奏効率)と看護ケアの含意を強調する提示、画像診断、治療について説明しています。",
+    "summary_en": "placeholder",
+    "summary_ja": "placeholder",
     "abstract": "The focus of this article is choriocarcinoma (CC), a rare and aggressive obstetric/gynecologic cancer that occurs once in every 20,000 to 40,000 pregnancies. CC is a form of gestational trophoblastic disease, which is the result of abnormal trophoblastic activity encompassing a spectrum of nonmalignant and malignant disease. Forms of gestational trophoblastic disease include complete or partial mole, invasive mole, CC, placental site trophoblastic tumor, and epithelioid trophoblastic tumor. Typically asymptomatic, the first symptom of CC in 80% of cases is shortness of breath, indicative of metastasis to the lungs. CC affects women of all ages and can occur during pregnancy, after birth, or even years remote from the antecedent pregnancy. It is highly responsive to chemotherapy, with an overall remission rate greater than 90%. This case study presents the story of a pregnant adolescent thought to have an uneventful pregnancy until metastatic CC at term was diagnosed. Available treatments, outcomes and surveillance for the disease, psychosocial aspects, and implications for nursing care are discussed.",
-    "abstract_ja": "本記事の焦点は絨毛癌(CC)であり、20,000～40,000人の妊娠ごとに1回発生する希で積極的な産科/婦人科がんです。CCは妊娠性絨毛性疾患の一形態であり、非悪性および悪性疾患のスペクトラムを包含する異常栄養膜活動の結果です。妊娠性絨毛性疾患の形態には、完全または部分奇胎、侵入奇胎、CC、胎盤部トロホブラスト腫瘍、および上皮樣栄養膜腫瘍が含まれます。通常無症候性ですが、80%の症例でCCの最初の症状は呼吸困難であり、肺への転移を示唆しています。CCは全年代の女性に影響し、妊娠中、出生後、または先行妊娠から数年遠い時点で発生する可能性があります。化学療法に高度に反応性であり、全奏効率は90%を超えています。このケーススタディは、正期に転移性CCと診断されるまで一般的な妊娠を有すると考えられていた妊娠中の思春期の物語を提示しています。利用可能な治療、転帰および疾患のための監視、心理社会的側面、および看護ケアの含意について説明しています。",
+    "abstract_ja": "placeholder",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77611,7 +77611,7 @@
   {
     "id": "pmid-24080220",
     "title": "Mature testicular teratoma in children: multifaceted tumors on ultrasound.",
-    "title_ja": "小児の成熟精巣奇形腫：超音波検査における多面的な腫瘍",
+    "title_ja": "小児の精巣成熟奇形腫：超音波検査所見の多様性",
     "authors": [
       "Epifanio M",
       "Baldissera M",
@@ -77626,10 +77626,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Retrospective ultrasound study of 7 children with mature testicular teratoma showing variable sonographic appearances: cystic, multicystic, solid-cystic, or solid with variable calcifications. Solid lesions showed minimal internal vascularity. Demonstrates wide spectrum of presentations potentially mimicking other testicular lesions.",
-    "summary_ja": "7人の小児における成熟精巣奇形腫の後方視的超音波検査研究で、様々な超音波所見（嚢胞性、多嚢胞性、充実性嚢胞性、または石灰化を伴う充実性）を示します。充実性病変は最小限の内部血流を示しました。他の精巣疾患を潜在的に模擬する提示の広範なスペクトラムを示しています。",
+    "summary_en": "This descriptive series of seven children with pathologically confirmed mature testicular teratoma reports their ultrasound findings. Lesions appeared cystic, multicystic, solid-cystic, or solid with calcifications, and solid lesions had few internal vessels. The authors note that testicular teratoma can mimic other lesions and vary in size, number of septations, calcification, and testicular volume, so imaging findings can be misleading.",
+    "summary_ja": "病理学的に確認された小児の成熟精巣奇形腫7例の超音波所見を後方視的に記述した。病変は嚢胞性、多嚢胞性、充実嚢胞性、石灰化を伴う充実性など多様で、充実性病変は内部の血管が少なかった。他の病変と類似しうるため、画像所見の多様性に注意が必要と結論づけている。",
     "abstract": "OBJECTIVE: To describe the different ultrasound (US) findings of mature testicular hamartomas in children. MATERIALS AND METHODS: This is a retrospective study from January 2000 to July 2012 that reviewed the clinical, laboratory, and US findings of 7 children with a pathologic diagnosis of mature teratoma of the testis. All patients in the study received surgery (tumorectomy or orchiectomy), and the material was examined by the institution's Pathology Department. RESULTS: The US findings were varied and distinct. As to the lesions' consistency, they were cystic (n: 1), multicystic (n: 2), solid-cystic (n: 1), solid containing larger or smaller calcifications (n: 2), and focal calcification (n: 1). With regard to total circulation, all the solid lesions had few vessels in the interior of the lesions. CONCLUSION: Testicular teratoma has a very variable US appearance and can simulate that of other lesions. It can be single, multiseptated, small, or large. It can contain diffuse or localized calcifications. The testicle can have an increased or a normal volume.",
-    "abstract_ja": "目的：小児における成熟精巣奇形腫の異なる超音波検査(US)所見を記述することです。\n材料および方法：本研究は2000年1月～2012年7月の後方視的研究であり、精巣の成熟奇形腫の病理診断を受けた7人の小児の臨床、検査、およびUS所見を検討しました。研究のすべての患者は手術(腫瘍摘除術または精巣摘除術)を受け、材料は機関の病理科によって検査されました。\n結果：US所見は様々で、異なりました。病変の性状に関しては、それらは嚢胞性(n：1)、多嚢胞性(n：2)、充実性嚢胞性(n：1)、より大きいまたはより小さい石灰化を含む充実性(n：2)、および焦点性石灰化(n：1)でした。全体的な血流に関しては、すべての充実性病変は病変の内部に少数の血管を有していました。\n結論：精巣奇形腫は非常に可変性のあるUS外観を有し、他の病変のそれを模擬することができます。単一、多隔室性、小、または大である可能性があります。びまん性または局所性の石灰化を含むことができます。精巣は増加した体積または正常体積を有することができます。",
+    "abstract_ja": "目的：小児の成熟精巣過誤腫の多様な超音波所見を記述すること。対象と方法：2000年1月から2012年7月までの後方視的研究で、病理学的に成熟精巣奇形腫と診断された小児7例の臨床、検査、超音波所見を再検討した。全例に手術(腫瘍摘出術または精巣摘除術)が施行され、標本は施設の病理部で検討された。結果：超音波所見は多様で明確であった。病変の性状は、嚢胞性(1例)、多嚢胞性(2例)、充実嚢胞性(1例)、大小の石灰化を伴う充実性(2例)、限局性石灰化(1例)であった。全体的な血流について、充実性病変はすべて病変内の血管が少なかった。結論：精巣奇形腫の超音波像は非常に多様で、他の病変を模倣することがある。単発または多房性、小型または大型のいずれもあり得る。びまん性または限局性の石灰化を伴うことがあり、精巣容積は増大することも正常のこともある。",
     "added_at": "2026-10-11",
     "jif_tier": "moderate",
     "relevance_status": "kept",
@@ -77654,7 +77654,7 @@
   {
     "id": "pmid-24080370",
     "title": "Going out on a limb for a difficult diagnosis: a case report.",
-    "title_ja": "困難な診断への取り組み：症例報告",
+    "title_ja": "困難な診断に踏み切る：症例報告",
     "authors": [
       "Pessel C",
       "Fratto V",
@@ -77670,10 +77670,10 @@
     "tags": [
       "症例報告・集積"
     ],
-    "summary_en": "Case report of prenatally detected sacrococcygeal teratoma with fetiform features mimicking parasitic twin. Discusses differential diagnostic features including presence of vertebral column and growth pattern. Highlights sonographic overlap between sacrococcygeal teratoma and heteropagus twin requiring careful imaging interpretation.",
-    "summary_ja": "出生前に検出された胎児様特徴を有する仙尾部奇形腫の症例報告で、寄生双子を模擬しています。脊椎の存在および成長パターンを含む鑑別診断的特徴について説明しています。仙尾部奇形腫と異型結合双子間の超音波画像の重複を強調し、慎重な画像解釈が必要です。",
+    "summary_en": "This case report describes a fetal sacral tumor with features that made it difficult to distinguish a sacrococcygeal teratoma from a parasitic (heteropagus) twin on prenatal ultrasonography. Both entities can share similar sonographic findings but have different implications for pregnancy management. The authors note that the presence of a vertebral column and the pattern and rate of tumor growth may help guide counseling and management decisions. Postnatal histopathology remains necessary for definitive diagnosis, highlighting the diagnostic challenge in this rare situation.",
+    "summary_ja": "出生前超音波で仙骨部腫瘤が、仙尾部奇形腫か寄生双胎かの鑑別に苦慮した症例報告です。両者は類似の超音波所見を示しますが、妊娠管理への影響は異なります。脊柱の有無、腫瘍の増殖パターンと速度が助言や管理の判断に役立つとされています。確定診断には出生後の病理組織学的検査が必要です。",
     "abstract": "Sacral tumors with fetiform features are rare and pose a diagnostic challenge to the ultrasonologist. Sacrococcygeal teratomas (SCT) and parasitic twins can have very similar sonographic features but have different implications to an affected pregnancy. While postnatal histopathology is ultimately necessary to distinguish between a SCT and a heteropagus twin, certain characteristics, such as the presence of a vertebral column and the pattern and rate of tumor growth, may be useful to guide counseling and management decisions.",
-    "abstract_ja": "仙骨腫瘍で胎児様特徴を有することは希であり、超音波医に対する診断的課題を提起しています。仙尾部奇形腫(SCT)および寄生双子は非常に類似した超音波画像所見を有することができますが、異なる含意を有しています。出生後の病理組織学が最終的にSCTと異型結合双子を区別するために必要ですが、脊椎の存在および腫瘍増殖のパターンと速度などの特定の特徴は、相談および管理の決定を導くために有用である可能性があります。",
+    "abstract_ja": "胎児様の特徴を示す仙骨腫瘍はまれで、超音波診断医にとって診断上の課題となる。仙尾部奇形腫（SCT）と寄生双胎は、超音波所見が非常によく似ているが、罹患した妊娠への影響は異なる。仙尾部奇形腫と異所性双胎（heteropagus twin）を区別するには最終的に出生後の病理組織学的検査が必要であるが、脊柱の有無や腫瘍の増殖パターン・速度といった特徴は、カウンセリングや管理の判断の指針として有用となりうる。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
@@ -77690,7 +77690,7 @@
   {
     "id": "pmid-24094847",
     "title": "A risk-adapted study of cisplatin and etoposide, with or without ifosfamide, in patients with metastatic seminoma: results of the GETUG S99 multicenter prospective study.",
-    "title_ja": "転移性セミノーマに対するリスク適応化学療法：GETUG S99多施設前向き研究",
+    "title_ja": "転移性セミノーマにおけるシスプラチン・エトポシドの併用(イホスファミドの有無)によるリスク適応型試験:GETUG S99多施設前向き研究",
     "authors": [
       "Fizazi K",
       "Delva R",
@@ -77715,10 +77715,10 @@
     "tags": [
       "非ランダム化試験"
     ],
-    "summary_en": "Prospective study of 132 patients with advanced seminoma treated with risk-adapted chemotherapy: good-prognosis patients received four cycles of cisplatin-etoposide; intermediate/poor-prognosis received VIP plus G-CSF. Excellent 3-year overall survival rates (99% and 87%) with acceptable toxicity.",
-    "summary_ja": "進行セミノーマに対するリスク適応化学療法の多施設前向き研究(GETUG S99、132患者)。国際胚細胞腫瘍共同研究グループの基準に基づき、良好予後患者はシスプラチン-エトポシド4サイクル、中間/不良予後患者はVIP+G-CSF。3年全生存率は99%対87%。",
+    "summary_en": "This prospective multicenter GETUG S99 study evaluated a risk-adapted chemotherapy strategy in 132 patients with advanced seminoma. Patients with a good prognosis received four cycles of cisplatin-etoposide, whereas those with intermediate or poor prognosis received VIP chemotherapy with ifosfamide and G-CSF. Progression-free and overall survival were estimated by Kaplan-Meier analysis. Toxicity was greater in the intermediate and poor prognosis group, including one treatment-related death. The authors conclude that the risk-adapted policy yields an excellent outcome, with few deaths from seminoma.",
+    "summary_ja": "進行セミノーマ132例に対し、予後分類に応じて化学療法を変えた前向き多施設試験(GETUG S99)。良好群はシスプラチン・エトポシド(EP)療法、中間・不良群はイホスファミドを加えたVIP療法とG-CSFを施行した。毒性は中間・不良群で強く、治療関連死が1例あった。全生存期間と無増悪生存期間をカプラン・マイヤー法で評価し、優れた成績が結論づけられた。",
     "abstract": "BACKGROUND: Whether patients with good prognosis and intermediate/poor prognosis advanced seminoma should be treated differently has not been defined. OBJECTIVE: To assess a risk-adapted chemotherapy regimen in patients with advanced seminoma. DESIGN, SETTING, AND PARTICIPANTS: A total of 132 patients were included in this prospective study. Patients with a good prognosis according to the International Germ Cell Cancer Collaboration Group (IGGCCG) were treated with four cycles of cisplatin-etoposide (EP). Patients with an intermediate prognosis according to the IGCCCG (or a poor prognosis according to the Medical Research Council classification) were treated with four cycles of VIP (EP and ifosfamide) and granulocyte colony-stimulating factor (G-CSF). OUTCOME MEASUREMENTS AND STATISTICAL ANALYSIS: Survival curves were estimated using the Kaplan-Meier method. RESULTS AND LIMITATIONS: The median follow-up was 4.5 yr (range: 0.4-11.6 yr). Among 108 patients (82%) with a good prognosis who received EP, grade 3-4 toxicity included neutropenia (47%) and neutropenic fever (12%). Among the 24 patients (18%) with an intermediate/poor prognosis who received VIP plus G-CSF, toxicity included grade 3-4 neutropenia (36%), neutropenic fever (23%), thrombocytopenia (23%), anemia (23%), and a toxicity-related death (n=1; 4%). The 3-yr progression-free survival (PFS) rate was 93% (range: 85-97%) in the good prognosis group and 83% (range: 63-93%) in the intermediate/poor prognosis group (p=0.03 for PFS). The 3-yr overall survival (OS) rate was 99% (range: 92-100%) and 87% (range: 67-95%), respectively (p<0.005 for OS). Only four patients died of seminoma or its treatment. CONCLUSIONS: A risk-adapted chemotherapy policy for advanced seminoma yielded an excellent outcome with a 3-yr OS rate of 96%.",
-    "abstract_ja": "背景：良好な予後および中間/不良な予後の進行セミノーマ患者が異なる治療を受けるべきかどうかは定義されていない。目的：進行セミノーマ患者におけるリスク適応化学療法レジメンを評価する。設計、設定、および参加者：合計132人の患者が本前向き研究に含まれた。国際胚細胞腫瘍共同研究グループ(IGGCCG)によると良好な予後を有する患者は4サイクルのシスプラチン-エトポシド(EP)で治療された。IGCCCG基準で中間予後を有する患者（または医学研究評議会分類で不良予後）は、顆粒球コロニー刺激因子(G-CSF)を伴う4サイクルのVIP(EPおよびイホスファミド)で治療された。成果測定および統計分析：生存曲線はKaplan-Meier法を用いて推定された。結果および限定事項：中央値追跡期間は4.5年(範囲：0.4-11.6年)であった。良好な予後を有する108人の患者(82%)がEPを受け、グレード3-4の毒性には好中球減少症(47%)および好中球減少性発熱(12%)が含まれた。VIPおよびG-CSFを受けた中間/不良な予後を有する24人の患者(18%)の毒性には、グレード3-4好中球減少症(36%)、好中球減少性発熱(23%)、血小板減少症(23%)、貧血(23%)、および毒性関連死亡(n=1; 4%)が含まれた。3年無増悪生存率は良好予後グループで93%(範囲：85-97%)であり、中間/不良予後グループで83%(範囲：63-93%)であった(PFSについてp=0.03)。3年全生存率はそれぞれ99%(範囲：92-100%)および87%(範囲：67-95%)であった(OSについてp<0.005)。セミノーマまたはその治療で死亡した患者は4人のみであった。結論：進行セミノーマに対するリスク適応化学療法ポリシーは3年全生存率96%で優れた成果をもたらした。",
+    "abstract_ja": "背景:進行セミノーマにおいて、予後良好群と中間・不良群の患者を異なる治療で扱うべきかどうかは明らかではない。目的:進行セミノーマに対するリスク適応型化学療法を評価すること。対象と方法:前向き研究に132例が登録された。国際胚細胞腫瘍共同研究グループ(IGCCCG)の良好群に分類された患者にはシスプラチン・エトポシド(EP)を4サイクル投与した。IGCCCGの中間群(またはMedical Research Council分類の不良群)の患者には、EPにイホスファミドを加えたVIP療法と顆粒球コロニー刺激因子(G-CSF)を4サイクル投与した。評価項目と統計解析:生存曲線はKaplan-Meier法で推定した。結果と限界:追跡期間中央値は4.5年(範囲0.4〜11.6年)。良好群108例(82%)がEPを受け、グレード3〜4の毒性として好中球減少(47%)、好中球減少性発熱(12%)が見られた。中間・不良群24例(18%)はVIP+G-CSFを受け、グレード3〜4の好中球減少(36%)、好中球減少性発熱(23%)、血小板減少(23%)、貧血(23%)、毒性関連死1例(4%)が見られた。3年無増悪生存期間(無増悪生存率)は良好群93%(範囲85〜97%)、中間・不良群83%(範囲63〜93%)であった(p=0.03)。3年の全生存期間(全生存率)は、それぞれ99%(範囲92〜100%)と87%(範囲67〜95%)であった(p<0.005)。セミノーマまたはその治療により死亡したのは4例のみであった。結論:進行セミノーマに対するリスク適応型化学療法は、3年の全生存期間(全生存率)96%と優れた成績をもたらした。",
     "added_at": "2026-10-11",
     "jif_tier": "unknown",
     "relevance_status": "kept",
