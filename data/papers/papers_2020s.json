@@ -221568,5 +221568,1138 @@
       ],
       "st": "diagnostic_accuracy"
     }
+  },
+  {
+    "id": "pmid-43143743",
+    "title": "Robotic Retroperitoneal Lymph Node Dissection in Chemotherapy Residual Mass in Testicular Cancer - Combined Supine and Lateral Approach: Initial Experience from a Tertiary Centre.",
+    "title_ja": "精巣がんの化学療法後残存腫瘤に対するロボット支援後腹膜リンパ節郭清:仰臥位と側臥位を組み合わせたアプローチの初期経験",
+    "authors": [
+      "Krishnamurthy SS",
+      "Patidar S",
+      "Ramani S",
+      "Raja A"
+    ],
+    "journal": "Indian J Surg Oncol",
+    "year": 2026,
+    "pmid": "43143743",
+    "doi": "10.1007/s13193-026-02632-5",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "Six patients aged 27 to 38 with clinical stage IIA non-seminomatous germ cell tumor of the testis underwent robotic retroperitoneal lymph node dissection for residual retroperitoneal masses after BEP chemotherapy, using a combined supine and lateral approach. Mean console time was 240 minutes and mean blood loss was 310 mL, with a median hospital stay of 4 days. Pathology showed metastatic mature teratoma in four patients and no viable tumor in two. At a mean follow-up of 16 months, no recurrence was observed. The authors conclude that robotic RPLND is feasible and safe in selected patients, but longer-term data and comparison with open surgery are needed.",
+    "summary_ja": "精巣の非セミノーマ性胚細胞腫瘍で化学療法後に後腹膜腫瘤が残存した6例に、ロボット支援後腹膜リンパ節郭清を行った初期経験の報告。手術時間は平均240分、出血量は平均310 mLで、在院日数の中央値は4日であった。平均16か月の経過観察で再発は認めず、安全性と実行可能性が示された。",
+    "abstract": "BACKGROUND: Retroperitoneal lymph node dissection (RPLND) remains a standard of care option in the management of early-stage testicular cancer in the setting of post-chemotherapy non-seminomatous germ cell tumors (NSGCT) with residual retroperitoneal mass. As robotic expertise in complex surgery improves, more teams have adopted this approach, which offers the promise of lower morbidity compared to a standard, open approach via a midline incision. We present our initial experience with robotic RPLND (R-RPLND) for testicular cancer. METHODS: Six patients (age 27-38) with NSGCT of the testis underwent R-RPLND for post-chemotherapy residual retroperitoneal masses with normalized tumor markers for clinically stage IIA NSGCT. Data were collected regarding patient demography, tumor characteristics, and surgical, pathological, and oncological outcomes. All patients had a diagnosis of NSGCT of the testis and three or four cycles of BEP chemotherapy before surgery. Perioperative parameters (operation time, estimated blood loss, and intraoperative complications) and postoperative findings (duration of hospitalization and postoperative complications) were noted. RESULTS: Mean console time and estimated blood loss were 240 (60-490) minutes and 310 (40-600) ml, respectively. The mean lymph node yield was 21 (10-35). The median hospital stay was 4 days. Two patients had postoperative complications; All patients were advanced to a normal diet on postoperative day 1. Histopathology reports were suggestive of metastatic mature teratoma in four patients, and two patients had no viable tumor. There have been no systemic or retroperitoneal recurrences in these patients at a mean follow-up of 16 months (12-24 months). CONCLUSION: Robotic RPLND is safe and feasible in post-chemotherapy settings for properly selected patients, with shorter recovery times compared to the open approach. Early experience indicates a low rate of perioperative complications and excellent oncologic outcomes. R-RPLND is linked to low blood loss and brief hospital stays. More research is necessary to evaluate long-term results and compare them to standard open RPLND.",
+    "abstract_ja": "背景:後腹膜リンパ節郭清(RPLND)は、化学療法後に後腹膜腫瘤が残存する、早期病期の非セミノーマ性胚細胞腫瘍(NSGCT)を伴う精巣がんの標準治療の選択肢の一つである。ロボット手術の技量が向上するにつれ、多くのチームがこの方法を採用するようになった。ロボット支援手術は、正中切開による従来の開腹手術と比べて合併症が少ないという利点がある。本稿では、精巣がんに対するロボット支援後腹膜リンパ節郭清(R-RPLND)の初期経験を報告する。\n方法:臨床病期IIAのNSGCTで、BEP化学療法後に後腹膜腫瘤が残存し、腫瘍マーカーが正常化した6例(27〜38歳)がR-RPLNDを受けた。患者の人口統計学的情報、腫瘍の特徴、手術・病理・腫瘍学的転帰のデータを収集した。全例が精巣の非セミノーマ性胚細胞腫瘍であり、術前にBEP化学療法を3〜4サイクル受けていた。周術期のパラメーター(手術時間、推定出血量、術中合併症)と術後の所見(入院期間、術後合併症)を記録した。\n結果:平均コンソール時間は240分(60〜490分)、推定出血量は310 ml(40〜600 ml)であった。リンパ節の平均採取数は21個(10〜35個)。在院日数の中央値は4日。2例に術後合併症を認めた。全例が術後1日目に通常食へ移行した。病理報告では、4例で転移性成熟奇形腫が示唆され、2例では生存腫瘍を認めなかった。平均16か月(12〜24か月)の経過観察で、全身性または後腹膜の再発は認めなかった。\n結論:ロボット支援後腹膜リンパ節郭清は、適切に選択された症例において、化学療法後の状況でも安全かつ実施可能であり、従来の開腹手術と比べて回復期間が短い。早期の経験では、周術期の合併症率は低く、腫瘍学的転帰は良好である。R-RPLNDは出血量が少なく、入院期間が短いことと関連している。長期成績の評価と、従来の開腹後腹膜リンパ節郭清との比較には、さらなる研究が必要である。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣の非セミノーマ性胚細胞腫瘍の化学療法後残存腫瘤に対するロボット後腹膜リンパ節郭清の報告で、胚細胞腫瘍が主題である。",
+    "relevance_reviewed_at": "2026-12-14T13:00:10+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "ag": "adult",
+      "sg": "II",
+      "hi": [
+        "nonseminomatous_gct",
+        "mature_teratoma"
+      ],
+      "tr": [
+        "chemotherapy",
+        "surgery"
+      ],
+      "n": 6,
+      "th": [
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43146690",
+    "title": "Fetiform teratoma mimicking a malformed fetus: An exceptionally rare incidental finding.",
+    "title_ja": "胎児様奇形腫:胎児の奇形と見間違えた極めて稀な偶発所見",
+    "authors": [
+      "Kaur S",
+      "Gupta R",
+      "Kaur H",
+      "Kaur S",
+      "Mittal A"
+    ],
+    "journal": "Indian J Pathol Microbiol",
+    "year": 2026,
+    "pmid": "43146690",
+    "doi": "10.4103/ijpm.ijpm_37_26",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A 33-year-old woman delivered a healthy term male infant, and an incidental fetiform teratoma was found attached to the placental membranes. The mass resembled a malformed fetus, but histology showed mature tissues from all three germ layers without vertebral axis, organized organs, immature elements, or malignant features. Antenatal imaging was unremarkable, and the neonate showed no attachment to the mass. The authors emphasize careful placental examination and detailed histopathological evaluation to distinguish this entity from fetus-in-fetu, accessory placental lobe, and fetus acardius amorphous, thereby avoiding misinterpretation and unnecessary intervention.",
+    "summary_ja": "33歳の経産婦が正期産で健常な男児を出産した。胎盤膜に付着した偶発的な胎児様奇形腫が見つかった。組織学的に三胚葉の成熟組織を認めたが、脊椎軸や未熟成分、悪性所見はなかった。胎盤の詳細な検索と病理組織学的検査の重要性を強調している。",
+    "abstract": "Fetiform teratoma is an exceptionally rare, highly differentiated variant of mature teratoma that closely resembles a malformed fetus but lacks true embryologic organization, vertebral axis formation, and functional organ systems. It may pose diagnostic challenges, particularly in differentiation from fetus-in-fetu, accessory placental lobe, or fetus acardius amorphous. We report an incidental finding of a fetiform teratoma attached to the placenta via placental membranes in a 33-year-old G2P1 woman who delivered a healthy male infant at term following an uncomplicated pregnancy. The neonate showed no attachment to the mass. Antenatal imaging was unremarkable. Histopathological examination demonstrated mature tissues from all three germ layers. However, no vertebral axis, organized fetal organs, immature elements, or malignant features were identified. The placental membranes and umbilical cord were unremarkable. This case underscores the importance of meticulous placental examination and detailed histopathological evaluation to ensure accurate diagnosis and prevent misinterpretation and unnecessary clinical intervention.",
+    "abstract_ja": "胎児様奇形腫は、極めて稀で高度に分化した成熟奇形腫の亜型であり、胎児の奇形に酷似するが、真の胚発生学的構造、脊椎軸の形成、機能的な臓器系を欠く。胎内胎児、副胎盤葉、無心体性胎児(fetus acardius amorphous)との鑑別が困難な場合がある。\n33歳のG2P1の女性が、正期産で健康な男児を出産した経過の中で、胎盤膜を介して胎盤に付着した胎児様奇形腫の偶発所見を報告する。新生児は腫瘤との付着を認めなかった。出生前画像検査は異常なかった。病理組織学的検査では、三胚葉すべての成熟組織が示された。しかし、脊椎軸、組織化された胎児の臓器、未熟成分、悪性所見は認めなかった。胎盤膜と臍帯に異常はなかった。本症例は、正確な診断を行い、誤解や不必要な臨床介入を防ぐために、丁寧な胎盤の検索と詳細な病理組織学的評価が重要であることを示している。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "成熟奇形腫の稀な亜型である胎児様奇形腫の症例報告で、奇形腫の診断が主題である。",
+    "relevance_reviewed_at": "2026-12-14T13:00:10+00:00",
+    "attrs": {
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "n": 1,
+      "th": [
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43147006",
+    "title": "Nonmidline Cutaneous Cystic Teratoma: A Case Report and Review of Extragonadal Teratomas of the Skin.",
+    "title_ja": "非正中部の皮膚嚢胞性奇形腫:症例報告と皮膚性腺外奇形腫の文献的検討",
+    "authors": [
+      "Athanaselis ED",
+      "Akritidis P",
+      "Tzika S",
+      "Gatos E",
+      "Anagnostopoulos A",
+      "Akrivos V",
+      "Ioannou M",
+      "Varitimidis S"
+    ],
+    "journal": "Am J Dermatopathol",
+    "year": 2026,
+    "pmid": "43147006",
+    "doi": "10.1097/DAD.0000000000003506",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A cystic lesion in the scapular region, away from the embryonic midline, was diagnosed as a benign cystic teratoma, a site not previously reported to the authors' knowledge. The authors emphasize complete excision with thorough sampling to exclude immature or malignant teratomatous components. Before designating a cutaneous teratoma as primary extragonadal, clinicians should evaluate for gonadal or other extragonadal lesions using serum tumor markers, gonadal ultrasonography, and cross-sectional imaging. The case is accompanied by a review of extragonadal cutaneous teratomas. The small number of reported cases limits conclusions about prognosis.",
+    "summary_ja": "肩甲部の皮膚に生じた嚢胞性奇形腫の症例。正中から離れた部位での報告は、著者らの知る限り初めてである。完全切除と、未熟成分や悪性成分の有無の検索が重要である。原発性性腺外病変と判断する前に、腫瘍マーカー、超音波検査、断面画像で性腺などを評価すべきとしている。",
+    "abstract": "Cystic teratoma of the skin is an exceptionally rare benign lesion and the scapular region has not been reported previously, to the best of our knowledge, as a site of presentation. The uncommon superficial site of the lesion away from the embryonic midline and the absence of pathognomonic imaging findings do not raise clinical suspicion. Therefore, complete surgical excision of a long-standing superficial cystic lesion that becomes symptomatic plays a diagnostic and curative role. Apart from thorough examination of the whole specimen to exclude immature or malignant components of the teratomatous histology, the patient must be evaluated for possible primary gonadal or other extragonadal lesions. Serum tumor markers, gonadal ultrasonography, and cross-sectional imaging of the trunk are warranted before the lesion is designated primary extragonadal. However, the small number of previously reported cases in the literature limits the conclusions that can be drawn regarding the natural history, clinical behavior, and long-term prognosis of this rare entity.",
+    "abstract_ja": "嚢胞性奇形腫は皮膚の極めて稀な良性病変であり、肩甲部は、私たちの知る限り、これまで発生部位として報告されていない。正中線から離れた浅在部位の病変で、特徴的な画像所見がないことから、臨床的な疑いは生じにくい。したがって、有症状で長期経過をたどる浅在性の嚢胞性病変では、完全外科的切除が診断と治療の両方の役割を果たす。\n標本全体を丁寧に検索し、未熟成分や悪性の奇形腫性組織を除外するべきである。また、患者は性腺やその他の性腺外病変について評価を受けるべきである。腫瘍マーカー、性腺の超音波検査、体幹の断面画像検査を行ったうえで、病変を原発性性腺外病変と判定すべきである。しかし、報告された症例が少ないため、この稀な疾患の自然経過、臨床的挙動、長期予後について結論を導くことには限界がある。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "皮膚原発の嚢胞性奇形腫の症例報告で、性腺外奇形腫の文献的検討を含み、奇形腫(胚細胞腫瘍)が主題である。",
+    "relevance_reviewed_at": "2026-12-14T13:00:10+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43150450",
+    "title": "Analysis of a case of primary cervical yolk sac tumor after menopause and literature review.",
+    "title_ja": "閉経後に発症した原発性子宮頸部卵黄嚢腫瘍の症例と文献レビュー",
+    "authors": [
+      "Li YC",
+      "Deng Y",
+      "Li M",
+      "Yan L",
+      "Mi J"
+    ],
+    "journal": "Medicine (Baltimore)",
+    "year": 2026,
+    "pmid": "43150450",
+    "doi": "10.1097/MD.0000000000051793",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A 69-year-old postmenopausal woman presented with more than one month of vaginal bleeding. Imaging, markedly elevated alpha-fetoprotein, and immunohistochemistry confirmed a primary cervical yolk sac tumor, an exceptionally rare site in an elderly patient. Treatment consisted of laparoscopic hysterectomy followed by adjuvant chemotherapy, and no recurrence was reported. The authors review the clinical features, diagnostic methods, and treatment strategies of this entity. They note that standardized treatment protocols are still needed because of the rarity of the disease.",
+    "summary_ja": "閉経後の69歳女性が、1か月以上続く膣出血で受診した。画像検査、著明に上昇したαフェトプロテイン(AFP)、免疫組織化学により、原発性子宮頸部卵黄嚢腫瘍と診断された。腹腔鏡下子宮全摘術と補助化学療法を行い、再発は認めていない。",
+    "abstract": "RATIONALE: Yolk sac tumor (YST) is a rare malignant germ cell tumor, primarily occurring in the ovaries but also reported in various midline locations such as the head, neck, mediastinum, uterus, and vagina. Primary cervical YST occurring in the elderly is exceedingly uncommon, presenting atypically and often misdiagnosed due to its aggressive nature and high malignancy. PATIENT CONCERNS: We reported a 69-year-old female who presented to our hospital with postmenopausal vaginal bleeding for over 1 month. DIAGNOSES: The patient had been experiencing vaginal bleeding for over a month after menopause, which was confirmed by imaging and analysis of tumor markers such as elevated levels of alpha-fetoprotein, as well as immunohistochemical examination of tissue pathology. INTERVENTIONS: Laparoscopic hysterectomy and adjuvant chemotherapy. OUTCOMES: The patient remains free of recurrence. LESSONS: This report aims to enhance awareness among clinicians regarding primary cervical YST's clinical characteristics, diagnostic methods, and treatment strategies. Further studies are warranted to establish standardized treatment protocols for this rare entity.",
+    "abstract_ja": "背景:卵黄嚢腫瘍(YST)は稀な悪性胚細胞腫瘍で、主に卵巣に発生するが、頭頸部、縦隔、子宮、膣など正中の様々な部位からも報告されている。高齢者の原発性子宮頸部YSTは極めて稀で、非典型的に発現し、攻撃性が高く悪性度も高いため、誤診されやすい。\n患者の懸念:69歳の閉経後女性が、1か月以上続く閉経後の膣出血を主訴に受診した。\n診断:画像検査と腫瘍マーカー(αフェトプロテイン(AFP)など)の上昇、および免疫組織化学を含む組織病理検査により、診断が確認された。\n介入:腹腔鏡下子宮全摘術と補助化学療法。\n転帰:再発は認めていない。\n教訓:本報告は、原発性子宮頸部YSTの臨床的特徴、診断法、治療戦略に関する臨床医の認識を高めることを目的とする。標準化された治療プロトコールを確立するためには、さらなる研究が必要である。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "原発性子宮頸部卵黄嚢腫瘍(悪性胚細胞腫瘍)の症例報告であり、主題が胚細胞腫瘍である。",
+    "relevance_reviewed_at": "2026-12-14T13:00:10+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "female",
+      "ag": "elderly",
+      "hi": [
+        "yolk_sac_tumor"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "surgery",
+        "chemotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43151484",
+    "title": "A Rare Case of Persistent Left Upper Lobe Non-expansion After Resection of a Giant Mediastinal Mature Teratoma Managed With Lobectomy.",
+    "title_ja": "巨大縦隔成熟奇形腫切除後に持続した左上葉の非膨張:葉切除を行った稀な症例",
+    "authors": [
+      "Amal I",
+      "Yang N"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43151484",
+    "doi": "10.7759/cureus.119255",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "A 60-year-old woman presented with severe hypercapnic respiratory failure caused by a giant 15.8 cm anterior mediastinal mature teratoma that compressed the heart, great vessels, and left lung. The tumor was resected through a left hemiclamshell incision with median sternotomy. Despite intraoperative re-expansion attempts, the left upper lobe remained collapsed and was removed by lobectomy, although histopathology showed no tumor involvement in that lobe. The patient could not be weaned from ventilation and died on postoperative day 8 from metabolic and hemodynamic deterioration. The case shows that lung re-expansion may fail after removal of a compressing mediastinal teratoma, even without tumor invasion.",
+    "summary_ja": "60歳の女性。15.8cmの前縦隔成熟奇形腫による高度の高二酸化炭素血症性呼吸不全で挿管された。胸骨正中切開を併用した左半側開胸で腫瘍を切除したが、術中の再膨張操作にもかかわらず左上葉は虚脱したままで、左上葉切除を行った。切除葉に腫瘍浸潤はなかった。人工呼吸器から離脱できず、術後8日目に死亡した。",
+    "abstract": "Giant mediastinal mature teratomas can compress the lungs, airways, and great vessels, although lung re-expansion after tumor removal is not always achieved. A 60-year-old woman with a history of childhood poliomyelitis presented with progressive dyspnea and weakness over 12 days, followed by gasping respiration and decreased consciousness requiring intubation and mechanical ventilation. Admission arterial blood gas analysis showed severe hypercapnic respiratory failure with acidemia (pH 7.258, partial pressure of carbon dioxide (PaCO₂) 87.9 mmHg). Computed tomography revealed a 15.76-cm anterior mediastinal mass containing fat and calcification, displacing the heart and great vessels, narrowing the right pulmonary artery, and causing compressive atelectasis of the left lung. Bilateral pulmonary opacities, right lower lobe bronchiectasis, and a sputum culture positive for Pseudomonas aeruginosa suggested possible concomitant pulmonary disease. The well-circumscribed tumor was resected through a left hemiclamshell incision with median sternotomy, with no gross evidence of invasion into adjacent structures. Despite intraoperative re-expansion attempts, the left upper lobe remained collapsed, and left upper lobectomy was performed. Histopathology confirmed a mature teratoma, while examination of the resected lobe showed atelectasis without tumor involvement. The patient remained ventilator-dependent after an unsuccessful extubation attempt and later developed severe metabolic and hemodynamic deterioration, including hypoglycemia and refractory hypotension despite maximal vasopressor support. The patient died on postoperative day 8 after further clinical deterioration. This case demonstrates that the left upper lobe may fail to re-expand despite removal of a compressing mediastinal mass and intraoperative re-expansion attempts, even in the absence of tumor involvement on histopathology.",
+    "abstract_ja": "巨大な縦隔成熟奇形腫は、肺、気道、大血管を圧迫しうるが、腫瘍切除後に肺が必ず再膨張するとは限らない。60歳の女性は小児期のポリオの既往があり、12日間の進行性の呼吸困難と脱力の後、喘ぎ呼吸と意識低下を来し、挿管と人工呼吸管理を要した。入院時の動脈血ガス分析では、重度の高二酸化炭素血症性呼吸不全と酸血症(pH 7.258、PaCO₂ 87.9 mmHg)を認めた。コンピュータ断層撮影(CT)では、脂肪と石灰化を含む15.76cmの前縦隔腫瘤を認め、心臓と大血管を圧排し、右肺動脈を狭窄させ、左肺に圧迫性無気肺を生じていた。両側肺野の陰影、右下葉気管支拡張症、喀痰培養でのPseudomonas aeruginosa陽性は、併存する肺疾患の可能性を示唆した。境界明瞭な腫瘍は、左半側開胸と正中胸骨切開の併用により切除され、隣接構造への明らかな浸潤は肉眼的に認めなかった。術中の再膨張操作を行ったが左上葉は虚脱したままであったため、左上葉切除を行った。病理組織学により成熟奇形腫と確認され、切除された葉には腫瘍の関与を伴わない無気肺を認めた。患者は抜管の試みに失敗して人工呼吸器から離脱できず、その後、低血糖や、最大限の血管収縮薬投与にも抵抗する難治性低血圧など、重篤な代謝・循環動態の悪化を来した。患者は術後8日目に、さらなる臨床的悪化のため死亡した。本症例は、圧迫している縦隔腫瘤を除去し術中に再膨張を試みても、病理組織学的に腫瘍の関与がない場合でも、左上葉が再膨張しないことがあることを示している。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "縦隔成熟奇形腫の切除後に左上葉の再膨張不全が生じた症例を報告しており、縦隔原発の胚細胞腫瘍(奇形腫)が主題である。",
+    "relevance_reviewed_at": "2026-12-14T13:00:10+00:00",
+    "attrs": {
+      "si": "mediastinum",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43156884",
+    "title": "Primary mediastinal germ cell tumors: from a surgical perspective.",
+    "title_ja": "原発性縦隔胚細胞腫瘍:外科的観点からの検討",
+    "authors": [
+      "Wang M",
+      "Dai J"
+    ],
+    "journal": "Oncol Rev",
+    "year": 2026,
+    "pmid": "43156884",
+    "doi": "10.3389/or.2026.2016591",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "This review covers primary mediastinal germ cell tumors (PMGCTs), rare malignancies that predominantly affect young men and include mediastinal seminomas and primary mediastinal nonseminomatous germ cell tumors (PMNSGCTs). The authors describe epidemiology, clinical presentation, diagnosis, treatment, and prognostic factors. PMNSGCTs have 5-year overall survival of roughly 40 to 50%, much worse than testicular nonseminomatous tumors. Platinum resistance is a major challenge, and standardized, high-level evidence-based management is lacking. The review highlights recent advances and the evolving role of surgery within multimodal therapy.",
+    "summary_ja": "縦隔原発の胚細胞腫瘍(PMGCT)に関する総説です。若年男性に多く、縦隔セミノーマと原発性縦隔非セミノーマ性胚細胞腫瘍に分類されます。非セミノーマ性の5年全生存率は約40〜50%と、精巣の非セミノーマ性胚細胞腫瘍より不良です。白金製剤抵抗性が大きな課題で、標準化された治療方針はまだありません。多モダリティ治療における外科的切除の役割が検討されています。",
+    "abstract": "Primary mediastinal germ cell tumors (PMGCTs) are a rare and highly heterogeneous group of mediastinal malignancies that predominantly affect young males. PMGCTs are mainly classified into mediastinal seminomas and primary mediastinal nonseminomatous germ cell tumors (PMNSGCTs). Although PMGCTs share certain cytogenetic abnormality with testicular germ cell tumors, they exhibit distinct biological behaviors, and responses to therapy. Particularly for the nonseminomatous subtype, PMNSGCTs are characterized by aggressive clinical behavior and unfavorable outcomes, with reported overall 5-year survival rates of only approximately 40%-50%. In contrast, testicular nonseminomatous germ cell tumors generally have a favorable prognosis when managed with established stage- and risk-adapted therapeutic strategies. Platinum resistance represents a major therapeutic challenge that limits treatment efficacy. Currently, standardized management strategies supported by high-level evidence remain lacking for PMGCTs. This review provides an overview of the epidemiology, clinical presentation, diagnostic approaches, therapeutic strategies, and prognostic factors of PMGCTs. Particular emphasis is placed on recent advances and challenges in the management of PMNSGCTs, highlighting the evolving role and clinical value of surgical intervention within multimodal treatment strategies. This review aims to provide insights into optimizing individualized management approaches for these rare and challenging malignancies.",
+    "abstract_ja": "原発性縦隔胚細胞腫瘍(PMGCT)は、縦隔悪性腫瘍のまれで不均一な群であり、主に若年男性に発生する。PMGCTは主に縦隔セミノーマと原発性縦隔非セミノーマ性胚細胞腫瘍(PMNSGCT)に分類される。精巣の胚細胞腫瘍と一部の細胞遺伝学的異常を共有しているが、生物学的挙動と治療への反応は異なる。特に非セミノーマ型のPMNSGCTは、攻撃的な臨床経過と不良な転帰を特徴とし、報告されている5年全生存期間(全生存率)は約40〜50%にすぎない。対照的に、精巣の非セミノーマ性胚細胞腫瘍は、確立された病期と危険度に応じた治療戦略により、一般に良好な予後を示す。白金製剤抵抗性が治療効果を制限する主要な課題である。現在、PMGCTに対して高いエビデンスレベルに支えられた標準化された治療戦略はいまだ不足している。本総説は、PMGCTの疫学、臨床像、診断アプローチ、治療戦略、予後因子の概要を示す。特にPMNSGCTの管理における最近の進歩と課題に重点を置き、多モダリティ治療戦略の中での外科的介入の進化した役割と臨床的価値を強調する。本総説は、これらのまれで難治性の悪性腫瘍に対する個別化された管理アプローチの最適化に関する知見を提供することを目的とする。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "縦隔原発の胚細胞腫瘍の総説であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "chemotherapy",
+        "epidemiology",
+        "prognosis"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43157198",
+    "title": "Mature Placental Teratoma Mimicking Chorioangioma at Term in a 51-Year-Old Woman: A Case Report.",
+    "title_ja": "正期産時に絨毛血管腫様に見えた成熟胎盤奇形腫:症例報告",
+    "authors": [
+      "Refai F"
+    ],
+    "journal": "Case Rep Obstet Gynecol",
+    "year": 2026,
+    "pmid": "43157198",
+    "doi": "10.1155/crog/5802578",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 51-year-old woman who underwent elective repeat cesarean delivery at term. Third-trimester ultrasound at 37 weeks showed a 9.2 by 5.9 cm placental fundal mass without internal Doppler flow, suggesting chorioangioma. After delivery, the 233 g mass contained skin with adnexal structures, mature neural tissue, muscle, fat, intestinal-type glands, and cartilage, without immature or malignant features. The authors note that the main diagnostic pitfall is resemblance to chorioangioma when vascularity is absent, and that gross clues and trilineage mature tissues establish the diagnosis.",
+    "summary_ja": "51歳女性の正期産での選択的帝王切開時に見つかった胎盤奇形腫の症例報告です。妊娠37週の超音波で、血流のない胎盤底部の腫瘤があり、絨毛血管腫が疑われました。摘出された233gの腫瘤には皮膚付属器、成熟神経組織、軟骨などの三胚葉成分が含まれていました。未熟成分や悪性成分はありません。血流がない場合に絨毛血管腫と誤認しやすいことが主要な診断上の落とし穴と述べられています。",
+    "abstract": "INTRODUCTION: Placental teratoma is an exceptionally rare benign extraembryonic tumor composed of mature tissues from multiple germ layers. Because antenatal imaging may show a heterogeneous placental mass without internal vascularity, it can be mistaken for other placental lesions, particularly chorioangioma. Accurate diagnosis, therefore, depends on careful clinicopathologic correlation and thorough postdelivery histopathologic assessment. CASE PRESENTATION: A 51-year-old gravida with two previous cesarean deliveries underwent elective repeat cesarean delivery at term. A third-trimester ultrasound at 37 weeks demonstrated a well-circumscribed placental fundal mass measuring 9.2 × 5.9 cm and protruding into the amniotic cavity. The lesion was predominantly hypoechoic with a central echogenic component and showed no internal Doppler flow, favoring a radiologic impression of chorioangioma. Maternal and neonatal outcomes were uncomplicated. Gross examination revealed a 10.0 × 9.0 × 5.0 cm, 233-g mass with skin covering, a focal surface defect, adipose tissue, and a firm cartilaginous area. Microscopy showed mature ectodermal, mesodermal, and endodermal elements, including skin with adnexal structures, mature neuronal tissue, smooth and skeletal muscle, mature and fetal-type adipose tissue, intestinal-type glands with goblet cells, lymphovascular structures, and cartilage, without immature or malignant features. DISCUSSION: This case highlights the principal diagnostic pitfall of placental teratoma: antenatal resemblance to chorioangioma when vascularity is absent. Recognition of gross clues such as skin, fat, and cartilage, together with demonstration of mature trilineage tissues and lack of axial organization, establishes the diagnosis. This case emphasizes the importance of clinicopathological correlation and definitive postdelivery histopathological examination in distinguishing placental teratoma from chorioangioma.",
+    "abstract_ja": "胎盤奇形腫は、成熟した多胚葉組織からなるきわめてまれな良性の胎外性腫瘍である。出生前の画像では、内部血流を欠く不均一な胎盤腫瘤を示すことがあり、特に絨毛血管腫など他の胎盤病変と誤認されうる。したがって、正確な診断には慎重な臨床病理学的な対比と、出生後の詳細な病理組織学的評価が必要である。症例提示:妊娠歴のある51歳の妊婦(帝王切開2回)が、正期産で予定の反復帝王切開を受けた。妊娠第3三半期の37週の超音波検査で、羊膜腔へ突出する、境界明瞭な9.2×5.9cmの胎盤底部腫瘤が認められた。腫瘤は主に低エコーで中心に高エコー成分があり、内部のドプラ血流は認められず、絨毛血管腫が画像上の所見として示唆された。母体と新生児の転帰は順調であった。肉眼的検査では、皮膚と皮膚付属器を伴う233g、10.0×9.0×5.0cmの腫瘤が確認され、皮膚の被覆、表面の局所欠損、脂肪組織、硬い軟骨領域を認めた。顕微鏡検査では、皮膚と付属器構造、成熟神経組織、平滑筋と横紋筋、成熟および胎児型の脂肪組織、杯細胞を伴う腸型腺管、リンパ管構造、軟骨など、成熟した外胚葉、中胚葉、内胚葉成分が認められ、未熟または悪性の特徴は認められなかった。臨床的考察:本症例は、血管を欠く場合に絨毛血管腫と類似することという、胎盤奇形腫の主要な診断上の落とし穴を示している。皮膚、脂肪、軟骨などの肉眼的な手がかりと、成熟した三胚葉組織の証明が、診断を確立する。本症例は、胎盤奇形腫と絨毛血管腫の鑑別には、臨床病理学的な対比と出生後の詳細な病理組織学的検査が重要であることを強調する。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "胎盤に生じた成熟奇形腫の症例報告であり、絨毛血管腫との鑑別が主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43157474",
+    "title": "Anterior mediastinal mature teratoma with SVC compression: a case report.",
+    "title_ja": "上大静脈圧迫を伴う前縦隔成熟奇形腫:症例報告",
+    "authors": [
+      "Shahoud M",
+      "Miskin G",
+      "Shbat M",
+      "Souleiman Y"
+    ],
+    "journal": "Int J Surg Case Rep",
+    "year": 2026,
+    "pmid": "43157474",
+    "doi": "10.1097/RC9.0000000000001309",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 45-year-old woman with mild dyspnea and right chest wall pain, found to have a 10 by 7 cm anterior mediastinal mass compressing the superior vena cava. The benign mature teratoma was resected through a right thoracotomy with R0 margins and an uneventful recovery. The authors note that SVC compression is usually associated with malignancy, so a benign mediastinal teratoma causing it is rare. They emphasize including mature teratoma in the differential diagnosis of anterior mediastinal masses, and that CT defines the relationship to the SVC while histopathology confirms the diagnosis.",
+    "summary_ja": "45歳女性の、上大静脈を圧迫する10×7cmの前縦隔腫瘤の症例報告です。呼吸困難と右胸壁痛を訴えていました。右開胸術によりR0切除を達成しました。病理組織学的検査で良性の成熟奇形腫と確認されました。前縦隔腫瘤の鑑別に成熟奇形腫を含めるべきと述べられています。血管浸潤を伴う場合でも完全切除で根治が期待できます。",
+    "abstract": "INTRODUCTION AND IMPORTANCE: Mediastinal mature teratomas (MTs) are rare, benign neoplasms. While typically slow-growing, they can pose significant surgical challenges when compressing vital structures. This case highlights the rare occurrence of a benign MT causing superior vena cava (SVC) compression in an adult, emphasizing the clinical-radiological discrepancy and specific surgical considerations. PRESENTATION OF CASE: A 45-year-old woman with an unremarkable medical history presented with mild dyspnea and right-sided chest wall pain radiating to the right shoulder for 1 month. Imaging revealed a large (10 × 7 cm) anterior mediastinal mass exerting extrinsic pressure on the SVC. The mass was successfully resected via a right thoracotomy. Complete R0 resection was achieved, and the postoperative recovery was uneventful (Clavien-Dindo grade 0). CLINICAL DISCUSSION: SVC compression is predominantly associated with malignancies; its occurrence in a histologically benign MT is rare and clinically significant. This case underscores the importance of considering MT in the differential diagnosis of anterior mediastinal masses. Computed tomography imaging is the modality of choice for identifying the tumor's precise relationship to adjacent organs such as the SVC, while histological examination confirms the diagnosis by revealing tissues derived from the germ layers. Meticulous surgical planning is essential for safe dissection from vital structures. CONCLUSION: MT should be considered in the differential diagnosis of anterior mediastinal masses regardless of symptom severity. Diagnosis should rely on detailed radiological and histopathological evaluation. Complete surgical resection remains the curative treatment, even when major vascular involvement is present.",
+    "abstract_ja": "縦隔成熟奇形腫(MT)はまれな良性腫瘍である。通常は緩徐に増大するが、重要な構造を圧迫する場合には大きな手術上の課題となりうる。本症例は、成人において良性のMTが上大静脈(SVC)圧迫を引き起こした、まれな例を示す。症例:1か月間の軽度の呼吸困難と右胸壁から右肩へ放散する痛みを有する45歳女性で、既往歴に特記事項はなかった。画像で、SVCへの外からの圧迫を伴う、10×7cmの前縦隔腫瘤が認められた。右開胸術により腫瘤は切除された。R0切除が達成され、術後経過は順調であった(Clavien-Dindo grade 0)。臨床的考察:SVC圧迫は主に悪性腫瘍と関連するため、組織学的に良性のMTで生じることはまれで、臨床的に重要である。本症例は、前縦隔腫瘤の鑑別にMTを考慮すべきであることを強調する。コンピュータ断層撮影(CT)は、SVCなどの隣接臓器との関係を明らかにするのに最も適した検査であり、組織学的検査が胚葉由来の組織を示すことで診断を確定する。重要な構造からの安全な剥離には、慎重な手術計画が不可欠である。結論:症状の重症度にかかわらず、前縦隔腫瘤の鑑別にMTを考慮すべきである。大血管の関与があっても、完全な外科的切除が根治的治療として依然として重要である。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "上大静脈を圧迫した前縦隔の成熟奇形腫の症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "mediastinum",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43157626",
+    "title": "Pediatric extragonadal mature teratoma of liver: a case report.",
+    "title_ja": "肝臓に発生した小児の性腺外成熟奇形腫：症例報告",
+    "authors": [
+      "Dhakal S",
+      "Poudel A",
+      "Kc MJ",
+      "Pokhrel M",
+      "Maharjan A"
+    ],
+    "journal": "Int J Surg Case Rep",
+    "year": 2026,
+    "pmid": "43157626",
+    "doi": "10.1097/RC9.0000000000001179",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 4-month-old girl with progressive abdominal distension since birth and a large upper abdominal mass. Ultrasonography and contrast-enhanced CT showed a heterogeneous lesion with cystic, fatty, and calcified components. During surgery, the mass was attached to the quadrate lobe of the liver by a pedicle and was excised without rupture. Histology showed mature tissues from multiple germ layers, including glial tissue, cartilage, bone, and mucinous epithelium, consistent with a mature cystic teratoma. The authors note that primary hepatic teratomas are extremely rare in infancy and that complete excision is curative.",
+    "summary_ja": "生後から腹部膨満があった生後4か月女児の、肝方形葉に茎を持つ大きな腫瘤の症例報告です。超音波検査とCTで、嚢胞、脂肪、石灰化を含む不均一な病変でした。腫瘤は破裂せずに完全切除されました。病理組織学的検査で多胚葉の成熟組織を認め、成熟嚢胞性奇形腫と確認されました。乳児の複雑な肝腫瘤では原発性肝奇形腫を考慮すべきと述べられています。",
+    "abstract": "INTRODUCTION: Teratomas are germ cell tumors composed of tissues derived from multiple embryonic layers and are most commonly found in the gonadal regions. Primary hepatic teratomas are extremely rare, particularly in infancy, and may pose significant diagnostic challenges due to their unusual location and resemblance to other pediatric liver masses. CASE PRESENTATION: A 4-month-old female presented with progressive abdominal distension since birth. Clinical examination revealed a large mass in the upper abdomen. Ultrasonography and contrast-enhanced computed tomography demonstrated a heterogeneous lesion with cystic, fatty, and calcified components, suggestive of a germ cell tumor. Intraoperatively, the mass was found attached to the quadrate lobe of the liver via a pedicle and excised without rupture. Histopathological examination revealed mature tissues from multiple germ layers, including glial tissue, cartilage, bone, and mucinous epithelium, consistent with a mature cystic teratoma. No immature or malignant elements were identified. The postoperative course was uneventful. DISCUSSION: Hepatic teratomas are rare and typically present as complex cystic-solid abdominal masses, often mimicking other pediatric hepatic tumors. Radiological features, such as fat, calcification, and multicystic components, may suggest the diagnosis; however, definitive confirmation relies on histopathology. Complete surgical excision remains the cornerstone of management, and the surgical approach varies depending on tumor location and anatomical relationships. CONCLUSION: Primary hepatic mature teratoma should be considered in infants with complex liver masses. Complete excision is curative and associated with an excellent prognosis.",
+    "abstract_ja": "INTRODUCTION: 奇形腫は、複数の胚葉由来の組織から構成される胚細胞腫瘍であり、最も多くは性腺領域に認められる。原発性の肝奇形腫は極めてまれであり、特に乳児期には、その特異な発生部位や小児の肝腫瘤との類似から、診断上の大きな困難を伴うことがある。\n\nCASE PRESENTATION: 生後4か月の女児が、出生時からの進行性の腹部膨満を主訴に受診した。診察では、上腹部に大きな腫瘤が認められた。超音波検査および造影コンピュータ断層撮影(CT)では、嚢胞性、脂肪性、石灰化の成分を含む不均一な病変が描出され、胚細胞腫瘍が示唆された。術中所見では、腫瘤は茎を介して肝方形葉に付着しており、破裂させることなく切除された。病理組織学的検査では、神経膠組織、軟骨、骨、粘液上皮を含む複数の胚葉由来の成熟組織が認められ、成熟嚢胞性奇形腫に一致した。未熟成分や悪性成分は認められなかった。術後経過は順調であった。\n\nDISCUSSION: 肝奇形腫はまれであり、典型的には複雑な嚢胞充実性の腹部腫瘤として発症し、他の小児肝腫瘍を模倣することが多い。脂肪、石灰化、多嚢胞性成分などの画像所見は診断を示唆しうるが、確定診断には病理組織学が必要である。完全外科切除が治療の基本であり、外科的アプローチは腫瘍の位置や解剖学的関係によって異なる。\n\nCONCLUSION: 複雑な肝腫瘤を有する乳児では、原発性肝成熟奇形腫を考慮すべきである。完全切除は根治的であり、予後は極めて良好である。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "肝に原発した小児の性腺外成熟奇形腫の症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "female",
+      "ag": "infant",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43157709",
+    "title": "Delayed disseminated intraperitoneal mature cystic teratoma following prior dermoid cyst rupture: a case report.",
+    "title_ja": "卵巣類皮嚢腫破裂の22年後に生じた、播種性腹腔内成熟奇形腫:症例報告",
+    "authors": [
+      "Çevikoğlu Kıllı M",
+      "Turan H",
+      "Kolukısa D",
+      "Doğan O",
+      "Yüksek Ş",
+      "Bakır MS"
+    ],
+    "journal": "Int J Surg Case Rep",
+    "year": 2026,
+    "pmid": "43157709",
+    "doi": "10.1097/RC9.0000000000001243",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 46-year-old premenopausal woman who had a left salpingo-oophorectomy for a ruptured dermoid cyst 22 years earlier. She presented with abdominal pain and extensive peritoneal, omental, and mesenteric lesions resembling carcinomatosis. CA-125 and CA19-9 were mildly elevated, whereas AFP, beta-hCG, CEA, and LDH were normal. Surgery left no macroscopic residual disease. Histopathology showed mature teratomatous tissue without immature or malignant elements, most consistent with disseminated implants from the earlier rupture. The authors list growing teratoma syndrome and gliomatosis peritonei among the differential diagnoses and call for longer follow-up.",
+    "summary_ja": "22年前に破裂した卵巣類皮嚢腫のため左卵管卵巣摘出術を受けた46歳女性の症例報告です。腹膜、大網、腸間膜に多発病変があり、腹膜癌腫症に類似していました。手術で肉眼的な残存病変はなくなりました。病理組織学的検査では未熟成分や悪性成分のない成熟奇形腫組織で、以前の破裂に伴う播種と考えられました。鑑別として growing teratoma syndrome や腹膜神経膠腫症が挙げられています。",
+    "abstract": "INTRODUCTION AND IMPORTANCE: Mature cystic teratoma (MCT) is the most common benign ovarian germ cell neoplasm. Rupture is uncommon and may, rarely, lead to delayed intraperitoneal dissemination mimicking advanced ovarian cancer. This case is notable for the 22-year interval between surgery for a ruptured dermoid cyst and presentation with extensive disease resembling peritoneal carcinomatosis. CASE PRESENTATION: A 46-year-old premenopausal woman with a history of left salpingo-oophorectomy for a ruptured dermoid cyst in 2004 presented with abdominal pain, distension, and a palpable mass. Magnetic resonance imaging revealed a 6-7 cm complex right adnexal mass and multiple peritoneal, omental, and mesenteric lesions measuring up to 3-4 cm. CA-125 (cancer antigen 125) (61 U/mL) and CA19-9 (carbohydrate antigen 19-9) (56 U/mL) were mildly elevated, whereas alpha-fetoprotein, beta-human chorionic gonadotropin, carcinoembryonic antigen, and lactate dehydrogenase were normal. Total abdominal hysterectomy, right salpingo-oophorectomy, omentectomy, appendectomy, and excision of all visible implants achieved no macroscopic residual disease. Frozen section and final histopathology showed mature teratomatous tissue without immature or malignant elements. CLINICAL DISCUSSION: The findings were most consistent with disseminated mature teratomatous implants, most likely associated with the previous rupture, although occult residual implants or a contralateral MCT could not be excluded. The main differential diagnoses were malignancy, growing teratoma syndrome, and gliomatosis peritonei. CONCLUSION: In women with a prior MCT rupture, multifocal fat-containing peritoneal lesions should raise suspicion for disseminated mature teratoma. In this patient, complete macroscopic excision was associated with a favorable short-term outcome; longer follow-up is required.",
+    "abstract_ja": "成熟嚢胞性奇形腫は、最も多い良性の卵巣胚細胞腫瘍である。破裂はまれであり、まれに遅発性の腹腔内播種を起こし、進行卵巣癌と類似しうる。本症例は、破裂した類皮嚢腫の手術から、腹膜癌腫症に類似した広範な病変の出現までに22年の間隔があった点が注目される。症例:2004年に破裂した類皮嚢腫のため左卵管卵巣摘出術を受けた46歳の閉経前女性が、腹痛、腹部膨満、触知可能な腫瘤を訴えて受診した。磁気共鳴画像法(MRI)で、6〜7cmの複雑な右付属器腫瘤と、3〜4cmまでの多発性の腹膜、大網、腸間膜病変が認められた。CA-125(61U/mL)とCA19-9(56U/mL)は軽度上昇していたが、αフェトプロテイン、β-hCG、CEA、LDHは正常であった。単純子宮全摘術、右卵管卵巣摘出術、大網切除、虫垂切除、目に見えるすべての播種病変の切除を行い、肉眼的な残存病変は認められなかった。術中迅速病理検査と最終病理検査では、未熟または悪性の成分を伴わない成熟奇形腫組織が示された。臨床的考察:所見は、以前の破裂に関連すると考えられる、播種性の成熟奇形腫の播種として最も矛盾しない。ただし、微小な残存播種や対側の成熟嚢胞性奇形腫は除外できなかった。主な鑑別診断は悪性腫瘍、growing teratoma syndrome、腹膜神経膠腫症であった。結論:成熟嚢胞性奇形腫の破裂の既往がある女性では、多巣性の脂肪を含む腹膜病変は播種性成熟奇形腫を疑うべきである。本患者では、完全な肉眼的切除により短期的に良好な結果が得られたが、より長期の経過観察が必要である。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣成熟嚢胞性奇形腫の破裂後に遅発性の播種を生じた症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43157782",
+    "title": "Immature teratoma arising from an intra-abdominal undescended testis in a child: a case report.",
+    "title_ja": "小児の腹腔内停留精巣から生じた未熟奇形腫:症例報告",
+    "authors": [
+      "Shitaye Aniley N"
+    ],
+    "journal": "Int J Surg Case Rep",
+    "year": 2026,
+    "pmid": "43157782",
+    "doi": "10.1097/RC9.0000000000001302",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 4-year-old boy from Ethiopia with progressive abdominal distension and a non-palpable right testis since birth. Serum AFP was 96 ng/mL and beta-hCG 18.8 mIU/mL. Contrast-enhanced CT showed a large cystic-solid mass with calcifications, and exploratory laparotomy revealed a huge encapsulated retroperitoneal tumor arising from an intra-abdominal undescended testis. Complete excision was performed, and histology showed grade 1 immature teratoma (pT1N0Mx). The patient remained disease-free for three years. The authors stress that large abdominal masses with cryptorchidism should raise suspicion for germ cell tumors, and that complete excision gives an excellent prognosis for low-grade tumors.",
+    "summary_ja": "生後から右精巣を触知しない4歳男児の、腹腔内停留精巣に生じた未熟奇形腫の症例報告です。αフェトプロテイン(AFP)は96ng/mLと上昇していました。CTで石灰化を伴う大きな嚢胞充実性腫瘤があり、完全切除されました。病理組織学的検査でグレード1の未熟奇形腫と確認され、3年間無病経過です。停留精巣を伴う腹部腫瘤では胚細胞腫瘍を疑うべきで、低悪性度では完全切除で良好な予後が得られると述べられています。",
+    "abstract": "INTRODUCTION AND IMPORTANCE: Pediatric immature teratoma arising from an undescended intra-abdominal testis is rarely reported in the literature. Cryptorchidism is a recognized risk factor for testicular germ cell tumors; however, seminoma is the most commonly reported malignancy. CASE PRESENTATION: A 4-year-old boy from northwestern Ethiopia presented with progressive abdominal distension and a non-palpable right testis since birth. Physical examination revealed a large, firm lower abdominal mass and an absent right testis. Laboratory investigations demonstrated an alpha-fetoprotein level of 96 ng/mL and a β-human chorionic gonadotropin level of 18.8mIU/mL. Contrast-enhanced computed tomography showed a large heterogeneous cystic-solid abdominopelvic mass with septations, fat attenuation, and calcifications, causing displacement of adjacent viscera and left hydronephrosis. Exploratory laparotomy revealed a huge encapsulated retroperitoneal tumor arising from a right intra-abdominal undescended testis; complete excision was performed with uneventful recovery, and the patient remained disease-free during 3 years of follow-up. Histopathologic examination showed epithelial, mesenchymal, and neuroglial components with focal immature neuroectodermal tissue, consistent with grade 1 immature teratoma (pT1N0Mx). CLINICAL DISCUSSION: Immature teratoma arising in an undescended intra-abdominal testis is an uncommon condition in pediatric patients. Large intra-abdominal masses associated with cryptorchidism should raise suspicion for germ cell tumors. Radiological imaging assists in characterization and operative planning; however, definitive diagnosis depends on histopathological evaluation. Complete surgical excision remains the cornerstone of management and is associated with an excellent prognosis in low-grade tumors. CONCLUSION: This case highlights the importance of early evaluation and treatment of cryptorchidism to reduce the risk of malignant transformation. Germ cell tumors should be considered in children presenting with abdominal masses and non-palpable testes.",
+    "abstract_ja": "小児の腹腔内停留精巣から生じた未熟奇形腫は、報告がまれである。停留精巣は精巣胚細胞腫瘍の既知の危険因子であるが、最も多く報告される悪性腫瘍はセミノーマである。症例:エチオピア北西部の4歳男児が、進行する腹部膨満と、出生時からの右精巣の非触知を訴えて受診した。身体所見では、大きく硬い下腹部腫瘤と右精巣の欠如が認められた。血液検査では、αフェトプロテイン(AFP)が96ng/mL、β-hCGが18.8mIU/mLであった。造影コンピュータ断層撮影(CT)では、隔壁、脂肪濃度、石灰化を伴う大きな不均一な嚢胞充実性の腹骨盤内腫瘤が認められ、隣接臓器の偏位と左水腎症を生じていた。開腹術で、右の腹腔内停留精巣に由来する巨大な被包性の後腹膜腫瘍が認められ、完全切除された。術後経過は順調で、3年間の経過観察中無病であった。病理組織学的検査では、上皮、間葉、神経膠成分を認め、巣状に未熟な神経外胚葉組織を伴い、グレード1の未熟奇形腫(pT1N0Mx)に一致した。臨床的考察:停留精巣に伴う小児の未熟奇形腫は、まれな病態である。停留精巣に伴う大きな腹腔内腫瘤は胚細胞腫瘍を疑うべきである。画像検査は評価と手術計画に有用であるが、確定診断は病理組織学的評価に依存する。完全な外科的切除が治療の基本であり、低悪性度の腫瘍では予後が良好である。結論:停留精巣の早期評価と治療は、悪性転化のリスクを減らすうえで重要である。腹部腫瘤や触知しない精巣を呈する小児では、胚細胞腫瘍を考慮すべきである。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "腹腔内停留精巣から生じた小児の未熟奇形腫の症例報告であり、胚細胞腫瘍が主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "ag": "child",
+      "hi": [
+        "immature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "pathology_molecular",
+        "prognosis"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43157829",
+    "title": "Successful uterine-sparing surgery in a case of localized chemoresistant gestational trophoblastic neoplasia: a case report.",
+    "title_ja": "局所限局性の化学療法抵抗性妊娠性絨毛性腫瘍に対する子宮温存手術:症例報告",
+    "authors": [
+      "Hasanzadeh M",
+      "Reihani A",
+      "Farazestanian M",
+      "Zabihi H",
+      "Sabeti N"
+    ],
+    "journal": "Int J Surg Case Rep",
+    "year": 2026,
+    "pmid": "43157829",
+    "doi": "10.1097/RC9.0000000000001190",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 22-year-old woman with a prior complete molar pregnancy who developed low-risk gestational trophoblastic neoplasia. After methotrexate and then actinomycin D because of hepatotoxicity, her beta-hCG initially fell but later rebounded. Imaging showed a hypervascular uterine mass consistent with chemoresistant disease. Because she wanted to preserve fertility and had no metastasis, she underwent wedge resection of the uterine cornu. Histology confirmed choriocarcinoma with negative margins. Beta-hCG normalized within four weeks, and she remained in remission at six months. The authors suggest that conservative resection can be an alternative to hysterectomy for localized, non-metastatic chemoresistant disease.",
+    "summary_ja": "完全奇胎妊娠の既往がある22歳女性の、低リスク妊娠性絨毛性腫瘍の症例報告です。メトトレキサートとアクチノマイシンDによる化学療法に抵抗性となり、子宮角部を楔状切除しました。病理組織学的検査で絨毛癌と確認され、切除断端は陰性でした。β-hCGは4週間で正常化し、6か月時点で寛解を維持しています。局所限局性の化学療法抵抗性症例では、子宮温存的な切除が子宮摘出術の代替となりうると述べられています。",
+    "abstract": "INTRODUCTION AND IMPORTANCE: Gestational trophoblastic neoplasia (GTN) represents a spectrum of rare tumors originating from trophoblastic tissue. While chemotherapy is the standard treatment, chemoresistance can present a major management challenge, particularly when standard surgical options like hysterectomy threaten future fertility. Conservative uterine-sparing surgery for localized disease offers an alternative strategy to achieve remission while preserving reproductive potential in young patients. CASE PRESENTATION: We report the case of a 22-year-old woman with a history of complete molar pregnancy who developed low-risk GTN. After initial treatment with methotrexate and a subsequent switch to actinomycin D because of hepatotoxicity, her β-human chorionic gonadotropin (β-hCG) levels initially declined but later rebounded. Imaging revealed a hypervascular uterine mass consistent with chemoresistant GTN. Due to her desire for fertility preservation and the absence of metastasis, she underwent uterine-sparing treatment with wedge resection of the uterine cornu. Histopathology confirmed choriocarcinoma with negative surgical margins. The postoperative course was uneventful, and her β-hCG levels normalized within 4 weeks. She remained in complete remission at her 6-month follow-up. CLINICAL DISCUSSION: Managing chemoresistant GTN in young patients requires a balance between oncologic cure and fertility preservation. When chemoresistant disease is localized and non-metastatic, conservative surgical resection can be an effective alternative to hysterectomy, avoiding multi-agent chemotherapy toxicity while achieving complete local control. CONCLUSION: This case illustrates the possibility and effectiveness of conservative, uterine-sparing surgery in young women with localized chemoresistant GTN, highlighting the value of personalized treatment strategies in carefully selected non-metastatic cases.",
+    "abstract_ja": "妊娠性絨毛性腫瘍(GTN)は、栄養膜組織に由来するまれな腫瘍の一群を示す。化学療法が標準治療であるが、化学療法抵抗性は大きな治療上の課題となり、特に子宮摘出術などの標準的な手術が将来の妊孕性を脅かす場合にはそうである。局所限局性の病変に対する保存的な子宮温存手術は、若年患者において生殖能力を温存しつつ寛解を達成する戦略となりうる。症例:完全奇胎妊娠の既往を有する22歳女性が、低リスクのGTNを発症した。初回はメトトレキサートで治療し、肝毒性のためアクチノマイシンDに変更した。β-hCGはいったん低下したが、その後再上昇した。画像では、化学療法抵抗性疾患に合致する血管に富む子宮腫瘤が認められた。妊孕性温存の希望があり転移がなかったため、子宮角部の楔状切除を施行した。病理組織学的検査で絨毛癌と確認され、切除断端は陰性であった。術後経過は順調で、β-hCGは4週間以内に正常化し、6か月の経過観察時点で完全寛解を維持していた。臨床的考察:若年患者における化学療法抵抗性GTNの管理では、腫瘍学的な根治と妊孕性温存のバランスが求められる。化学療法抵抗性の病変が局所に限局し転移がない場合、保存的外科的切除は子宮摘出術の有効な代替となり、多剤化学療法の毒性を避けつつ完全な局所制御を達成できる。結論:慎重に選択された非転移例の若年女性において、局所限局性の化学療法抵抗性GTNに対する保存的な子宮温存手術の可能性と有効性を示した。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "完全奇胎妊娠の既往を有する低リスク妊娠性絨毛性腫瘍の症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "gestational_choriocarcinoma"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "chemotherapy",
+        "surgery",
+        "fertility"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43159338",
+    "title": "Epidermoid Cyst Arising in an Intra-abdominal Cryptorchid Testis: A Case Report.",
+    "title_ja": "腹腔内停留精巣に生じた類表皮嚢腫:症例報告",
+    "authors": [
+      "Cuquemelle J",
+      "Franquet Q",
+      "Fiard G",
+      "Abba J",
+      "Terrier N",
+      "Sarrazin C"
+    ],
+    "journal": "Urol Int",
+    "year": 2026,
+    "pmid": "43159338",
+    "doi": "10.1159/uin/aewag076",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 59-year-old man with a congenital solitary right kidney and a left undescended testis that had never been located during childhood surgery. During a second kidney transplant, an intraperitoneal mass pedunculated on the left spermatic cord was excised and proved to be an 18 cm epidermoid cyst continuous with the epididymis, with no residual testicular tissue. The authors note that epidermoid cysts account for about 1% of testicular tumors, and that tumors of intra-abdominal cryptorchid testes are usually benign teratomas in children and malignant germ cell tumors in adults. They suggest that a late midline pelvic collection should prompt consideration of a testicular origin.",
+    "summary_ja": "59歳男性の左停留精巣から生じた18cmの類表皮嚢腫の症例報告です。腎移植の際に、精索に茎を持つ腹腔内腫瘤が切除され、精巣実質は残っていませんでした。精巣腫瘍の約1%が類表皮嚢腫とされ、腹腔内停留精巣の腫瘍は小児では良性奇形腫、成人では悪性胚細胞腫瘍が多いと述べられています。所在不明の停留精巣では、精巣由来の可能性を考慮すべきと結論されています。",
+    "abstract": "BACKGROUND: Epidermoid cysts account for approximately 1% of testicular tumors. Tumors of intra-abdominal cryptorchid testes are mostly benign teratomas in children and malignant germ cell tumors in adults. To our knowledge, a pure epidermoid cyst replacing an intra-abdominal testis has not previously been reported in an adult. CASE PRESENTATION: A 59-year-old man with a congenital solitary right kidney, a left undescended testis that was never located during childhood surgery, and a failed first renal transplant was evaluated for a second transplant. Imaging showed a large retrovesical cystic mass, which was interpreted as a lymphocele. During transplantation, an intraperitoneal mass pedunculated on the left spermatic cord was excised; frozen section showed a benign lesion, and the transplant proceeded. Final pathology revealed an 18-cm epidermoid cyst in continuity with the epididymis, without residual testicular parenchyma. Recovery was uneventful; graft function later declined because of rejection. CONCLUSIONS: An intra-abdominal testis can harbor a large benign epidermoid cyst in adulthood. In transplant candidates, a late, midline pelvic collection at a distance from a previous graft is unlikely to be a lymphocele, and a testis that was never located should prompt consideration of a testicular origin.",
+    "abstract_ja": "背景:類表皮嚢腫は精巣腫瘍の約1%を占める。腹腔内停留精巣の腫瘍は、小児では通常良性の奇形腫であり、成人では悪性胚細胞腫瘍であることが多い。我々の知る限り、成人において腹腔内停留精巣を置換した純粋な類表皮嚢腫の報告はない。症例提示:59歳男性は、先天性の単腎(右)、小児期の手術で一度も見つからなかった左停留精巣、そして初回の腎移植の失敗歴を有していた。二回目の移植の評価を受けた。画像では、リンパ嚢胞と解釈された大きな膀胱後方の嚢胞性腫瘤が認められた。移植の際、左精索に茎をもつ腹腔内腫瘤が切除された。術中迅速診断では良性病変とされ、移植は継続された。最終病理では、副睾丸と連続する18cmの類表皮嚢腫が認められ、精巣実質は残存していなかった。回復は順調であったが、後に拒絶反応により移植腎の機能が低下した。結論:腹腔内精巣は、成人において大きな良性の類表皮嚢腫を伴いうる。移植候補者において、以前の移植腎から離れた正中の骨盤内の遅発性の集簇はリンパ嚢胞である可能性は低く、所在が不明であった精巣は精巣由来の可能性を検討すべきである。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "人の判断(2026-12-14): 掲載。",
+    "relevance_reviewed_at": "2026-12-14 14:41:52",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "ag": "adult",
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43161858",
+    "title": "Congenital dyspneic cervical teratoma in Algeria: a case report.",
+    "title_ja": "アルジェリアにおける呼吸困難を伴う先天性頸部奇形腫:症例報告",
+    "authors": [
+      "Messaoudi K",
+      "Benmeziane S"
+    ],
+    "journal": "J Med Case Rep",
+    "year": 2026,
+    "pmid": "43161858",
+    "doi": "10.1186/s13256-026-06339-7",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a full-term male newborn in Algeria with a 25 cm firm cervical mass that caused progressive respiratory distress on day 9 of life. Cervical CT showed a large heterogeneous mass compressing the larynx and trachea. After tracheotomy, emergency surgical excision completely removed the mass, and histopathology confirmed an immature teratoma with multiple germ layer components. Despite surgical success, the infant developed persistent hemodynamic instability and died on postoperative day three from hypovolemic shock. The authors stress early prenatal diagnosis and the critical role of neonatal intensive care.",
+    "summary_ja": "アルジェリアの生後9日の男児に生じた頸部未熟奇形腫の症例報告です。約25cmの頸部腫瘤により進行性の呼吸困難が生じ、気管切開の後、緊急で完全切除されました。病理組織学的検査で複数の胚葉成分を含む未熟奇形腫と確認されています。手術は成功しましたが、術後3日目に循環血液量減少性ショックで死亡しました。出生前診断と新生児集中治療の重要性が指摘されています。",
+    "abstract": "BACKGROUND: Cervical teratomas are rare congenital tumors that can cause life-threatening neonatal airway obstruction. Early diagnosis and multidisciplinary management are critical for improving outcomes. This case report highlights the diagnostic and therapeutic challenges in managing a rare embryonal tumor, emphasizing clinical decision-making and outcomes. CASE PRESENTATION: We report the case of a full-term Algerian male newborn delivered via cesarean section under difficult conditions. The pregnancy was not monitored through regular antenatal care. On day 9 of life, the patient was referred for progressive respiratory distress and a large firm cervical mass. He was admitted to the neonatal intensive care unit and examined by the ENT team. Clinical evaluation revealed respiratory distress, mild cyanosis, and a firm, non-mobile cervical mass measuring approximately 25 cm, displacing the neck posteriorly. A cervical CT scan showed a large heterogeneous mass compressing the larynx and trachea, without vascular or endoluminal invasion. Emergency surgical excision was performed after a tracheotomy to secure the airway. The mass was completely removed, and histopathology confirmed an immature teratoma composed of multiple germ layer components. Despite surgical success, the patient developed persistent hemodynamic instability and died on the third postoperative day from hypovolemic shock, attributed to massive fluid shifts and metabolic imbalance. CONCLUSIONS: Cervical teratomas are rare but potentially life-threatening due to respiratory compromise at birth. Surgical excision is mandatory, and prenatal diagnosis is crucial to anticipate and manage airway obstruction. Prognosis largely depends on respiratory involvement and histopathological features. In our case, postoperative care in the neonatal intensive care unit was equally critical, as hemodynamic instability and metabolic complications threatened the outcome, despite successful surgery.",
+    "abstract_ja": "先天性頸部奇形腫はまれな先天性腫瘍であり、新生児の致死的な気道閉塞を引き起こしうる。早期診断と多職種による管理は転帰の改善に重要である。本報告は、まれな胎児性腫瘍の診断と治療上の課題を扱い、臨床判断と転帰を強調する。アルジェリアの正期産の男児が帝王切開で出生した。妊娠中の定期的な産前管理は受けていなかった。生後9日目に進行する呼吸窮迫と硬く可動性のない約25cmの頸部腫瘤のため紹介された。新生児集中治療室に入院し、耳鼻咽喉科チームが診察した。臨床所見は、呼吸窮迫、軽度のチアノーゼ、頸部後方へ圧排する硬く可動性のない頸部腫瘤であった。頸部のコンピュータ断層撮影(CT)で、喉頭と気管を圧迫する大きな不均一な腫瘤が認められ、血管や管腔内への浸潤はなかった。気道を確保するため気管切開を行った後、緊急で外科的切除を施行した。腫瘤は完全に摘出され、病理組織学的検査で多胚葉成分を含む未熟奇形腫と確認された。手術は成功したが、患者は持続性の血行動態の不安定性を呈し、術後3日目に循環血液量減少性ショックにより死亡した。これは大量の体液移動と代謝異常に起因すると考えられた。結論:先天性頸部奇形腫はまれだが、出生時の呼吸障害により生命を脅かしうる。外科的切除が必須であり、出生前診断が気道閉塞の予測と管理に重要である。本症例では、手術は成功したものの、血行動態の不安定性と代謝異常が転帰を脅かし、新生児集中治療室での術後管理も同様に重要であった。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "新生児の頸部未熟奇形腫の症例報告であり、奇形腫が主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "male",
+      "ag": "infant",
+      "hi": [
+        "immature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "pathology_molecular",
+        "prognosis"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43163998",
+    "title": "Abdominal tuberculosis mimicking peritoneal carcinomatosis with concomitant ovarian mature cystic teratoma: a case report.",
+    "title_ja": "卵巣成熟嚢胞性奇形腫を併存し、腹膜癌腫症を模倣した腹部結核:症例報告",
+    "authors": [
+      "Almasri HZA",
+      "Abdallah S",
+      "Ghosn A",
+      "Tarchichi J"
+    ],
+    "journal": "Ann Med Surg (Lond)",
+    "year": 2026,
+    "pmid": "43163998",
+    "doi": "10.1097/MS9.0000000000005871",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 36-year-old woman with abdominal pain and ascites, initially suspected of advanced ovarian malignancy with peritoneal seeding resembling pseudomyxoma peritonei. Laparoscopy showed peritoneal implants and a 5 cm left ovarian mass. Histopathology revealed granulomatous inflammation consistent with abdominal tuberculosis, along with a mature cystic teratoma and no malignancy. She completed six months of antituberculous therapy and recovered fully. The authors emphasize that abdominal tuberculosis can mimic peritoneal carcinomatosis, and that early laparoscopy with targeted biopsy can prevent inappropriate oncologic treatment.",
+    "summary_ja": "36歳女性の腹痛と腹水の症例報告です。腹膜播種と卵巣悪性腫瘍が疑われましたが、腹腔鏡下生検の病理組織学的検査で腹部結核と診断されました。同時に左卵巣の成熟嚢胞性奇形腫が確認されましたが、悪性所見はありませんでした。6か月間の抗結核療法で完全に回復しています。腹膜結核と腹膜癌腫症の鑑別には、早期の腹腔鏡下生検が重要と述べられています。",
+    "abstract": "INTRODUCTION AND IMPORTANCE: Abdominal tuberculosis (TB) is an uncommon form of extrapulmonary TB that can mimic peritoneal carcinomatosis, particularly when ascites, peritoneal lesions, and an adnexal mass are present. This overlap may lead to an incorrect diagnosis of advanced ovarian malignancy and unnecessary extensive surgery. CASE PRESENTATION: A 36-year-old woman presented with several months of abdominal pain and ascites. Abdominopelvic computed tomography demonstrated an ovarian tumor, diffuse peritoneal seeding resembling pseudomyxoma peritonei, and free intraperitoneal fluid. Diagnostic laparoscopy revealed multiple peritoneal implants and an approximately 5 cm left ovarian mass. Peritoneal biopsies, ascitic fluid sampling, and left ovarian cystectomy were performed. Histopathology demonstrated granulomatous inflammation most consistent with TB and elements of a mature cystic teratoma, with no evidence of malignancy. She was referred to an infectious disease specialist, completed 6 months of multidrug antituberculous therapy, and recovered fully. CLINICAL DISCUSSION: Peritoneal TB and peritoneal carcinomatosis may have similar clinical and radiological features, while a benign ovarian mass can further bias interpretation toward malignancy. Histopathological assessment remains essential when imaging is inconclusive. CONCLUSION: Abdominal TB should be considered in patients with diffuse peritoneal disease and an ovarian mass. Early laparoscopy with targeted biopsy can establish the diagnosis, prevent inappropriate oncological treatment, and allow timely antituberculous therapy.",
+    "abstract_ja": "腹部結核は、肺外結核のまれな形態であり、腹水、腹膜病変、付属器腫瘤を伴う場合に腹膜癌腫症と類似しうる。この重なりにより、進行卵巣悪性腫瘍と誤診され、不要な広範囲手術につながることがある。我々は、腹部結核と併存する卵巣成熟嚢胞性奇形腫の症例を報告する。36歳女性が数か月の腹痛と腹水で受診した。腹部骨盤部CTで卵巣腫瘍、偽粘液腫様の腹膜播種、遊離腹腔内液が認められた。診断的腹腔鏡検査で多発腹膜病変と約5cmの左卵巣腫瘤が確認された。腹膜生検、腹水検体採取、左卵巣嚢腫摘出術が施行された。病理組織学的検査では、結核に合致する肉芽腫性炎症と成熟嚢胞性奇形腫の成分を認め、悪性所見はなかった。感染症専門医に紹介され、6か月間の多剤抗結核療法を完遂し、完全に回復した。臨床的考察:腹膜結核と腹膜癌腫症は類似した臨床・画像所見を示しうる。さらに良性の卵巣腫瘤により、悪性と解釈される方向に偏ることがある。画像が決定的でない場合、病理組織学的評価が不可欠である。結論:びまん性腹膜病変と卵巣腫瘤を有する患者では、腹部結核を考慮すべきである。標的生検を伴う早期の腹腔鏡検査により診断が確立でき、不適切な腫瘍治療を避け、適時の抗結核療法を開始できる。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣成熟嚢胞性奇形腫の併存がタイトルに含まれ、病理診断の一部として扱われているため関連する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43167146",
+    "title": "Treating Stage IIA/B Seminoma with Radiotherapy.",
+    "title_ja": "病期IIA/Bのセミノーマに対する放射線療法",
+    "authors": [
+      "Huddart RA"
+    ],
+    "journal": "Eur Urol Focus",
+    "year": 2026,
+    "pmid": "43167146",
+    "doi": "10.1016/j.euf.2026.11.016",
+    "url": "",
+    "tags": [
+      "総説"
+    ],
+    "summary_en": "This short review argues that radiotherapy is a rational option for stage IIA/B seminoma. The authors note that radiosensitivity and predictable spread make radiation an effective single modality, achieving disease control in about 90% of patients, comparable to combination chemotherapy and superior to retroperitoneal lymph node dissection. Adding neoadjuvant carboplatin reduces recurrence, with progression-free survival above 93%, and allows smaller radiation fields with lower predicted toxicity. The main limitations are out-of-field recurrence and the risk of a second malignancy.",
+    "summary_ja": "病期IIA/Bのセミノーマに対する放射線療法の選択肢について論じた総説です。単独の放射線療法で約90%の症例で病勢をコントロールでき、併用化学療法と同程度で、後腹膜リンパ節郭清より優れるとされています。術前カルボプラチンの併用で再発率が低下し、照射野を縮小して毒性を減らせる可能性があります。照射野外再発と二次がんのリスクが課題です。",
+    "abstract": "The radiosensitivity and predictable patterns of spread make radiotherapy a rational option for stage IIA/B seminoma limited mainly bu out field recurrences and risk of second malignancy. As a single modality radiotherapy achieves disease control in ~90% of patients in line with that achieved by combination chemotherapy and superior to retroperitoneal lymph node dissection. Addition of neoadjuvant of carboplatin reduces recurrence rates with PFS rates >93% and allows reduced radiation fields with lower predicted toxicity.",
+    "abstract_ja": "放射線感受性と予測可能な転移様式から、放射線療法は病期IIA/Bのセミノーマに対する合理的な選択肢である。主な制限は照射野外の再発と二次悪性腫瘍のリスクである。単独の放射線療法は、約90%の患者で病勢をコントロールし、併用化学療法と同程度で、後腹膜リンパ節郭清より優れる。術前カルボプラチンの追加により再発が減少し、無増悪生存期間(無増悪生存率)は93%を超え、照射野を縮小でき、予測される毒性も低くなる。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "病期IIA/Bのセミノーマに対する放射線療法の位置付けを論じた論評であり、胚細胞腫瘍の治療が主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "th": [
+        "radiotherapy",
+        "chemotherapy",
+        "late_effects"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43169952",
+    "title": "Differentiated Surgical Approach With Oophorectomy and Ovarian Cystectomy for Fertility Preservation in a Young Patient With Bilateral Ovarian Teratomas: A Case Report.",
+    "title_ja": "妊孕性温存を目的とした両側卵巣奇形腫に対する個別化手術:症例報告",
+    "authors": [
+      "López Mogrovejo JM",
+      "Antepara Antepara SV",
+      "Trujillo Cardoso AF",
+      "Centurion Figueredo JD",
+      "Cotta Pereira GL"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43169952",
+    "doi": "10.7759/cureus.119413",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 28-year-old nulliparous woman with acute right iliac fossa pain. CT showed a large right ovarian mass with calcifications and fatty components, along with a left ovarian lesion. Exploratory laparotomy found a 15 cm right mass and a 6 cm left mixed lesion. Surgeons performed right oophorectomy with left oophoroplasty to preserve ovarian function. Histopathology confirmed bilateral mature ovarian teratomas. The postoperative course was uneventful. The authors argue that individualized surgery based on tumor size and parenchymal involvement can achieve complete treatment while preserving functional ovarian tissue, with long-term surveillance of the preserved ovary.",
+    "summary_ja": "28歳未経妊女性の右下腹部痛で受診した、両側卵巣の成熟奇形腫の症例報告です。CTで右卵巣に石灰化と脂肪成分を伴う大きな腫瘤を認めました。右卵巣摘除術と左卵巣形成術により、卵巣機能を温存しました。病理組織学的検査で両側の卵巣成熟奇形腫が確認され、術後経過は順調でした。腫瘍の大きさや実質の障害に応じた個別手術が、妊孕性温存に有用と述べられています。",
+    "abstract": "Mature cystic teratomas are the most common benign ovarian germ cell tumors in women of reproductive age. Bilateral involvement is uncommon and presents a surgical challenge when preservation of ovarian function is desired. We report a case of bilateral ovarian mature teratomas managed with a differentiated surgical approach. A 28-year-old nulliparous woman presented with acute right iliac fossa pain and nausea. Contrast-enhanced computed tomography revealed a heterogeneous right ovarian mass measuring 11.2 × 16.5 × 17.5 cm, containing calcifications and fatty components, associated with bilateral pelvicalyceal dilatation secondary to extrinsic compression. Exploratory laparotomy identified a 15-cm mixed solid and cystic right ovarian mass and a 6-cm mixed lesion in the left ovary. Given the differences in tumor size and ovarian parenchymal involvement, right oophorectomy and left oophoroplasty were performed. The postoperative course was uneventful, and histopathological examination confirmed bilateral mature ovarian teratomas. Individualized surgical management based on tumor characteristics may allow complete treatment while preserving functional ovarian tissue in selected young patients with bilateral ovarian teratomas. Long-term surveillance of the preserved ovary remains essential.",
+    "abstract_ja": "成熟嚢胞性奇形腫は、生殖年齢の女性で最も多い良性の卵巣胚細胞腫瘍である。両側性の病変はまれで、卵巣機能の温存を望む場合には手術上の課題となる。我々は、個別化された手術により治療した両側卵巣成熟奇形腫の症例を報告する。症例:右下腹部の急性痛と悪心を訴えた28歳未経妊女性が受診した。造影CTで、石灰化と脂肪成分を含む11.2×16.5×17.5cmの不均一な右卵巣腫瘤が認められ、外部圧迫による両側の腎盂拡張も伴っていた。開腹手術で、15cmの充実と嚢胞が混在する右卵巣腫瘤と、左卵巣の6cmの混合性病変が確認された。腫瘍の大きさと卵巣実質の関与の違いを考慮し、右卵巣摘除術と左卵巣形成術を施行した。術後経過は順調で、病理組織学的検査で両側の成熟卵巣奇形腫が確認された。結論:腫瘍の特徴に基づく個別化手術により、選択された若年患者において、機能的な卵巣組織を温存しつつ完全な治療が可能となることがある。温存した卵巣の長期経過観察は不可欠である。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "両側卵巣の成熟奇形腫に対する妊孕性温存手術の症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "fertility"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43172924",
+    "title": "Metastatic Nongestational Choriocarcinoma in a Juvenile Rhesus Macaque (Macaca mulatta).",
+    "title_ja": "若齢アカゲザルにおける転移性非妊娠性絨毛癌",
+    "authors": [
+      "Mullaney LC",
+      "Colgin L",
+      "Taylor JM",
+      "Moreau A",
+      "LaDouceur EEB"
+    ],
+    "journal": "J Am Assoc Lab Anim Sci",
+    "year": 2026,
+    "pmid": "43172924",
+    "doi": "10.30802/AALAS-JAALAS-26-048",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This report describes a juvenile female rhesus macaque with precocious puberty and a large intraabdominal mass, which was euthanized after ultrasonographic evaluation. Multiple infiltrative masses centered on the left ovary and uterus involved the lungs, left kidney, and left ureter. Histology showed necrosis and hemorrhage, with multinucleated syncytiotrophoblast-like giant cells surrounding uninucleate cytotrophoblast-like cells. Immunohistochemistry was positive for hCG in multinucleated cells, SALL4 in uninucleate cells, and AE1/AE3 in both populations. In the absence of pregnancy, these findings confirmed a nongestational choriocarcinoma, a rarely reported veterinary neoplasm.",
+    "summary_ja": "思春期早発症を示した若齢アカゲザルの大きな腹腔内腫瘤の報告です。左卵巣と子宮を中心に多発性の浸潤性腫瘤があり、肺や腎臓、尿管にも及んでいました。免疫組織化学でhCG、SALL4、AE1/AE3が陽性で、妊娠を伴わない非妊娠性絨毛癌と確定されました。動物で報告されることのまれな腫瘍です。",
+    "abstract": "This report describes the clinical, pathologic, and immunohistochemical findings in a juvenile female rhesus macaque that presented for a large intraabdominal mass and signs of precocial puberty. The macaque was euthanized following ultrasonographic evaluation based on the size of the mass and involvement of major anatomic structures. Gross and histopathologic evaluation revealed multiple infiltrative and coalescing masses centered on the region of the left ovary and uterus but also affecting the lungs, left kidney, and left ureter. On histopathology, the neoplasm was composed of large areas of necrosis and hemorrhage with islands of multinucleated neoplastic cells resembling syncytiotrophoblastic giant cells surrounding uninucleate neoplastic cells resembling cytotrophoblasts. Immunohistochemistry indicated that the multinucleated cells were immunoreactive for human chorionic gonadotropin, the uninucleate cells were immunoreactive for SALL4, and both cell populations were immunoreactive for AE1/AE3. These histologic features, immunohistochemical staining pattern, and absence of pregnancy confirmed a nongestational choriocarcinoma.",
+    "abstract_ja": "本報告は、思春期早発症の徴候を示した若齢の雌アカゲザル(Macaca mulatta)の、大きな腹腔内腫瘤の臨床所見、病理学的所見、免疫組織化学所見を記述する。腹腔内腫瘤を超音波検査で評価した後、腫瘤の大きさと主要な解剖学的構造への浸潤を理由に安楽死させた。肉眼および組織学的検査では、左卵巣と子宮を中心とする多発性の浸潤性で融合する腫瘤があり、肺、左腎臓、左尿管にも及んでいた。組織学的には、広範な壊死と出血があり、多核の合胞体栄養膜細胞様の巨細胞を囲んで単核の細胞栄養膜細胞様の腫瘍細胞が存在していた。免疫組織化学では、多核細胞がヒト絨毛性ゴナドトロピン(hCG)に陽性、単核細胞がSALL4に陽性、両集団がAE1/AE3に陽性であった。これらの組織学的特徴、免疫染色パターン、妊娠がないことから、非妊娠性絨毛癌と確定した。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "アカゲザルに生じた非妊娠性絨毛癌の症例報告であり、獣医学的な症例だが腫瘍そのものが主題である。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "hi": [
+        "choriocarcinoma",
+        "gestational_choriocarcinoma"
+      ],
+      "n": 1,
+      "th": [
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43173960",
+    "title": "Monitoring Testicular Cancer in Spain by Histological Group: A Multi-Decade Study from the Spanish Network of Cancer Registries (REDECAN).",
+    "title_ja": "組織型別にみたスペインの精巣がんの動向:スペインがん登録ネットワーク(REDECAN)による研究",
+    "authors": [
+      "Vaamonde-Martín RJ",
+      "Ballesta-Ruiz M",
+      "Sánchez-Gil A",
+      "Corbalán-Fernández AM",
+      "Alonso-Sánchez G",
+      "Romaguera-Palomé A",
+      "Redondo-Sánchez D",
+      "Palacios-Castaño IM",
+      "Muncunill-Farreny M",
+      "Guevara M",
+      "Plá-González C",
+      "Gutiérrez-Meléndez P",
+      "Camporro-Burguillo P",
+      "Garrido-Martín MC",
+      "Álvarez-Díaz XN",
+      "Vizcaino-Batllés A",
+      "De-La-Cruz M",
+      "Aizpurua-Atxega A",
+      "Onaindia-Agundez A",
+      "Chirlaque-López MD"
+    ],
+    "journal": "Cancers (Basel)",
+    "year": 2026,
+    "pmid": "43173960",
+    "doi": "10.3390/cancers18233911",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This population-based study from the Spanish Network of Cancer Registries analyzed 5,582 testicular cancer cases diagnosed from 1993 to 2017. Age-standardized incidence more than doubled, from 2.31 to 5.08 per 100,000. Five-year overall survival reached 94.3% and net survival 95.9% in 2009 to 2017. Seminomatous germ cell tumors had higher five-year net survival (97.1%) than nonseminomatous germ cell tumors (91.6%). Flexible parametric models showed higher excess mortality for nonseminomatous tumors and for patients aged 40 years or older, while survival improved in 2009 to 2017.",
+    "summary_ja": "スペインのがん登録ネットワーク(REDECAN)による1993〜2017年の精巣がん5,582例の解析です。年齢調整罹患率は25年間で2倍以上に増加しました。2009〜2017年の5年全生存率は94.3%、ネット生存率は95.9%でした。セミノーマは非セミノーマ性胚細胞腫瘍より予後が良好で、超過死亡のリスクは非セミノーマ性胚細胞腫瘍で高いことが示されました。",
+    "abstract": "Background: Testicular cancer (TC) incidence has risen globally, yet population-based net survival and flexible parametric modeling across histological subtypes in Spain remain insufficiently characterized. Methods: Incident TC cases (1993-2017) were obtained from the Spanish Network of Cancer Registries (REDECAN). Age-standardized incidence rates (ASIR, 2013 European Standard Population) and temporal trends (Joinpoint regression APC) were analyzed by age and histology, including seminomatous germ cell tumors (SGCTs), nonseminomatous germ cell tumors (NSGCTs), and others. Five-year overall survival (OS, Kaplan-Meier) and net survival (NS, Pohar Perme, ICSS-3 standardized) for 2000-2017 were evaluated. Multivariable flexible parametric models estimated excess hazard ratio (EHR) of mortality. Results: A total of 5582 cases were analyzed. ASIR increased from 2.31 per 100,000 in 1993-2000 to 5.08 in 2010-2017 (APC = 4.6, 95%CI: 4.1; 5.3). Five-year OS and NS reached 94.3% and 95.9% in 2009-2017, respectively. SGCTs demonstrated superior five-year NS (97.1%) compared to NSGCTs (91.6%). Multivariable flexible models revealed significantly higher excess mortality for age ≥40 years (EHR = 3.28, 95%CI: 1.95; 5.52 vs. 15-24 years), NSGCTs (EHR = 4.20, 95%CI: 2.79; 6.30 vs. SGCTs), while survival improved in 2009-2017 (EHR = 0.70, 95%CI: 0.51; 0.96). Conclusions: TC incidence in the analyzed Spanish population more than doubled over 25 years. Survival is generally excellent but exhibits marked disparities by histology and age, emphasizing the need for age-tailored clinical management.",
+    "abstract_ja": "背景:精巣がん(TC)の罹患率は世界的に上昇しているが、スペインにおける組織型別の人口ベースの正味生存率と柔軟パラメトリックモデルによる解析は十分に示されていない。方法:1993〜2017年の新規TC症例をスペインがん登録ネットワーク(REDECAN)から収集した。年齢調整罹患率(ASIR、2013年欧州標準人口)と時間的傾向(Joinpoint回帰APC)を、年齢と組織型(セミノーマ性胚細胞腫瘍(SGCT)、非セミノーマ性胚細胞腫瘍(NSGCT)、その他を含む)別に解析した。2000〜2017年の5年全生存期間(OS、Kaplan-Meier法)と正味生存率(NS、Pohar Perme法、ICSS-3標準化)を評価した。多変量の柔軟パラメトリックモデルで死亡の過剰ハザード比(EHR)を推定した。結果:5,582例を解析した。ASIRは1993〜2000年の10万人あたり2.31から、2010〜2017年には5.08に上昇した(APC=4.6、95%CI:4.1〜5.3)。2009〜2017年の5年全生存期間とNSは、それぞれ94.3%と95.9%に達した。SGCTの5年NSは97.1%で、NSGCT(91.6%)より良好であった。多変量モデルでは、40歳以上の年齢(15〜24歳と比較してEHR=3.28、95%CI:1.95〜5.52)とNSGCT(SGCTと比較してEHR=4.20、95%CI:2.79〜6.30)で過剰死亡が有意に高く、2009〜2017年には生存が改善した(EHR=0.70、95%CI:0.51〜0.96)。結論:解析したスペインの集団におけるTCの罹患率は25年間で2倍以上に増加した。生存は全般に優れるが、組織型と年齢による著しい格差があり、年齢に応じた臨床管理の必要性が示された。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣がんを組織型別に扱う人口ベースの登録研究であり、胚細胞腫瘍の疫学・予後が主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "ag": "mixed",
+      "hi": [
+        "seminoma_germinoma",
+        "nonseminomatous_gct"
+      ],
+      "n": 5582,
+      "th": [
+        "epidemiology",
+        "prognosis"
+      ],
+      "st": "registry_epidemiology"
+    }
+  },
+  {
+    "id": "pmid-43174380",
+    "title": "Papillary Thyroid Carcinoma Arising in Struma Ovarii: Clinicopathological Features, Diagnostic Pitfalls, and Management Considerations.",
+    "title_ja": "卵巣甲状腺腫から発生した乳頭状甲状腺癌:臨床病理学的特徴、診断の落とし穴、治療上の検討事項",
+    "authors": [
+      "Mollova-Kyosebekirova A",
+      "Ivanov I",
+      "Karaivanov M",
+      "Koleva M",
+      "Bozhkova D",
+      "Parahuleva N",
+      "Kyosebekirov E",
+      "Uchikov P",
+      "Vasilev V",
+      "Raycheva G",
+      "Milev H"
+    ],
+    "journal": "Diagnostics (Basel)",
+    "year": 2026,
+    "pmid": "43174380",
+    "doi": "10.3390/diagnostics16233985",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 63-year-old postmenopausal woman with intermittent abdominal pain and a complex right adnexal mass, treated with right salpingo-oophorectomy. Histology showed a mature teratoma with struma ovarii that had undergone malignant transformation to papillary thyroid carcinoma. The malignant component was biphasic, with about 30% classical and 70% invasive follicular variant papillary thyroid carcinoma. Immunohistochemistry supported thyroid differentiation. The authors highlight the diagnostic difficulty and the classification, staging, and treatment challenges of malignant struma ovarii, which is exceptionally rare.",
+    "summary_ja": "63歳閉経後女性の右付属器腫瘤に対し、右卵管卵巣摘除術が行われた症例です。病理組織学的検査で、卵巣甲状腺腫が乳頭状甲状腺癌へ悪性転化していることが確認されました。悪性成分は古典型と浸潤性濾胞型が混在していました。免疫組織化学で甲状腺分化が支持されています。悪性卵巣甲状腺腫の診断、分類、治療、経過観察の難しさが強調されています。",
+    "abstract": "Background: Struma ovarii is a rare monodermal ovarian teratoma composed predominantly of mature thyroid tissue. Malignant transformation is uncommon, with papillary thyroid carcinoma representing the most frequent histological type. Owing to its rarity, malignant struma ovarii may present considerable diagnostic and therapeutic challenges, particularly when different morphological patterns coexist within the same tumor. Case Presentation: A 63-year-old postmenopausal woman presented with intermittent abdominal pain and a palpable paraumbilical mass. Imaging revealed a complex right adnexal lesion with cystic and solid components. Right salpingo-oophorectomy was performed. Histological examination demonstrated a mature teratoma with struma ovarii showing malignant transformation. The malignant component exhibited a biphasic pattern, comprising approximately 30% classical papillary thyroid carcinoma and 70% invasive follicular variant of papillary thyroid carcinoma, with characteristic papillary-type nuclear features. Immunohistochemical findings supported thyroid differentiation. Conclusions: Papillary thyroid carcinoma arising in struma ovarii is an exceptionally rare ovarian neoplasm that may be difficult to recognize clinically and radiologically. The coexistence of classical papillary thyroid carcinoma and an invasive follicular variant within the same lesion further increases the diagnostic complexity. This case highlights the continuing challenges regarding classification, staging, optimal treatment, and long-term surveillance of malignant struma ovarii.",
+    "abstract_ja": "背景:卵巣甲状腺腫は、主に成熟甲状腺組織からなるまれな単一胚葉性卵巣奇形腫である。悪性転化は少なく、乳頭状甲状腺癌が最も多い組織型である。まれであるため、特に同一腫瘍内で異なる形態パターンが併存する場合、悪性卵巣甲状腺腫は診断と治療に大きな困難をもたらしうる。症例:63歳閉経後女性が間欠的な腹痛と臍傍部の触知可能な腫瘤で受診した。画像で囊胞成分と充実成分を伴う複雑な右付属器病変が認められた。右卵管卵巣摘除術が施行された。病理組織学的検査では、悪性転化を伴う甲状腺組織を含む卵巣成熟奇形腫が示された。悪性成分は二相性パターンを示し、約30%が古典的な乳頭状甲状腺癌、約70%が浸潤性濾胞型亜型の乳頭状甲状腺癌であり、乳頭状型の核の特徴を伴っていた。免疫組織化学所見は甲状腺分化を支持した。結論:卵巣甲状腺腫から発生した乳頭状甲状腺癌は、きわめてまれな卵巣腫瘍であり、臨床的にも画像的にも認識が困難なことがある。同一病変内で古典的乳頭状甲状腺癌と浸潤性濾胞型亜型が併存することは、診断の複雑さをさらに高める。本症例は、悪性卵巣甲状腺腫の分類、病期分類、最適な治療、長期の経過観察に関する課題を示している。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣甲状腺腫(単一胚葉性奇形腫)から発生した悪性転化の症例であり、胚細胞腫瘍関連の主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma",
+        "teratoma_with_malignant_transformation"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "pathology_molecular",
+        "diagnosis_imaging",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43178005",
+    "title": "Successful Laparoscopic Management of Partial Torsion of an Ovarian Dermoid Cyst During the First Trimester of Pregnancy: A Case Report.",
+    "title_ja": "妊娠初期の卵巣類皮嚢腫部分捻転に対する腹腔鏡下治療:症例報告",
+    "authors": [
+      "Anil K",
+      "Rikeena S",
+      "Namrata S",
+      "Sangam SK",
+      "Kajol T"
+    ],
+    "journal": "Clin Case Rep",
+    "year": 2026,
+    "pmid": "43178005",
+    "doi": "10.1002/ccr3.74132",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 32-year-old woman at 12 weeks of gestation with acute lower abdominal pain from partial torsion of a large left ovarian dermoid cyst. Emergency laparoscopic cystectomy with ovarian preservation was performed successfully. Histopathology confirmed a mature cystic teratoma. Recovery was uneventful, fetal viability was maintained, and the pregnancy was ongoing at the last follow-up. The authors note that laparoscopy can be performed safely in pregnancy and that first-trimester management of adnexal torsion is feasible in experienced hands. However, a single case cannot establish the overall safety of the approach.",
+    "summary_ja": "妊娠12週の32歳女性が、左卵巣類皮嚢腫の部分捻転による急性腹痛で受診しました。緊急腹腔鏡下嚢腫摘出術を、卵巣を温存して施行しました。病理組織学的検査で成熟嚢胞性奇形腫と確認されました。術後経過は良好で、胎児の生存性も保たれ、妊娠は継続しています。妊娠中の腹腔鏡手術の安全性と妊娠初期の付属器捻転の管理可能性が示されました。",
+    "abstract": "Adnexal masses are identified in pregnant patients at a rate of 2 to 20 in 1000, approximately 2 to 20 times more frequently than in the age-matched general population. The most common types of adnexal masses in pregnancy requiring surgical management are dermoid cysts (32%), endometriomas (15%), functional cysts (12%), serous cystadenomas (11%), and mucinous cystadenomas (8%). Approximately 2% of adnexal masses in pregnancy are malignant. Although most adnexal masses in pregnancy can be safely observed and approximately 70% spontaneously resolve, a minority of cases warrant surgical intervention because of symptoms, risk of torsion, or suspicion of malignancy. Most adnexal masses are benign and ultrasound characteristics can help guide the assessment of asymptomatic ovarian masses. When surgical management is chosen, laparoscopy can be safely performed in pregnancy. Ovarian torsion is an uncommon but important surgical emergency during pregnancy because delayed treatment may result in ovarian necrosis, miscarriage, or adverse maternal outcomes. We report the case of a 32-year-old gravida 4 para 2 abortion 1 living 2 woman at 12 weeks and 2 days of gestation who presented with acute lower abdominal pain secondary to partial torsion of a large left ovarian dermoid cyst. Emergency laparoscopic ovarian cystectomy with ovarian preservation was successfully performed. Histopathological examination confirmed a mature cystic teratoma. The postoperative recovery was uneventful, fetal viability was maintained, and the pregnancy was ongoing at the last available follow-up. This case suggests that laparoscopic management of adnexal torsion during the first trimester is feasible when performed by an experienced surgical team; as a single case, it cannot establish the overall safety of the approach.",
+    "abstract_ja": "付属器腫瘤は妊婦の約2〜20/1000人に認められ、同年代の一般集団より約2〜20倍多い。妊娠中に外科的管理を要する付属器腫瘤で最も多いのは類皮嚢腫(32%)である。妊娠中の付属器腫瘤の約2%は悪性である。多くは観察可能で、約70%は自然に消失するが、症状、捻転のリスク、悪性の疑いがあれば手術が必要になる。妊娠中でも腹腔鏡は安全に施行できる。卵巣捻転は妊娠中のまれだが重要な外科的救急疾患であり、治療の遅れは卵巣壊死、流産、母体の転帰悪化につながりうる。症例:12週2日の妊娠中の32歳女性(妊娠4回、経産2回、流産1回、生存児1人)が、左側の大きな類皮嚢腫の部分捻転による急性下腹部痛で受診した。緊急腹腔鏡下卵巣嚢腫摘出術を、卵巣を温存して成功裏に施行した。術後経過は順調で、胎児の生存性は保たれ、最終の経過観察時点で妊娠は継続していた。結論:この症例は、経験豊富な外科チームが施行すれば妊娠初期の付属器捻転の腹腔鏡治療が実施可能であることを示唆するが、単一症例であるため、この方法の全体的な安全性は確立できない。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣類皮嚢腫(成熟嚢胞性奇形腫)の捻転に対する妊娠中の腹腔鏡手術の症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43178553",
+    "title": "Clinical Presentations, Gonadal Tumor Risk, and Long-Term Management in Four Patients With Complete 46,XY Gonadal Dysgenesis.",
+    "title_ja": "完全型46,XY性腺異形成の4例:臨床像、性腺腫瘍のリスク、長期管理",
+    "authors": [
+      "da Silva BT",
+      "Saraiva M",
+      "de Figueiredo CM",
+      "Mendes C",
+      "Freitas J",
+      "Ferreira L",
+      "Oliveira MJ",
+      "Palma I",
+      "Borges T"
+    ],
+    "journal": "Case Rep Endocrinol",
+    "year": 2026,
+    "pmid": "43178553",
+    "doi": "10.1155/crie/1761646",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This report describes four patients with complete 46,XY gonadal dysgenesis followed from the neonatal period or childhood into adulthood. Presentations included lymphedema, steroid-resistant nephrotic syndrome leading to a diagnosis of Frasier syndrome, precocious puberty with bilateral gonadoblastoma, and a mixed germ cell tumor that preceded the diagnosis. Molecular testing identified a WT1 variant in one patient and SRY variants in two. Gonadal neoplasia was documented in three patients, and all underwent bilateral gonadectomy with individualized hormone management. The authors stress the need for coordinated endocrine, oncologic, nephrologic, genetic, and psychosocial care.",
+    "summary_ja": "新生児期または小児期から追跡された、完全型46,XY性腺異形成の4例の報告です。ゴナドブラストーマや混合型胚細胞腫瘍を伴った症例が含まれます。3例で性腺腫瘍が確認され、全例が両側性腺摘除術を受けました。WT1またはSRYの病的変異が同定されています。内分泌、腫瘍、腎、遺伝、心理社会面にわたる多職種による管理の重要性が指摘されています。",
+    "abstract": "Complete 46,XY gonadal dysgenesis (CGD) is a rare difference of sex development (DSD) characterized by female external genitalia, Müllerian structures, dysgenetic gonads, hypergonadotropic hypogonadism, and a substantial risk of gonadal neoplasia. We describe four patients followed from the neonatal period or childhood into adolescence or adulthood. Presentations included neonatal lower-limb lymphedema, steroid-resistant nephrotic syndrome (SRNS) leading to a diagnosis of Frasier syndrome, gonadotropin-independent precocious puberty associated with bilateral gonadoblastoma, and a mixed germ-cell tumor preceding recognition of 46,XY CGD. Molecular testing identified a pathogenic WT1 splice variant in one patient and pathogenic or likely pathogenic SRY variants in two; no molecular testing result was available in the records for one patient. Gonadal neoplasia was documented in three patients. All underwent bilateral gonadectomy and received individualized pubertal induction or long-term hormone replacement. This series highlights the varied presentations of 46,XY CGD and the need for coordinated endocrine, oncologic, nephrologic, genetic, and psychosocial management.",
+    "abstract_ja": "完全型46,XY性腺異形成(CGD)は、女性型外性器、ミュラー管構造、異形成性性腺、高ゴナドトロピン性性腺機能低下症を特徴とするまれな性分化疾患であり、性腺腫瘍の高いリスクを伴う。我々は新生児期または小児期から思春期・成人期まで追跡した4例を報告する。症状は、新生児期の下肢リンパ浮腫、ステロイド抵抗性ネフローゼ症候群(SRNS)によりフレイジャー症候群と診断された例、両側ゴナドブラストーマに関連した性腺刺激非依存性の思春期早発症、そして診断に先行した混合型胚細胞腫瘍であった。遺伝学的検査では、1例でWT1のスプライス変異、2例でSRYの病的または病的の可能性がある変異を同定した。1例では記録に遺伝学的検査結果がなかった。3例で性腺腫瘍が確認された。全例が両側性腺摘除術を受け、個別化された思春期誘導または長期のホルモン補充を受けた。本シリーズは、CGDの多彩な臨床像と、内分泌、腫瘍、腎臓、遺伝、心理社会的な多職種による管理の必要性を示している。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "完全型46,XY性腺異形成の4症例の報告で、ゴナドブラストーマや混合型胚細胞腫瘍を含む性腺腫瘍が主要な内容である。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "ag": "mixed",
+      "hi": [
+        "gonadoblastoma",
+        "mixed_gct"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 4,
+      "th": [
+        "surgery",
+        "late_effects",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43146332",
+    "title": "Primary Extragonadal Yolk Sac Tumor of the Abdominal Wall in an Adult Man: A Case Report.",
+    "title_ja": "成人男性の原発性性腺外卵黄嚢腫瘍(腹壁):症例報告",
+    "authors": [
+      "Suenaga S",
+      "Yamaguchi J",
+      "Sugawara M",
+      "Yano A",
+      "Narisawa T",
+      "Yagi M",
+      "Yamagishi A",
+      "Nishida H",
+      "Naito S",
+      "Tsuchiya N"
+    ],
+    "journal": "IJU Case Rep",
+    "year": 2027,
+    "pmid": "43146332",
+    "doi": "10.1002/iju5.70326",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 44-year-old man with a painful left inguinal and lower abdominal wall mass, initially suspected to be a malignant soft-tissue tumor involving the spermatic cord. He underwent wide excision including left orchiectomy, although the testes were normal. Histopathology showed Schiller-Duval bodies with positive immunostaining for AFP and SALL4, confirming a primary extragonadal yolk sac tumor of the abdominal wall, a very rare site with only three previous reports. Complete resection was followed by two cycles of BEP chemotherapy, with a favorable outcome. The authors emphasize long-term surveillance.",
+    "summary_ja": "44歳男性の左鼠径部から下腹壁の疼痛を伴う腫瘤の症例報告です。精索を巻き込む軟部悪性腫瘍が疑われましたが、精巣は正常でした。広範切除と左精巣摘除術の後、病理組織学的検査でシラー・デュバル小体とαフェトプロテイン(AFP)陽性が確認され、腹壁原発の性腺外卵黄嚢腫瘍と診断されました。完全切除の後にBEP化学療法2コースを行い、良好な経過が得られています。",
+    "abstract": "INTRODUCTION: Extragonadal germ-cell tumors are rare, and yolk sac tumors arising outside the gonads account for only 10%-15% of all yolk sac tumors. The abdominal wall is an exceptionally uncommon primary site, with only three previously reported cases. CASE PRESENTATION: We describe a 44-year-old man with a painful left inguinal and lower abdominal wall mass. Magnetic resonance imaging suggested a malignant soft-tissue tumor possibly involving the spermatic cord, with normal testes. Wide excision, including left orchiectomy and adjacent fascia resection, was performed. Histopathology showed Schiller-Duval bodies and positive immunostaining for alpha-fetoprotein and sal-like protein 4, confirming yolk sac tumor. Two cycles of bleomycin, etoposide, and cisplatin chemotherapy followed. CONCLUSION: Complete resection followed by chemotherapy resulted in a favorable outcome. Long-term surveillance remains important.",
+    "abstract_ja": "はじめに:性腺外胚細胞腫瘍はまれであり、性腺外に生じる卵黄嚢腫瘍は卵黄嚢腫瘍全体の10〜15%にすぎない。腹壁はきわめてまれな原発部位で、これまでに3例の報告があるのみである。症例提示:44歳男性が、左鼠径部と下腹壁の疼痛を伴う腫瘤を訴えた。磁気共鳴画像法(MRI)では、精索を巻き込む悪性軟部腫瘍が疑われたが、精巣は正常であった。左精巣摘除術と隣接する筋膜の切除を含む広範切除が行われた。病理組織学的検査ではシラー・デュバル小体を認め、αフェトプロテイン(AFP)とSALL4(sal-like protein 4)が陽性で、卵黄嚢腫瘍と確定した。その後、ブレオマイシン、エトポシド、シスプラチンによる化学療法を2コース施行した。結論:完全切除に続く化学療法により良好な転帰が得られた。長期の経過観察が重要である。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "腹壁に生じた性腺外卵黄嚢腫瘍の症例報告であり、胚細胞腫瘍として主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "male",
+      "ag": "adult",
+      "hi": [
+        "yolk_sac_tumor"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "pathology_molecular",
+        "surgery",
+        "chemotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43163680",
+    "title": "Multifocal mature presacral teratoma without macroscopic fat presenting as a presumed pilonidal cyst: A case report.",
+    "title_ja": "毛巣嚢胞と疑われた、肉眼的脂肪を欠く多発性成熟仙骨前奇形腫:症例報告",
+    "authors": [
+      "Ramanis M",
+      "Atwal RK",
+      "Jespersen P",
+      "Madory LE",
+      "Khan N",
+      "Barajas E",
+      "Smolag Z",
+      "Whealon M",
+      "O'Connell R",
+      "Houshyar R"
+    ],
+    "journal": "Radiol Case Rep",
+    "year": 2027,
+    "pmid": "43163680",
+    "doi": "10.1016/j.radcr.2026.11.024",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 48-year-old woman with a presumed gluteal cleft lipoma and pilonidal cyst who was found to have four presacral and retrorectal cystic lesions on MRI. The lesions lacked macroscopic fat or internal enhancement, and three showed diffusion restriction, which made the imaging diagnosis difficult. Excision with coccygectomy and histopathologic examination revealed a mature teratoma with elements of all three germ layers. The authors note that mature presacral teratomas can lack fat and calcification and mimic benign cysts. They recommend MRI to define the origin and extent of such lesions before surgery.",
+    "summary_ja": "48歳女性の仙骨前部から直腸後方に多発する嚢胞性病変の症例報告です。脂肪や造影効果を欠き、拡散制限を示したため画像診断は困難でした。尾骨切除を伴う切除と病理組織学的検査で、三胚葉すべてを含む成熟奇形腫と確定しました。脂肪や石灰化を欠く仙骨前奇形腫は良性嚢胞と誤認されやすく、手術計画のためMRIでの評価が重要と述べられています。",
+    "abstract": "Presacral teratomas are rare extragonadal germ cell tumors in adults and may remain clinically occult because of their deep pelvic location and nonspecific symptoms. A 48-year-old woman with a presumed gluteal cleft lipoma presented with a 3-year history of pain while sitting and clinical concern for a pilonidal cyst. Magnetic resonance imaging unexpectedly demonstrated 4 discrete presacral and retrorectal cystic lesions without macroscopic fat or internal enhancement, 3 of which showed diffusion restriction. The multifocal appearance and absence of classic teratomatous features made the imaging diagnosis challenging. The patient underwent excision with coccygectomy, and histopathologic examination revealed a mature teratoma with elements of all 3 germ layers. Mature presacral teratomas may lack characteristic fat and calcification and may mimic benign superficial or developmental cysts. Radiologists should consider deeper presacral pathology when clinical findings do not explain a gluteal cleft mass, and magnetic resonance imaging should be used to define lesion origin, extent, and features relevant to surgical planning.",
+    "abstract_ja": "仙骨前奇形腫はまれな性腺外胚細胞腫瘍であり、深部骨盤内に位置するため、非特異的な症状により臨床的に潜在しうる。48歳女性が、殿裂部脂肪腫と考えられた病変により3年間座位時の疼痛を訴え、毛巣嚢胞が疑われて受診した。磁気共鳴画像法(MRI)では、巨視的な脂肪や内部造影効果を欠く4個の離れた仙骨前部・直腸後方の嚢胞性病変が偶然に確認され、そのうち3個で拡散制限を認めた。多発性の所見と典型的な奇形腫の特徴の欠如により、画像診断は困難であった。患者は尾骨切除を伴う切除術を受け、病理組織学的検査で三胚葉すべての要素を含む成熟奇形腫が確認された。成熟仙骨前奇形腫は脂肪や石灰化を欠くことがあり、良性の表在性または発生性の嚢胞に類似しうる。殿裂部の腫瘤を臨床所見で説明できない場合は、より深部の仙骨前病変を考慮すべきであり、病変の起源、範囲、手術計画に関わる特徴を明らかにするためにMRIを用いるべきである。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "性腺外胚細胞腫瘍である仙骨前部の成熟奇形腫の症例報告であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "sacrococcygeal",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43170726",
+    "title": "Single-Port Extraperitoneal Robot-Assisted Retroperitoneal Lymph Node Dissection: A Novel Approach for Bilateral Template Dissection in Testicular Cancer.",
+    "title_ja": "単一ポート経腹膜外ロボット支援後腹膜リンパ節郭清:精巣がんにおける両側テンプレート郭清の新たな術式",
+    "authors": [
+      "Chen L",
+      "Dong K",
+      "Zhang T",
+      "Yuan J",
+      "Chen X",
+      "Wei Y",
+      "Zhai X",
+      "Ju G",
+      "Guo D",
+      "Zhu H",
+      "Chen X",
+      "Tan M",
+      "Xu D"
+    ],
+    "journal": "Int Braz J Urol",
+    "year": 2027,
+    "pmid": "43170726",
+    "doi": "10.1590/S1677-5538.IBJU.2026.0380",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This retrospective single-surgeon series describes single-port extraperitoneal robot-assisted retroperitoneal lymph node dissection (SP-E-rRPLND) for bilateral template dissection in 31 patients with non-seminomatous germ cell tumor (NSGCT) treated between 2020 and 2024. Bilateral dissection was completed without conversion or additional ports. Median operative time was 182 minutes, bowel function recovered within 2 days, and no Clavien-Dindo grade III or higher complications occurred. Retrograde ejaculation was seen in two post-chemotherapy patients. At a median follow-up of 32 months, no in-template recurrence was observed. The approach appears feasible and safe.",
+    "summary_ja": "非セミノーマ性胚細胞腫瘍の患者31例に対し、単一ポート経腹膜外ロボット支援による後腹膜リンパ節郭清を行った後方視的な報告です。両側郭清はすべて完遂され、Clavien-Dindo grade III以上の重篤な合併症はありませんでした。中央値32か月の経過観察で郭清領域内の再発はなく、技術的な実現可能性と安全性が示されました。",
+    "abstract": "PURPOSE: Retroperitoneal lymph node dissection (RPLND) is a cornerstone of non-seminomatous germ cell tumor (NSGCT) management, with bilateral template dissection serving as an oncologic standard. However, conventional multiport transperitoneal robot-assisted RPLND (rRPLND) requires multiple incisions and extensive bowel mobilization to achieve bilateral template dissection, potentially increasing perioperative morbidity. We describe a novel approach, single-port extraperitoneal rRPLND (SP-E-rRPLND), and evaluate its feasibility and safety. MATERIALS AND METHODS: We retrospectively reviewed consecutive patients with NSGCT who underwent bilateral template dissection via SP-E-rRPLND between November 2020 and April 2024. All procedures were performed by a single surgeon using the da Vinci® Xi platform through a pararectus incision. Perioperative, functional, and oncologic outcomes were assessed. RESULTS: Bilateral template dissection was completed via SP-E-rRPLND in 31 patients without conversion or additional ports. At RPLND, clinical stage was IB in five patients, IIA in 21, and IIB in five; 11 were post-chemotherapy cases. Median operative time was 182 min (range 146-272), estimated blood loss was 50 mL (range 20-360), and lymph node yield was 32 (range 18-50). All patients regained bowel function within 2 d, and median hospital stay was 2 d (range 2-4). No Clavien-Dindo grade ≥III complications occurred. Retrograde ejaculation occurred in two post-chemotherapy patients. At a median 32-month follow-up (range 16-50), no in-template recurrence was observed. CONCLUSIONS: SP-E-rRPLND demonstrated technical feasibility and safety as a novel approach for bilateral template dissection in patients with NSGCT, with encouraging intermediate-term oncologic outcomes.",
+    "abstract_ja": "目的:後腹膜リンパ節郭清(RPLND)は非セミノーマ性胚細胞腫瘍(NSGCT)治療の要であり、両側テンプレート郭清が腫瘍学的な標準となっている。しかし、従来の多孔式経腹膜的ロボット支援RPLND(rRPLND)では、両側郭清のために複数の切開と広範な腸管授動が必要であり、周術期の合併症を増やすおそれがある。我々は新しい術式である単一ポート経腹膜外rRPLND(SP-E-rRPLND)を記述し、その実現可能性と安全性を評価した。\n方法:2020年11月から2024年4月の間に、SP-E-rRPLNDで両側テンプレート郭清を受けたNSGCTの連続症例を後方視的に検討した。すべての手術は単一の術者が、傍直腸切開から da Vinci Xi を用いて行った。周術期、機能的、腫瘍学的な転帰を評価した。\n結果:31例で、追加のポートや開腹移行なしに両側テンプレート郭清が完了した。RPLNDの時点での臨床病期は、病期IBが5例、病期IIAが21例、病期IIBが5例で、11例は化学療法後の症例であった。手術時間の中央値は182分(範囲146〜272分)、推定出血量は50mL(範囲20〜360mL)、リンパ節回収個数は32個(範囲18〜50個)であった。全例が2日以内に腸管機能を回復し、入院期間の中央値は2日(範囲2〜4日)であった。Clavien-Dindo grade III以上の合併症は発生しなかった。化学療法後の2例で逆行性射精が生じた。追跡期間の中央値32か月(範囲16〜50か月)で、郭清領域内の再発は認めなかった。\n結論:SP-E-rRPLNDは、NSGCT患者の両側テンプレート郭清に対する新たな術式として、技術的な実現可能性と安全性を示し、中期的な腫瘍学的転帰も期待できるものであった。",
+    "added_at": "2026-12-14",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "非セミノーマ性胚細胞腫瘍(NSGCT)に対する両側テンプレート後腹膜リンパ節郭清の新しい術式の成績であり、主題に該当する。",
+    "relevance_reviewed_at": "2026-12-14T12:58:32+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "sg": "II",
+      "hi": [
+        "nonseminomatous_gct"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 31,
+      "th": [
+        "surgery",
+        "late_effects"
+      ]
+    }
   }
 ]
