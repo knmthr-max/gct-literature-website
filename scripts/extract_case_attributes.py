@@ -39,7 +39,7 @@ HISTOLOGY = ("seminoma_germinoma", "mature_teratoma", "immature_teratoma", "tera
              "nonseminomatous_gct", "spermatocytic_tumor",
              "gonadoblastoma", "gct_nos", "other", "unknown")
 TREATMENT = ("surgery", "chemotherapy", "radiotherapy", "observation", "high_dose_chemo_transplant", "other")
-STAGE_GROUPS = ("I", "II", "III", "IV", "not_stated")  # 病期の粗い分類(体系によらない)。IS は I
+STAGE_GROUPS = ("I", "II", "III", "IV", "mixed", "not_stated")  # 病期の粗い分類(体系によらない)。IS は I。mixed は複数の病期を含む集団(2026-12-21 追加)
 IGCCCG = ("good", "intermediate", "poor", "not_stated")  # IGCCCG の予後リスク分類(転移性の胚細胞腫瘍)
 
 SCHEMA = {
@@ -116,7 +116,8 @@ def prompt_for(rows):
         "high_dose_chemo_transplant, other (empty list if not stated).\n"
         "- stage_group: the overall stage group of the (main) patient(s) ONLY if the text states a stage, mapped to "
         "I, II, III or IV whatever the system (AJCC/UICC stage group, FIGO, Children's Oncology Group, Royal Marsden; "
-        "stage IS counts as I); not_stated if no stage is given (do not derive a stage from TNM yourself). "
+        "stage IS counts as I); mixed if the patients described have stages in more than one of these groups; "
+        "not_stated if no stage is given (do not derive a stage from TNM yourself). "
         "stage_detail: the stage exactly as written, e.g. \"stage IIIC\", \"FIGO IA\", \"pT1N0M0 S0\" (else \"\").\n"
         "- igcccg: the IGCCCG risk group (good, intermediate, poor) ONLY if explicitly stated; else not_stated.\n"
         "Return exactly one result per pmid. Return only a JSON object that conforms exactly to this JSON Schema; "

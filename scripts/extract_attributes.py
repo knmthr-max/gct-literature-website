@@ -126,7 +126,9 @@ CORE_NOTE = (
     "\"tumor\" is NOT a histology: use gct_nos when germ cell tumors in general are covered, unknown otherwise. Do not "
     "turn a type that appears only in a result into the studied scope unless the study is about that type.\n"
     "- disease_setting: localized, advanced_metastatic, mixed, not_stated (disease extent of the study population). "
-    "stage_group: I, II, III or IV ONLY if the study is restricted to one stage group; otherwise not_stated. igcccg: good, "
+    "stage_group: I, II, III or IV ONLY if the study is restricted to one stage group; mixed if the text states that the "
+    "study population includes more than one stage group (e.g. stage I-III, or stage I and advanced disease); not_stated if "
+    "the stage of the population is not described. igcccg: good, "
     "intermediate or poor ONLY if the study is restricted to that IGCCCG risk group; otherwise not_stated.\n"
     "- treatment: the modalities studied or used (surgery, chemotherapy, radiotherapy, observation, "
     "high_dose_chemo_transplant, other).\n")
