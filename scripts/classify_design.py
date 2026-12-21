@@ -59,7 +59,7 @@ def candidates(db_dir, only=None):
 
 
 def prompt_for(rows):
-    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"][:1800],
+    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"],
                 "pubmed_publication_types": r["types"]} for r in rows]
     return (
         "Each paper below is about germ cell tumors. " + study_design.DESIGN_NOTE +
