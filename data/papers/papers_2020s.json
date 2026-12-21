@@ -222701,5 +222701,885 @@
         "late_effects"
       ]
     }
+  },
+  {
+    "id": "pmid-42981794",
+    "title": "De-escalation strategies and fertility preservation in Stage I placental site trophoblastic tumor: an individual patient data systematic review and institutional series.",
+    "title_ja": "病期I胎盤部トロホブラスト腫瘍における治療の低強度化と妊孕性温存:個別患者データを用いたシステマティックレビューと施設症例シリーズ",
+    "authors": [
+      "Chen J",
+      "Zhu G",
+      "Sun Y",
+      "Yu H",
+      "Ma F",
+      "Tao X",
+      "Zhu T",
+      "Chen T",
+      "Cheng Y",
+      "Lu X"
+    ],
+    "journal": "Gynecol Oncol",
+    "year": 2026,
+    "pmid": "42981794",
+    "doi": "10.1016/j.ygyno.2026.10.028",
+    "url": "",
+    "tags": [
+      "SR・MA"
+    ],
+    "summary_en": "This study combines an individual patient data systematic review (193 published cases) with a 36-patient institutional cohort of Stage I placental site trophoblastic tumor. Using AIC/BIC, the authors identified an ISAP cutoff of 48 months as optimal, which independently predicted progression-free and overall survival in multivariate Cox analysis. Pathological risk factors lacked prognostic value. Low-risk patients treated without chemotherapy had no events, and fertility-sparing surgery with salvage hysterectomy achieved good outcomes with subsequent pregnancies. The authors conclude that prospective trials should test whether chemotherapy can be safely omitted.",
+    "summary_ja": "病期I胎盤部トロホブラスト腫瘍229例(施設症例36例と文献193例)を統合したシステマティックレビューである。ISAPの最適カットオフは48か月と判定され、多変量解析で無増悪生存期間と全生存期間の独立した予後因子であった。低リスク群では化学療法なしで再発・死亡はなかった。妊孕性温存手術は厳格に選択された症例で有効だった。化学療法を安全に省略できるか、前向き試験での検証が必要とされている。",
+    "abstract": "OBJECTIVE: This study evaluates the statistical robustness of the ISAP cutoff proposed by the 2025 guidelines, re-assesses traditional pathological prognostic factors, and identifies candidates for therapeutic de-escalation regarding chemotherapy omission and fertility-sparing surgery (FSS). METHODS: We harmonized an institutional cohort (2015-2021, N = 36) with a systematic literature review (1990-2021, N = 193). Missing data were handled via multiple imputation. The optimal ISAP cutoff was determined using AIC/BIC; prognostic factors were evaluated via multivariate Cox regression. RESULTS: Among 229 patients (50 [21.8%] undergoing FSS), ISAP ≥48 months emerged as the optimal cutoff, stratifying 174 low-risk (ISAP <48 months) and 31 high-risk patients. ISAP ≥48 months independently predicted progression-free survival (HR 14.92, 95% CI 3.68-60.38; P < 0.001) and overall survival (HR 20.90, 95% CI 2.22-196.73; P = 0.008). Pathological risk factors showed no prognostic significance. Among low-risk patients managed without chemotherapy, no progression or mortality events occurred (0/85). Four (8.0%) FSS patients required salvage hysterectomy; all achieved 100% survival and none required completion hysterectomy after childbearing. CONCLUSIONS: ISAP ≥48 months is a robust prognostic determinant in Stage I PSTT. Surgery alone achieved excellent outcomes in low-risk patients; prospective trials should confirm whether chemotherapy can be safely omitted. FSS is viable for strictly selected low-risk candidates, with salvage hysterectomy providing effective control and subsequent term pregnancies documented.",
+    "abstract_ja": "目的:本研究は、2025年のガイドラインで提唱されたISAPカットオフの統計学的な頑健性を評価し、従来の病理学的予後因子を再評価するとともに、化学療法の省略および妊孕性温存手術(FSS)による治療の低強度化の対象を同定することを目的とした。\n方法:施設コホート(2015〜2021年、N=36)と文献のシステマティックレビュー(1990〜2021年、N=193)を統合した。欠測データは多重代入法で処理した。最適なISAPカットオフはAIC/BICを用いて決定し、予後因子は多変量Cox回帰で評価した。\n結果:229例のうち50例(21.8%)がFSSを受けた。ISAP ≥48か月が最適なカットオフとして示され、174例を低リスク(ISAP <48か月)、31例を高リスクに層別化した。ISAP ≥48か月は無増悪生存期間(HR 14.92、95%CI 3.68〜60.38、P<0.001)および全生存期間(HR 20.90、95%CI 2.22〜196.73、P=0.008)を独立して予測した。病理学的危険因子に予後的意義は認められなかった。化学療法なしで管理された低リスク例では、進行・死亡事象は発生しなかった(0/85)。FSSを受けた症例のうち4例(8.0%)が救済子宮全摘術を要したが、全例で生存しており、出産後に完遂子宮全摘術を要した例はなかった。\n結論:ISAP ≥48か月は病期I PSTTにおける頑健な予後決定因子である。低リスク例では手術単独で優れた成績が得られた。化学療法を安全に省略できるかは前向き試験で検証すべきである。FSSは厳格に選択された低リスク症例に対して実施可能であり、救済子宮全摘術により有効な制御が得られ、その後の正期産が記録されている。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "病期I胎盤部トロホブラスト腫瘍(PSTT)の治療強度の低減と妊孕性温存を扱っており、妊娠性絨毛性疾患として本サイトの対象に該当する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:45+00:00",
+    "attrs": {
+      "sx": "female",
+      "sg": "I",
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 229,
+      "th": [
+        "prognosis",
+        "surgery",
+        "chemotherapy",
+        "fertility",
+        "pathology_molecular"
+      ],
+      "sc": "prognosis",
+      "mt": "yes"
+    }
+  },
+  {
+    "id": "pmid-43180828",
+    "title": "Clinical Challenges in the Evaluation of Suspected Gestational Trophoblastic Neoplasia in Women of Advanced Reproductive Age: A Three-Case Series and Literature Review.",
+    "title_ja": "高年齢の生殖年齢女性における疑わしい妊娠性絨毛性腫瘍の評価の臨床的課題：3症例の症例集積と文献レビュー",
+    "authors": [
+      "Rachmayanti E",
+      "Winarno GNA",
+      "Sutrisno S",
+      "Priyanto E"
+    ],
+    "journal": "Int J Womens Health",
+    "year": 2026,
+    "pmid": "43180828",
+    "doi": "10.2147/IJWH.S649514",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This retrospective descriptive case series and literature review describes three women aged 43 managed in Indonesia in 2025 and 2026 for suspected or confirmed gestational trophoblastic neoplasia. One patient had histopathologically confirmed invasive hydatidiform mole, and two had hydatidiform mole without documented invasion. Pretreatment serial hCG measurements were insufficient to establish criteria for postmolar GTN in two cases. The authors emphasize that GTN may be hard to distinguish from non-invasive mole without complete biochemical and staging information.",
+    "summary_ja": "2025〜2026年にインドネシアで管理された43歳の女性3例の後方視的な症例集積と文献レビューです。1例は病理組織学的に侵入奇胎と確定し、2例は浸潤の記録がない胞状奇胎でした。治療前のhCG連続測定は、胞状奇胎後の妊娠性絨毛性腫瘍の基準を満たすには不十分でした。生化学的情報や病期分類が乏しいと、非侵入性奇胎との鑑別が難しいことが示されています。",
+    "abstract": "PURPOSE: Gestational trophoblastic neoplasia (GTN) may be difficult to distinguish from non-invasive hydatidiform mole when biochemical follow-up or complete staging information is unavailable. This report describes three women evaluated for suspected or histopathologically confirmed GTN and contextualizes their clinical findings through a literature review. METHODS: This retrospective descriptive case series included three women managed at Prof. Dr. Margono Soekarjo Hospital, Purwokerto, Indonesia, in 2025-2026. Clinical, laboratory, imaging, operative, histopathological, treatment, and follow-up data were obtained from medical records. A literature review of case reports and case series published from January 2016 to August 2026 was conducted using PubMed and Scopus. CASE DESCRIPTION: All three patients were 43 years old. Case 1 had hydatidiform mole without documented myometrial invasion and underwent hysterectomy followed by two cycles of EMA-CO; β-hCG declined to <5.3 mIU/mL. Case 2 had histopathologically confirmed invasive hydatidiform mole (provisionally FIGO anatomical stage I; retrospective FIGO 2000-modified WHO prognostic score 13); postoperative β-hCG was 4166 mIU/mL, and the patient was lost to follow-up. Case 3 had hydatidiform mole without documented invasion and underwent hysterectomy plus two cycles of EMA-CO; β-hCG declined to 3.34 mIU/mL at the latest assessment. Pretreatment serial β-hCG measurements were insufficient to establish biochemical criteria for postmolar GTN in Cases 1 and 3. Retrospective FIGO 2000-modified WHO prognostic scores, based on the original specialist assessments, were 9, 13, and 5 for Cases 1-3, respectively. CONCLUSION: Histopathological examination confirmed invasive hydatidiform mole in Case 2, whereas Cases 1 and 3 showed hydatidiform mole without documented myometrial invasion. The latest available β-hCG concentrations were <5.3 mIU/mL in Case 1 and 3.34 mIU/mL in Case 3, while Case 2 had a postoperative β-hCG concentration of 4166 mIU/mL without subsequent measurements.",
+    "abstract_ja": "妊娠性絨毛性腫瘍(GTN)は、生化学的な経過観察や完全な病期分類の情報が利用できない場合、非侵入性胞状奇胎と鑑別が困難なことがある。本報告では、GTNまたは病理組織学的に確定したGTNが疑われた3名の女性について記述し、文献レビューによりその臨床所見を位置づける。方法: 本研究は、インドネシアのPurwokertoにあるProf. Dr. Margono Soekarjo病院で2025〜2026年に管理された3名の女性を含む、後方視的記述的症例集積である。臨床、検査、画像、手術、病理組織学、治療、経過観察のデータを診療録から取得した。2016年1月から2026年8月に発表された症例報告と症例集積について、PubMedとScopusを用いて文献レビューを実施した。症例記述: 3名の患者はいずれも43歳であった。症例1は、筋層浸潤の記録がない胞状奇胎で、子宮摘出術と、その後EMA-COを2サイクル施行された。β-hCGは<5.3 mIU/mLまで低下した。症例2は、病理組織学的に確定した侵入奇胎(暫定的にFIGO解剖学的病期I、後方視的にFIGO 2000年改訂WHO予後スコア13)であった。術後のβ-hCGは4166 mIU/mLで、患者は経過観察から脱落した。症例3は、浸潤の記録がない胞状奇胎で、子宮摘出術とEMA-COの2サイクルが施行された。最新の評価でβ-hCGは3.34 mIU/mLまで低下した。症例1と3では、治療前の連続したβ-hCG測定が、胞状奇胎後GTNの生化学的基準を確立するには不十分であった。専門医による元の評価に基づく後方視的FIGO 2000年改訂WHO予後スコアは、症例1〜3でそれぞれ9、13、5であった。結論: 病理組織学的検査により、症例2は侵入奇胎と確認され、症例1と3は筋層浸潤の記録がない胞状奇胎と示された。最新の入手可能なβ-hCG濃度は、症例1で<5.3 mIU/mL、症例3で3.34 mIU/mLであり、症例2では術後のβ-hCG濃度が4166 mIU/mLで、その後の測定はなかった。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛性腫瘍と侵入奇胎を扱う症例集積と文献レビューで、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "female",
+      "ag": "adult",
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 3,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "chemotherapy",
+        "surveillance"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43189211",
+    "title": "Gastrointestinal adenocarcinoma arising from teratoma: a case report and literature review.",
+    "title_ja": "卵巣奇形腫から生じた消化管型腺癌：症例報告と文献レビュー",
+    "authors": [
+      "Lin M",
+      "Zhang R",
+      "Liu B",
+      "Li X",
+      "Xu Z",
+      "Luo L",
+      "Ngan H",
+      "Tse KY",
+      "Wang Y"
+    ],
+    "journal": "Front Oncol",
+    "year": 2026,
+    "pmid": "43189211",
+    "doi": "10.3389/fonc.2026.1900454",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 30-year-old woman with gastrointestinal-type adenocarcinoma arising in a mature cystic teratoma of the right ovary. Histopathology showed a sequence from benign gastrointestinal-type epithelium through high-grade intraepithelial neoplasia to invasive adenocarcinoma. Molecular testing revealed PIK3CA, ARID1A, TP53, and BRCA2 alterations. After fertility-preserving staging surgery, she received eight cycles of capecitabine plus oxaliplatin and remained recurrence-free at 21 months. The authors also review previously reported cases of this rare entity.",
+    "summary_ja": "右卵巣の成熟嚢胞性奇形腫から生じた消化管型腺癌の、30歳女性の症例報告です。良性上皮から高度上皮内腫瘍を経て浸潤性腺癌に至る過程が確認されました。遺伝子検査では、PIK3CA、ARID1A、TP53、BRCA2の変異が認められました。XELOX療法を8コース受け、21か月時点で再発はありませんでした。既報例のレビューも含まれます。",
+    "abstract": "Gastrointestinal-type adenocarcinoma arising in an ovarian mature cystic teratoma is rarely reported. Here, we present a case of a 30-year-old woman with gastrointestinal-type adenocarcinoma arising in a mature cystic teratoma of the right ovary. Histopathological examination identified a focal low-grade villous adenoma contiguous with benign gastrointestinal-type epithelium and, in a separate area, a transition from benign gastrointestinal-type epithelium through high-grade intraepithelial neoplasia to invasive adenocarcinoma. Molecular testing revealed somatic alterations in PIK3CA, ARID1A, TP53, and BRCA2, with a tumor mutational burden of 16.03 mutations/Mb. Following fertility-preserving staging surgery, the patient received eight cycles of capecitabine plus oxaliplatin (XELOX) and remained recurrence-free at the 21-month follow-up. We also review the clinicopathological features and treatment courses of previously reported cases.",
+    "abstract_ja": "卵巣成熟嚢胞性奇形腫に発生した消化管型腺癌は、ほとんど報告されていない。ここでは、右卵巣の成熟嚢胞性奇形腫に生じた消化管型腺癌の30歳女性の症例を提示する。病理組織学的検査では、良性の消化管型上皮に隣接する限局性の低悪性度絨毛腺腫と、別の領域では、良性の消化管型上皮から高度上皮内腫瘍を経て浸潤性腺癌への移行が認められた。分子検査では、PIK3CA、ARID1A、TP53、BRCA2の体細胞変異が認められ、腫瘍変異量は16.03 mutations/Mbであった。妊孕性温存の病期分類手術の後、患者はカペシタビンとオキサリプラチン(XELOX)の8コースを受け、21か月の経過観察時点で再発はなかった。また、これまでに報告された症例の臨床病理学的特徴と治療経過についてもレビューする。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣成熟嚢胞性奇形腫から生じた消化管型腺癌の症例報告で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "teratoma_with_malignant_transformation"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "chemotherapy",
+        "fertility",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43189723",
+    "title": "Treatment Outcomes, Histological Patterns and Associated Factors in Gestational Trophoblastic Neoplasia Patients at Kilimanjaro Christian Medical Centre and Ocean Road Cancer Institute, Tanzania: A Retrospective Cohort Study.",
+    "title_ja": "タンザニアにおける妊娠性絨毛性腫瘍患者の治療転帰、組織学的パターン、関連因子：後方視的コホート研究",
+    "authors": [
+      "Nyarry BE",
+      "Kanje L",
+      "Batchu N",
+      "Ngw'sabila M",
+      "Maarifa N",
+      "Mchome B",
+      "Oneko O",
+      "Swai P"
+    ],
+    "journal": "Health Sci Rep",
+    "year": 2026,
+    "pmid": "43189723",
+    "doi": "10.1002/hsr2.73539",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This retrospective cohort study at two Tanzanian oncology centres examined 135 women with gestational trophoblastic neoplasia diagnosed 2018 to 2023. Choriocarcinoma predominated, followed by invasive mole and placental site trophoblastic tumor. About half achieved complete remission, and a minority died. In multivariable analysis, irregular menstrual cycles were independently associated with poor outcome, whereas FIGO stage and metastasis were not significant after adjustment. The authors highlight delayed presentation and limited access to standardized care in sub-Saharan Africa.",
+    "summary_ja": "タンザニアの2施設で2018〜2023年に診断された妊娠性絨毛性腫瘍135例の後方視的コホート研究です。絨毛癌が大半を占め、侵入奇胎と胎盤部トロホブラスト腫瘍が続きました。約半数で完全寛解が得られました。多変量解析では、不規則な月経周期が不良転帰と独立して関連しました。診断の遅れや標準治療へのアクセス制限が課題とされています。",
+    "abstract": "BACKGROUND AND AIMS: Gestational trophoblastic neoplasia (GTN) is a highly curable group of pregnancy-related tumors, yet outcomes in sub-Saharan Africa remain suboptimal due to delayed presentation and limited access to standardized care. Evidence from East Africa on treatment outcomes and prognostic determinants is scarce. This study aimed to determine histological patterns, treatment outcomes, and factors associated with poor outcomes among patients with GTN at two major oncology centers in Tanzania. METHODS: A retrospective cohort study was conducted at Kilimanjaro Christian Medical Centre (KCMC) and Ocean Road Cancer Institute (ORCI). Eligible women diagnosed with GTN between January 2018 and December 2023 were identified, and data were abstracted from medical records using a pre-tested standardized form. Multivariable logistic regression was used to identify factors associated with poor outcome (failure to achieve or sustain complete remission). Deaths and recurrences were also reported separately. Statistical significance was set at p < 0.05. RESULTS: Of 188 identified cases, 135 met inclusion criteria. Choriocarcinoma predominated (91.9%), followed by invasive mole (5.9%) and placental site trophoblastic tumor (2.2%). Median age was 33 years (IQR 26-39). Complete remission was achieved in 71 patients (52.6%), partial remission in 38 (28.1%), and recurrence after remission in 5 (3.7%); 21 patients (15.6%) died. In multivariable analysis, irregular menstrual cycles were independently associated with poor outcome (AOR 6.16, 95% CI 2.48-15.31), whereas FIGO Stage IV disease was not (AOR 6.20, 95% CI 0.71-54.47). CONCLUSION: Choriocarcinoma predominated, and complete remission was achieved in approximately half of patients. Irregular menstrual cycles were independently associated with poor outcome; associations with FIGO stage and metastasis were not statistically significant after adjustment.",
+    "abstract_ja": "背景と目的: 妊娠性絨毛性腫瘍(GTN)は、妊娠に関連する腫瘍の中で治癒率が高い群であるが、サハラ以南アフリカでは、診断の遅れや標準化された治療へのアクセスの制限により、転帰は依然として不十分である。東アフリカからの治療転帰と予後決定因子に関するエビデンスは乏しい。本研究は、タンザニアの2つの主要な腫瘍センターにおけるGTN患者の組織学的パターン、治療転帰、不良転帰と関連する因子を明らかにすることを目的とした。方法: Kilimanjaro Christian Medical Centre(KCMC)とOcean Road Cancer Institute(ORCI)で後方視的コホート研究を実施した。2018年1月から2023年12月にGTNと診断された適格な女性を同定し、事前に検証された標準化フォームを用いて診療録からデータを抽出した。多変量ロジスティック回帰を用いて、不良転帰(完全寛解の達成または維持の失敗)と関連する因子を同定した。死亡と再発は別途報告した。統計的有意水準はp<0.05とした。結果: 同定された188例のうち、135例が選択基準を満たした。絨毛癌が優勢(91.9%)であり、次いで侵入奇胎(5.9%)、胎盤部トロホブラスト腫瘍(2.2%)であった。年齢の中央値は33歳(IQR 26〜39)であった。完全寛解は71例(52.6%)で達成され、部分寛解は38例(28.1%)、寛解後の再発は5例(3.7%)であり、21例(15.6%)が死亡した。多変量解析では、不規則な月経周期が不良転帰と独立して関連していた(AOR 6.16、95%CI 2.48〜15.31)一方、FIGO病期IVは関連していなかった(AOR 6.20、95%CI 0.71〜54.47)。結論: 絨毛癌が優勢であり、患者の約半数で完全寛解が得られた。不規則な月経周期は不良転帰と独立して関連していた。調整後、FIGO病期および転移との関連は統計的に有意ではなかった。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛性腫瘍の治療転帰を検討した後方視的コホート研究で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "sx": "female",
+      "hi": [
+        "gestational_choriocarcinoma"
+      ],
+      "n": 135,
+      "th": [
+        "prognosis",
+        "pathology_molecular"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-43191207",
+    "title": "Bilateral Ovarian Dermoid Cysts with Multiple Mature Cystic Teratomas in Both Ovaries: A Challenging Case Report.",
+    "title_ja": "両側卵巣類皮嚢腫と両卵巣の多発成熟嚢胞性奇形腫：症例報告",
+    "authors": [
+      "Burute SB",
+      "Kothmire R"
+    ],
+    "journal": "Ann Afr Med",
+    "year": 2026,
+    "pmid": "43191207",
+    "doi": "10.4103/aam.aam_902_26",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 25-year-old unmarried woman with bilateral multiple mature cystic teratomas, presenting with abdominal pain, constipation, and nausea. Ultrasonography and contrast-enhanced CT showed bilateral complex adnexal lesions with fat and calcification. Tumor markers CA 19-9 and CA-125 were mildly elevated. Surgeons performed bilateral ovarian cystectomy using hydrodissection with complete excision and no cyst spillage, followed by ovarian reconstruction. Fertility-preserving surgery was accomplished, and the authors emphasize ovary-sparing management in young women.",
+    "summary_ja": "25歳未婚女性の両側多発成熟嚢胞性奇形腫(卵巣類皮嚢腫)の症例報告です。腹痛や便秘、嘔吐で受診し、超音波検査とコンピュータ断層撮影(CT)で両側の脂肪・石灰化を含む複雑な付属器病変が認められました。水分離を用いた両側卵巣嚢腫摘出術と卵巣再建により、妊孕性温存手術が完了しました。若年女性における卵巣温存的な管理の重要性が述べられています。",
+    "abstract": "Mature cystic teratoma, commonly known as a dermoid cyst, is the most common benign ovarian germ cell tumor encountered in women of reproductive age. Although unilateral lesions are common, bilateral ovarian involvement is relatively uncommon, and the occurrence of multiple mature cystic teratomas in both ovaries is extremely rare. Preservation of fertility and hormonal function poses a major surgical challenge in young unmarried females with bilateral ovarian involvement. We report a rare case of a 25-year-old unmarried female who presented with abdominal pain for 1-1.5 months, constipation for 5-6 days, and nausea with vomiting for 2-3 days. Clinical examination revealed a right adnexal mass. Ultrasonography and contrast-enhanced computed tomography demonstrated bilateral complex adnexal lesions containing fat attenuation and calcific components suggestive of mature cystic teratomas. Tumor markers showed mildly elevated CA 19-9 and CA-125 levels. Exploratory laparotomy revealed bilateral multiloculated ovarian dermoid cysts with multiple smaller cystic lesions involving both ovaries. Bilateral ovarian cystectomy was performed using meticulous hydrodissection techniques to preserve healthy ovarian tissue. Complete excision of all cysts was achieved without rupture or spillage of cyst contents. Ovarian reconstruction was performed bilaterally, and fertility-preserving surgery was successfully accomplished. This case highlights the rare presentation of bilateral multiple ovarian dermoid cysts and emphasizes the importance of conservative ovarian-sparing surgical management in young women. Early diagnosis, careful preoperative planning, meticulous dissection, and preservation of ovarian reserve are essential for maintaining future reproductive and endocrine function while achieving complete disease excision.",
+    "abstract_ja": "成熟嚢胞性奇形腫は、一般に類皮嚢腫として知られ、生殖年齢の女性に見られる最も一般的な良性卵巣胚細胞腫瘍である。片側病変は一般的だが、両側卵巣病変は比較的稀であり、両卵巣に複数の成熟嚢胞性奇形腫が生じることは極めて稀である。未婚の若年女性で両側卵巣病変がある場合、妊孕性と内分泌機能の温存は主要な外科的課題である。我々は、1〜1.5か月の腹痛、5〜6日間の便秘、2〜3日間の悪心と嘔吐を呈した25歳の未婚女性の稀な症例を報告する。診察では右付属器腫瘤が認められた。超音波検査と造影コンピュータ断層撮影では、脂肪の減弱と石灰化成分を含み、成熟嚢胞性奇形腫が疑われる両側の複雑な付属器病変が示された。腫瘍マーカーはCA 19-9とCA-125がわずかに上昇していた。開腹探索術で、両卵巣の多房性卵巣類皮嚢腫と、複数の小嚢胞病変が認められた。健康な卵巣組織を温存するため、丁寧な水分離(hydrodissection)技術を用いた両側卵巣嚢腫摘出術を施行した。嚢胞内容物の破裂や漏出なく、すべての嚢胞を完全切除できた。両側の卵巣再建を行い、妊孕性温存手術が成功裏に完了した。本症例は、両側性の多発卵巣類皮嚢腫の稀な提示を示し、若年女性における卵巣温存的な保存的外科的管理の重要性を強調している。早期診断、慎重な術前計画、丁寧な剥離、卵巣予備能の温存は、完全な病変切除を達成しつつ、将来の生殖・内分泌機能を維持するために不可欠である。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "両側卵巣の多発成熟嚢胞性奇形腫の症例報告で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "fertility"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43191479",
+    "title": "Lost in Classification: The Need for a Specific ICD-O Code for Immature Teratoma-Lessons From Children's Oncology Group APEC14B1.",
+    "title_ja": "分類の混乱：未熟奇形腫に特異的なICD-Oコードの必要性――Children's Oncology Group APEC14B1からの教訓",
+    "authors": [
+      "Prior D",
+      "Yang J",
+      "Nuño MM",
+      "Shaikh F",
+      "Frazier AL",
+      "Pashankar F"
+    ],
+    "journal": "Pediatr Blood Cancer",
+    "year": 2026,
+    "pmid": "43191479",
+    "doi": "10.1002/1545-5017.70940",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This registry-based analysis reviewed Children's Oncology Group APEC14B1 (Project:EveryChild) data to see whether pure ovarian immature teratomas could be identified using existing ICD-O codes. Of 387 patients with teratoma-related codes, only 11 met inclusion criteria for pure immature teratoma after detailed patient-level review. The authors argue that the lack of a dedicated ICD-O code impedes registry research on this rare pediatric germ cell tumor and call for a unique code to support comparisons between children and adults.",
+    "summary_ja": "Children's Oncology Groupの登録データ(APEC14B1)を解析し、既存のICD-Oコードで純粋な卵巣未熟奇形腫を同定できるかを検討しました。奇形腫関連コードの387例のうち、詳細な精査で基準を満たしたのは11例のみでした。未熟奇形腫専用のICD-Oコードの必要性が指摘されています。小児の胚細胞腫瘍の研究基盤の整備が課題とされます。",
+    "abstract": "Immature teratomas (ITs) are rare pediatric germ cell tumors that are understudied with several important unanswered questions. National registries would be a valuable resource to study these rare tumors, compare outcomes between children and adults, and refine management. However, currently there is no separate ICD-O code for IT. We reviewed Children's Oncology Group Project:EveryChild (APEC14B1) registry to determine if patients with pure ovarian IT can be identified using current ICD-O codes. Of 387 patients with teratoma-related ICD-O codes, only 11 met inclusion criteria for pure IT after detailed patient-level review. Our analysis highlights the challenges in studying this rare tumor without a dedicated ICD-O code and underscores the need for a unique ICD-O code for IT.",
+    "abstract_ja": "未熟奇形腫(IT)は稀な小児の胚細胞腫瘍であり、未解決の重要な疑問が複数ありながら研究が十分ではない。全国規模の登録は、これらの稀な腫瘍を研究し、小児と成人の転帰を比較し、管理を洗練するための貴重な資源となる。しかし、現在、ITに特化したICD-Oコードは存在しない。我々は、Children's Oncology Group Project:EveryChild(APEC14B1)の登録を確認し、現行のICD-Oコードを用いて純粋な卵巣ITの患者を同定できるかを検討した。奇形腫関連のICD-Oコードを持つ387例のうち、詳細な患者レベルの精査後、純粋なITの基準を満たしたのは11例のみであった。本解析は、専用のICD-Oコードがないと、この稀な腫瘍を研究する上での課題を浮き彫りにし、ITのための独自のICD-Oコードの必要性を強調している。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "小児胚細胞腫瘍の未熟奇形腫について、登録データを用いて同定可能性を検討した観察研究で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "mixed",
+      "hi": [
+        "immature_teratoma"
+      ],
+      "n": 387,
+      "st": "registry_epidemiology"
+    }
+  },
+  {
+    "id": "pmid-43192816",
+    "title": "From violation to revision: outcomes after scrotal violation in testicular germ cell tumours.",
+    "title_ja": "陰嚢損傷から再手術まで：精巣胚細胞腫瘍における陰嚢損傷後の転帰",
+    "authors": [
+      "Mallikarjun NT",
+      "Vishwanath SS",
+      "Arora A",
+      "Misra A",
+      "Godse S",
+      "Menon S",
+      "Agarwal A",
+      "Thakkar P",
+      "Sable N",
+      "Katdare A",
+      "Shah MJ",
+      "Noronha V",
+      "Prabhash K",
+      "Murthy V",
+      "Joshi A",
+      "Pal M",
+      "Prakash G"
+    ],
+    "journal": "BJU Int",
+    "year": 2026,
+    "pmid": "43192816",
+    "doi": "10.1111/bju.70579",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This single-centre retrospective cohort study of 138 adults with testicular germ cell tumor and scrotal violation, treated 2013 to 2022, evaluated revision surgery performed either before or after chemotherapy. Residual spermatic cord disease and scrotal scar involvement tended to be more frequent with upfront revision, though not significantly. Local relapse was uncommon. The authors suggest revision surgery benefits chemotherapy-naive stage I disease, while stage II and III disease supports risk-adapted approaches including active surveillance or revision surgery.",
+    "summary_ja": "2013〜2022年に治療された陰嚢の侵襲を伴う精巣胚細胞腫瘍の成人138例の後方視的コホート研究です。化学療法の前後に行う再手術の成績を評価しました。化学療法前に再手術を行った群で残存精索病変や陰嚢瘢痕浸潤が多い傾向がありましたが、有意ではありませんでした。病期Iでは再手術の利益が示唆され、病期IIやIIIではリスク適応型の治療が支持されています。",
+    "abstract": "OBJECTIVE: Our objective was to determine the oncological outcomes of testicular germ cell tumours (TGCTs) with scrotal violation. PATIENTS AND METHODS: This ethics board-approved single-centre retrospective cohort study included 138 patients with TGCT aged ≥18 years with scrotal violation, irrespective of disease stage, between 2013 and 2022. Revision surgery entails wide excision of the scrotal scar with adequate oncological margins, together with excision of the residual spermatic cord within the inguinal canal, performed either upfront (before chemotherapy) or after chemotherapy. Primary outcomes were overall survival, cancer-specific survival, and recurrence-free survival. Secondary outcomes were disease in the residual spermatic cord, scrotal scar involvement, and local recurrence. RESULTS: In total, 40 patients (29%) had seminoma, and 98 (71%) had non-seminomatous GCT. Disease in the residual spermatic cord was more frequent in patients undergoing upfront revision surgery than in those undergoing post-chemotherapy revision surgery (16% vs 4%, P = 0.065). Similarly, scrotal scar involvement was higher in the upfront group (18% vs 8%; P = 0.095). However, neither was statistically significant. The overall local relapse rate was 2%. No cancer-specific deaths occurred among patients with seminoma, although four patients experienced recurrence. At a median follow-up of 81 months, 5-year overall survival, cancer-specific survival, and recurrence-free survival for non-seminomatous GCT was 87.5% (95% confidence interval [CI] 78.5-92.9), 92.8% (95% CI 84.5-96.7), and 80.9% (95% CI 70.9-87.7), respectively. CONCLUSIONS: Chemotherapy-naïve stage I disease with scrotal violation appears to benefit from revision surgery, whereas the low incidence of residual disease after chemotherapy in stage II and III disease supports a selective, risk-adapted treatment approach incorporating either active surveillance or revision surgery, guided by shared decision-making.",
+    "abstract_ja": "目的: 陰嚢の侵襲(scrotal violation)を伴う精巣胚細胞腫瘍(TGCT)の腫瘍学的転帰を明らかにすること。患者と方法: 倫理委員会の承認を得た単一施設の後方視的コホート研究で、2013年から2022年の間に陰嚢の侵襲を伴う18歳以上のTGCT患者138例を、病期にかかわらず対象とした。再手術は、陰嚢瘢痕の広範切除を適切な腫瘍学的マージンで行い、鼠径管内の残存精索を切除するもので、化学療法前に行う場合と化学療法後に行う場合がある。主要評価項目は全生存期間、がん特異的生存期間、無再発生存期間とした。副次評価項目は、残存精索の病変、陰嚢瘢痕の浸潤、局所再発とした。結果: 合計40例(29%)がセミノーマ、98例(71%)が非セミノーマ性胚細胞腫瘍であった。残存精索の病変は、化学療法前の再手術群の方が化学療法後の再手術群より多かった(16% vs 4%、P=0.065)。同様に、陰嚢瘢痕の浸潤は、化学療法前群で多かった(18% vs 8%、P=0.095)。しかし、いずれも統計学的に有意ではなかった。全体の局所再発率は2%であった。セミノーマ患者ではがん特異的死亡は発生しなかったが、4例が再発した。中央値81か月の追跡で、非セミノーマ性胚細胞腫瘍の5年全生存率、がん特異的生存率、無再発生存率は、それぞれ87.5%(95%CI 78.5〜92.9)、92.8%(95%CI 84.5〜96.7)、80.9%(95%CI 70.9〜87.7)であった。結論: 化学療法を受けていない病期Iの陰嚢の侵襲を伴う病変では、再手術の利益があるようである。一方、病期IIおよび病期IIIの疾患では化学療法後の残存病変の発生率が低いことは、積極的監視または再手術を組み込んだ、共有意思決定に基づく選択的でリスクに応じた治療アプローチを支持する。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍における陰嚢損傷後の転帰を検討した後方視的コホート研究で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "ag": "adult",
+      "hi": [
+        "seminoma_germinoma",
+        "nonseminomatous_gct"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy",
+        "observation"
+      ],
+      "n": 138,
+      "th": [
+        "surgery",
+        "chemotherapy",
+        "surveillance",
+        "prognosis"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-43195585",
+    "title": "Benign Struma Ovarii Presenting as a Large Multicystic Ovarian Mass: Case Report.",
+    "title_ja": "大きな多嚢胞性卵巣腫瘤として発症した良性卵巣甲状腺腫：症例報告",
+    "authors": [
+      "Ngman-Wara GM",
+      "Sunkari JM",
+      "Zielley TM",
+      "Avogo S",
+      "Biidobi P",
+      "Mustapha M",
+      "Akpeloo E"
+    ],
+    "journal": "Case Rep Obstet Gynecol",
+    "year": 2026,
+    "pmid": "43195585",
+    "doi": "10.1155/crog/7672646",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 42-year-old woman with a large multicystic left ovarian mass and long-standing abdominal symptoms. Ultrasound showed a complex cystic adnexal lesion, and left salpingo-oophorectomy was performed. Histopathology showed 80 to 90 percent benign thyroid follicles, consistent with benign struma ovarii, a rare form of ovarian teratoma. Thyroid tests were normal and the patient recovered uneventfully. The authors note that struma ovarii can mimic other conditions and should be considered in women of reproductive age with complex ovarian masses.",
+    "summary_ja": "42歳女性の、長く続く下腹部膨満と大きな多嚢胞性の左卵巣腫瘤の症例です。超音波検査で複雑な付属器嚢胞性病変が認められ、左卵巣卵管摘出術が施行されました。病理組織学的検査で80〜90%が良性甲状腺濾胞であり、良性の卵巣甲状腺腫と診断されました。甲状腺機能は正常で、術後経過は良好でした。複雑な卵巣腫瘤では、本疾患も鑑別に入れるべきと述べられています。",
+    "abstract": "BACKGROUND: Struma ovarii is a very rare form of ovarian teratoma with thyroid tissue present in the ovarian mass. A struma ovarii is categorized based on 50% or more of solid tissue being thyroid tissues. This particular entity can be an adult teratoma with distinct diagnostic challenges by virtue of its peculiar features, including thyroid hormone production. The tentative diagnosis is examined in a perimenopausal woman, with long-standing lower abdominal distention. CASE PRESENTATION: A 42-year-old woman, with a parity of four presented with a 2-year history of intermittent episodes of dull lower abdominal pain associated with a feeling of a mass descending across her abdomen. This was associated with episodes of nausea, occasional vomiting, and dyspareunia for about 5 months. History did not reveal any signs of hyperthyroidism, focal nonmenstrual bleeding per vaginum, or urinary tract symptoms, though the patient reported a 5-month history of irregular heavy menstrual period. On physical examination, a firm, immobile, well-defined suprapubic mass was noted. Evaluation with abdominopelvic ultrasound showed a large, complex left adnexal cystic lesion with multiple septations. The patient was taken up for an exploratory laparotomy. Intraoperatively, a large, tortuous, multicystic mass and highly vascularized, arising from the left ovary was found, and a left salpingo-oophorectomy was performed. Histopathological examination revealed a multicystic ovary with solid areas that contained seromucinous fluid and hemorrhage. Histological verification was made by the demonstration of ovarian tissue containing 80%-90% benign thyroid follicles of varied sizes lined with cuboidal epithelium; with foci of calcification; and no evidence of malignancy. The patient made an uneventful postoperative recovery. CONCLUSION: Struma ovarii is tough to diagnose because it mimics so many other conditions and rarely causes thyroid symptoms. In women of reproductive age who have complex ovarian masses, it's worth keeping in mind, even if their thyroid tests are normal. The only way to be sure is to look at the tissue under a microscope after surgery, which, for benign cases, also solves the problem.",
+    "abstract_ja": "背景: 卵巣甲状腺腫は、卵巣腫瘤内に甲状腺組織を含む非常に稀な型の卵巣奇形腫である。卵巣甲状腺腫は、固形組織の50%以上が甲状腺組織であることで分類される。この病態は、甲状腺ホルモン産生を含む特有の特徴から、診断上の課題を伴う成人型奇形腫となりうる。本症例は、長期にわたる下腹部膨満を有する更年期周辺期の女性で、暫定的診断を検討したものである。症例提示: 経産回数4回の42歳女性が、2年間の間欠的な鈍い下腹部痛と、腹部を下降する腫瘤感の訴えで受診した。これには約5か月間の嘔吐、悪心、性交痛が伴っていた。甲状腺機能亢進症の徴候、非月経性の膣出血、尿路症状は認められなかったが、5か月間の不規則な過多月経を訴えた。身体診察では、硬く動かず、境界明瞭な恥骨上の腫瘤が認められた。腹骨盤超音波検査では、多数の隔壁を伴う大きな複雑な左付属器嚢胞性病変が認められた。患者は開腹術を受け、術中に左卵巣から生じた大きく屈曲した多嚢胞性の血管に富む腫瘤が確認され、左卵巣卵管摘出術が施行された。病理組織学的検査では、漿液性粘液を含む固形部分と出血を伴う多嚢胞性卵巣が認められた。80〜90%が立方上皮に覆われた様々なサイズの良性甲状腺濾胞からなる卵巣組織が確認され、石灰化の巣も認められ、悪性所見は認められなかった。患者は術後の経過に問題なく回復した。結論: 卵巣甲状腺腫は、多様な他の病態を模倣し、甲状腺症状をまれにしか起こさないため、診断が難しい。生殖年齢の女性で複雑な卵巣腫瘤を有する場合、甲状腺検査が正常であっても、この疾患を考慮する価値がある。確定させる唯一の方法は、手術後に組織を顕微鏡で観察することであり、良性例ではそれで問題も解決する。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣甲状腺腫(奇形腫の一型)の症例報告で、胚細胞腫瘍関連のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43195908",
+    "title": "Swyer Syndrome With Coexisting Germ Cell Neoplasia In Situ and Gonadoblastoma.",
+    "title_ja": "胚細胞上皮内新生物と性腺芽腫を併存したSwyer症候群",
+    "authors": [
+      "Mane M",
+      "Goyal A",
+      "Gupta A",
+      "Khurana U"
+    ],
+    "journal": "Ochsner J",
+    "year": 2026,
+    "pmid": "43195908",
+    "doi": "10.31486/toj.26.0027",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 15-year-old with Swyer syndrome, 46,XY complete gonadal dysgenesis, who presented with primary amenorrhea. Bilateral abdominal streak gonads prompted prophylactic laparoscopic gonadectomy, which showed germ cell neoplasia in situ in the left gonad and gonadoblastoma in the right gonad. Genetic testing was unremarkable and no SRY deletion was found. Hormone replacement with estradiol valerate was started, with planned escalation to adult doses. The authors emphasize early diagnosis, counseling, and multidisciplinary care in dysgenetic gonads.",
+    "summary_ja": "46,XY完全性性腺異形成(Swyer症候群)の15歳女性の症例です。原発性無月経で受診し、予防的腹腔鏡下性腺摘出術が行われました。左性腺には胚細胞上皮内新生物、右性腺には性腺芽腫が認められました。ホルモン補充療法を開始し、経過観察が計画されています。異形成性性腺では、早期診断と多職種によるケアの重要性が強調されています。",
+    "abstract": "BACKGROUND: Swyer syndrome-46,XY complete gonadal dysgenesis-is characterized by defective gonadal development and manifests as primary amenorrhea and poor breast development in an unambiguous female. Individuals with complete gonadal dysgenesis harbor streak abdominal gonads and are at high risk of developing germ cell tumors, including germ cell neoplasia in situ, gonadoblastoma, and dysgerminoma. CASE REPORT: A 15-year-old patient born of a nonconsanguineous marriage and assigned female at birth presented for evaluation of primary amenorrhea. She had spontaneous breast development during the prior year, but her mother perceived the development to be inadequate. On examination, the patient had Tanner stage 3 breast development, unambiguous female external genitalia, and a normal feminine voice. Investigations revealed hypergonadotropic hypogonadism (follicle-stimulating hormone >> luteinizing hormone), 46,XY karyotype, normal female-range testosterone, prepubertal uterus, and bilateral abdominal streak gonads, prompting a clinical diagnosis of complete gonadal dysgenesis. Clinical exome sequencing was unremarkable, and fluorescent in situ hybridization did not reveal SRY gene deletion. Considering the increased risk of gonadal malignancy, prophylactic laparoscopic gonadectomy was performed. Histopathology revealed germ cell neoplasia in situ in the left gonad and gonadoblastoma in the right gonad; close follow-up is planned. Hormone replacement with estradiol valerate was initiated, with a plan to monitor pubertal progression, escalate to adult doses over a period of 1 to 2 years, and add progesterone once breasts reach Tanner stage 5. CONCLUSION: This case highlights the variability of pubertal development in patients with complete gonadal dysgenesis; the neoplastic potential of dysgenetic gonads; and the importance of early diagnosis, counseling, and multidisciplinary care.",
+    "abstract_ja": "背景: Swyer症候群(46,XY完全性性腺異形成)は、性腺の発生障害を特徴とし、外見上女性である個体に原発性無月経や乳房発育不良として現れる。完全性性腺異形成の個体は、線状の腹部性腺を有し、胚細胞腫瘍(胚細胞上皮内新生物、性腺芽腫、ディスジャーミノーマ（未分化胚細胞腫）を含む)を発症するリスクが高い。症例報告: 非近親婚の両親から生まれ、出生時に女性と判定された15歳の患者が、原発性無月経の評価のために受診した。前年に自然な乳房発育が認められたが、母親はその発育が不十分と感じていた。診察では、Tanner段階3の乳房発育、明らかな女性の外性器、正常な女性の声が認められた。検査では、高ゴナドトロピン性性腺機能低下症(卵胞刺激ホルモン>>黄体形成ホルモン)、46,XY核型、女性域の正常なテストステロン値、思春期前の子宮、両側腹部の線状性腺が判明し、完全性性腺異形成の臨床診断となった。臨床エクソーム解析は異常なく、蛍光in situハイブリダイゼーションではSRY遺伝子の欠失は認められなかった。性腺悪性腫瘍のリスクの増加を考慮し、予防的腹腔鏡下性腺摘出術が施行された。病理組織学的検査では、左性腺に胚細胞上皮内新生物、右性腺に性腺芽腫が認められ、慎重な経過観察が計画されている。エストラジオール吉草酸エステルによるホルモン補充療法を開始し、思春期の進行を監視しながら、1〜2年かけて成人量に増量し、乳房がTanner段階5に達したらプロゲステロンを追加する計画である。結論: 本症例は、完全性性腺異形成の患者における思春期発育の多様性、異形成性性腺の腫瘍形成能、早期診断・カウンセリング・多職種連携ケアの重要性を示している。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "Swyer症候群に胚細胞上皮内新生物と性腺芽腫が併存した症例報告で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "sx": "female",
+      "ag": "adolescent",
+      "hi": [
+        "gonadoblastoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "surveillance",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43198475",
+    "title": "Maternal smoking during pregnancy and risk of testicular germ cell tumours in sons.",
+    "title_ja": "妊娠中の母体喫煙と息子の精巣胚細胞腫瘍リスク",
+    "authors": [
+      "Hermansen M",
+      "Hjelmborg J",
+      "Thinggaard M",
+      "Znaor A",
+      "Skakkebæk NE",
+      "Lindahl-Jacobsen R"
+    ],
+    "journal": "Cancer Epidemiol",
+    "year": 2026,
+    "pmid": "43198475",
+    "doi": "10.1016/j.canep.2026.103311",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This nationwide Danish cohort study examined whether maternal smoking during pregnancy was associated with testicular germ cell tumor risk in sons born 1991 to 2009. Using inverse probability of treatment weighting and weighted Cox regression, 641 testicular cancers were identified, including seminomas and non-seminomas. Maternal smoking was not associated with overall risk. Subtype analyses suggested a possibly higher hazard of seminoma and a lower hazard of non-seminoma, but both confidence intervals included the null. The authors call for further studies with longer follow-up and better exposure characterization.",
+    "summary_ja": "1991〜2009年生まれのデンマーク男性を対象とした全国コホート研究です。妊娠中の母体喫煙は、精巣がん全体のリスクとは関連しませんでした。セミノーマと非セミノーマのサブタイプ解析では、いずれも信頼区間が帰無値を含みました。組織学的サブタイプによる異質性の可能性が示唆され、より長い追跡による検討が必要とされています。",
+    "abstract": "BACKGROUND: Testicular cancer, predominantly testicular germ cell tumours, is among the most common cancers in young men. Prenatal factors have been suggested to influence disease etiology, but evidence regarding maternal smoking during pregnancy is inconsistent. We examined whether maternal smoking during pregnancy was associated with the risk of seminoma and non-seminoma in sons. METHODS: We conducted a nationwide Danish cohort study using data from the Danish Medical Birth Register and the Danish Cancer Registry. The study included liveborn Danish males born from 1991 to 2009. Maternal smoking during pregnancy was recorded prospectively. Sons were followed from age 15 years until testicular cancer diagnosis, emigration, death, or 31 December 2024, whichever came first. Propensity scores were used to construct inverse probability of treatment weights, which were incorporated into weighted Cox proportional hazards regression models to estimate hazard ratios and 95% confidence intervals for overall testicular cancer and separately for seminoma and non-seminoma. RESULTS: The final study population comprised 565,358 sons, of whom 126,133 (22.3%) were prenatally exposed to maternal smoking, and 439,225 (77.7%) not exposed. During follow-up, 641 testicular cancer cases were identified, including 239 seminomas and 395 non-seminomas. Maternal smoking during pregnancy was not associated with overall testicular cancer risk (HR: 0.99, 95% CI: 0.79-1.23). In subtype-specific analyses, maternal smoking was associated with a higher hazard of seminoma (HR: 1.27, 95% CI: 0.91-1.78) and a lower hazard of non-seminoma (HR: 0.81, 95% CI: 0.61-1.09), although both confidence intervals included the null value. CONCLUSIONS: Maternal smoking during pregnancy was not clearly associated with overall testicular germ cell tumor risk in sons. However, the findings suggested possible heterogeneity by histological subtype, with a tendency toward increased seminoma risk and decreased non-seminoma risk. Further studies with longer follow-up and improved exposure characterization are needed to clarify these associations.",
+    "abstract_ja": "背景: 精巣がん、特に精巣胚細胞腫瘍は、若年男性で最も一般的ながんの一つである。出生前の要因は疾患の病因に影響すると示唆されてきたが、妊娠中の母体喫煙に関するエビデンスは一貫していない。本研究は、妊娠中の母体喫煙が息子のセミノーマおよび非セミノーマの発症リスクと関連するかを検討した。方法: デンマーク医療出生登録とデンマークがん登録を用いた全国規模のデンマークのコホート研究を実施した。対象は1991年から2009年に生まれたデンマーク生児男性である。妊娠中の母体喫煙は前向きに記録された。息子は15歳から、精巣がんの診断、移住、死亡、または2024年12月31日のいずれか早い時点まで追跡された。傾向スコアを用いて逆確率治療重み付けを構築し、重み付けCox比例ハザード回帰モデルに組み込み、全体の精巣がんおよびセミノーマと非セミノーマそれぞれについてハザード比と95%信頼区間を推定した。結果: 最終的な研究集団は565,358人の息子で、そのうち126,133人(22.3%)が妊娠中の母体喫煙に曝露し、439,225人(77.7%)は曝露しなかった。追跡期間中に641例の精巣がんが同定され、セミノーマ239例、非セミノーマ395例であった。妊娠中の母体喫煙は、全体の精巣がんリスクとは関連しなかった(HR 0.99、95%CI 0.79〜1.23)。サブタイプ別の解析では、母体喫煙はセミノーマの高いハザード(HR 1.27、95%CI 0.91〜1.78)、非セミノーマの低いハザード(HR 0.81、95%CI 0.61〜1.09)と関連したが、両方の信頼区間は帰無値を含んでいた。結論: 妊娠中の母体喫煙は、息子の全体の精巣胚細胞腫瘍リスクとは明確な関連を示さなかった。しかし、本研究結果は、組織学的サブタイプによる異質性の可能性を示唆し、セミノーマリスクの増加傾向と非セミノーマリスクの減少傾向がみられた。より長い追跡期間と曝露の評価の改善を伴う研究が、これらの関連を明らかにするために必要である。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠中の母体喫煙と息子の精巣胚細胞腫瘍リスクを検討した観察研究で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "hi": [
+        "seminoma_germinoma",
+        "nonseminomatous_gct"
+      ],
+      "n": 565358,
+      "th": [
+        "epidemiology"
+      ],
+      "st": "registry_epidemiology"
+    }
+  },
+  {
+    "id": "pmid-43199970",
+    "title": "Advanced gestational trophoblastic neoplasm favoring placental site trophoblastic tumor, presenting with multiple metastases to the lung, pancreas, and liver as initial manifestations: a diagnosis-oriented case report.",
+    "title_ja": "初発症状として肺・膵臓・肝臓への多発転移を呈した、胎盤部トロホブラスト腫瘍が疑われる進行妊娠性絨毛性腫瘍：診断指向型症例報告",
+    "authors": [
+      "Lin X",
+      "Jin W",
+      "Hu X",
+      "Chen Y",
+      "Geng H"
+    ],
+    "journal": "BMC Womens Health",
+    "year": 2026,
+    "pmid": "43199970",
+    "doi": "10.1186/s12905-026-04986-y",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 33-year-old woman with stage IV gestational trophoblastic neoplasia favoring placental site trophoblastic tumor, who presented with pulmonary, hepatic, and pancreatic metastases more than three years after delivery. No definite uterine mass was seen on imaging. Targeted sequencing supported a gestational origin, and immunohistochemistry favored PSTT. After seven courses of EMA-EP chemotherapy, serum beta-hCG normalized and PET/CT showed marked regression. The authors urge clinicians to consider PSTT in young women with postpartum hCG elevation and multi-organ lesions.",
+    "summary_ja": "出産後3年以上経ってから肺・肝臓・膵臓に多発転移を呈した、33歳女性の病期IVの妊娠性絨毛性腫瘍の症例です。胎盤部トロホブラスト腫瘍が最も考えられました。標的シーケンシングで妊娠由来が支持されました。EMA-EP化学療法7コースで、β-hCGは正常化し、転移病変の著明な縮小が確認されました。",
+    "abstract": "Placental site trophoblastic tumor (PSTT) is a rare subtype of gestational trophoblastic neoplasia (GTN), originating from intermediate trophoblasts at the implantation site. Its clinical presentations are often atypical, leading to misdiagnosis and delayed diagnosis, and the clinical management of advanced metastatic cases is extremely challenging. This article reports a highly challenging case of stage IV GTN favoring PSTT. A 33-year-old female presented with menstrual irregularities and progressively elevated serum β-HCG more than 3 years after a spontaneous vaginal delivery. Imaging revealed lesions predominantly distributed in the lungs, liver, and pancreas, while gynecological imaging showed only intrauterine calcification foci without a definite uterine mass. The diagnostic process involved multiple biopsies and pathological consultations with discordant results. Ultimately, targeted next-generation sequencing showing tumor variants shared with the spouse's germline and absent from the patient's own germline strongly supported a gestational origin, and the morphological and immunohistochemical profile (scattered HPL/β-hCG positivity, p63 negativity) favored PSTT as the most consistent subtype, although definitive subtyping was limited by the incomplete immunohistochemical panel. The patient subsequently received seven courses of EMA-EP chemotherapy; serum β-hCG normalized during treatment, and restaging 18 F-FDG PET/CT showed marked regression of the metastatic lesions without abnormal FDG uptake. This case highlights the clinical pitfall of PSTT presenting with atypical metastatic lesions as the initial manifestation and no definite uterine mass detected on imaging. Its delayed onset, elevated β-HCG levels, and multi-organ involvement significantly distinguish it from typical PSTT. This report emphasizes that in young women with postpartum elevated β-HCG and multi-organ lesions but negative uterine imaging, clinicians should maintain a high index of suspicion for PSTT and may use HPL immunohistochemistry and, when morphology is inconclusive, molecular testing as diagnostic adjuncts. This article provides an important reference for enhancing clinicians' awareness of the atypical presentations and metastatic patterns of this rare tumor.",
+    "abstract_ja": "胎盤部トロホブラスト腫瘍(PSTT)は、着床部位の中間トロホブラストに由来する稀な亜型の妊娠性絨毛性腫瘍(GTN)である。その臨床像は非典型的なことが多く、誤診や診断の遅れにつながり、進行転移例の臨床管理は極めて困難である。本論文では、病期IVのGTNでPSTTが疑われた、極めて難しい症例を報告する。33歳の女性が、自然経膣分娩の3年以上後に、月経不順と進行性の血清β-hCG上昇を呈して受診した。画像検査では主に肺、肝臓、膵臓に病変が認められ、婦人科画像では子宮内の石灰化巣のみで、明らかな子宮腫瘤は認められなかった。診断過程では複数回の生検と病理学的相談が行われたが、結果は一致しなかった。最終的に、標的次世代シーケンシングにより、腫瘍の変異が配偶者の生殖細胞系列と共有され、患者自身の生殖細胞系列には存在しないことが示され、妊娠由来であることを強く支持した。形態学的および免疫組織化学的な所見(散在するHPL/β-hCG陽性、p63陰性)はPSTTを最も一致する亜型として支持したが、免疫組織化学パネルが不完全なため、確定的な亜型分類は制限された。患者はその後、EMA-EP化学療法を7コース受けた。血清β-hCGは治療中に正常化し、再病期分類の18F-FDG陽電子放射断層撮影/コンピュータ断層撮影では、転移病変の著明な縮小が示され、異常なFDG集積は認められなかった。本症例は、初発症状として非典型的な転移病変を呈し、画像上明らかな子宮腫瘤がないPSTTの臨床的な落とし穴を示している。その遅発性の発症、β-hCGの高値、多臓器浸潤は、典型的なPSTTと著しく異なる。本報告は、産後にβ-hCGが上昇し多臓器に病変があるが子宮画像検査が陰性の若年女性では、臨床医はPSTTを強く疑うべきであり、形態学が確定的でない場合は、HPL免疫組織化学と分子検査を診断の補助として用いてよいことを強調する。本論文は、この稀な腫瘍の非典型的な提示と転移パターンに対する臨床医の認識を高めるための重要な参考資料を提供する。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛性腫瘍のうち胎盤部トロホブラスト腫瘍が疑われる症例報告で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "sx": "female",
+      "ag": "adult",
+      "sg": "IV",
+      "tr": [
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "chemotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43201580",
+    "title": "Spermatogonial Scsα1 restrains testicular germ cell tumor formation and modulates GST expression.",
+    "title_ja": "精原細胞のScsα1は、精巣胚細胞腫瘍の形成を抑制し、GST発現を調節する",
+    "authors": [
+      "Xu W",
+      "Chen X",
+      "Huang Q",
+      "Gu W",
+      "Gu S",
+      "Gao L",
+      "Zou J",
+      "Shi Q",
+      "Liu Y",
+      "Xu H",
+      "Deng C",
+      "He H",
+      "Zhao D",
+      "He L"
+    ],
+    "journal": "Am J Cancer Res",
+    "year": 2026,
+    "pmid": "43201580",
+    "doi": "10.62347/TXCI9868",
+    "url": "",
+    "tags": [
+      "基礎・トランスレーショナル"
+    ],
+    "summary_en": "This basic study used Drosophila testes to examine Scsα1 in germline development. Scsα1 knockdown in spermatogonia impaired proliferation and differentiation, causing defective spermatid elongation. In a bam heterozygous background, Scsα1 dysfunction produced tumor-like germ cell accumulation. Downregulation also altered glutathione S-transferase gene expression and raised reactive oxygen species levels. The authors frame this as a model relevant to testicular germ cell tumor formation, but the work is performed in flies and human TGCT is discussed only indirectly.",
+    "summary_ja": "ショウジョウバエの精巣を用いて、生殖細胞系の発生におけるScsα1の役割を調べた基礎研究です。精原細胞でのScsα1ノックダウンは増殖と分化を障害しました。bam変異の背景では腫瘍様の胚細胞の蓄積が生じました。精巣胚細胞腫瘍の形成機構との関連が示唆されていますが、研究はハエを対象としています。",
+    "abstract": "Testicular germ cell tumors (TGCTs) are developmental malignancies closely linked to aberrant germ cell differentiation, yet the underlying molecular mechanisms remain poorly defined. Here, we demonstrate that Scsα1 is indispensable for transit-amplifying (TA) divisions of spermatogonia and the formation of elongated spermatids in Drosophila testes. Knockdown of Scsα1 in spermatogonia disrupts multiple stages of spermatogenesis, impairing both spermatogonial proliferation and differentiation and ultimately leading to defective spermatid elongation. Importantly, in a bam heterozygous mutant background, Scsα1 dysfunction further compromises germline differentiation, resulting in tumor-like germ cell accumulation in Drosophila testes. Moreover, downregulation of Scsα1 in spermatogonia significantly altered the mRNA levels of GstD3, GstD5, GstE6, and GstE1, indicating an association between Scsα1 dysfunction and altered glutathione S-transferase (GST) expression. Consistent with this, downregulation of Scsα1 in spermatogonia resulted in elevated reactive oxygen species (ROS) levels. Collectively, these findings suggest a potential link between Scsα1, GST expression, and tumor-like germ cell accumulation in Drosophila, providing new insights into the molecular mechanisms underlying germline tumor development.",
+    "abstract_ja": "精巣胚細胞腫瘍(TGCT)は、胚細胞の異常な分化と密接に関連する発生的な悪性腫瘍であるが、その根底にある分子機序は十分に解明されていない。本研究では、ショウジョウバエの精巣においてScsα1が精原細胞の増幅分裂(TA分裂)と細長い精子細胞の形成に不可欠であることを示した。精原細胞でのScsα1のノックダウンは精子形成の複数の段階を阻害し、精原細胞の増殖と分化の両方を損ない、最終的に精子細胞の伸長を障害した。重要なことに、bamヘテロ接合変異体の背景では、Scsα1の機能障害がさらに生殖細胞の分化を損ない、ショウジョウバエの精巣で腫瘍様の胚細胞の蓄積をもたらした。さらに、精原細胞でのScsα1のダウンレギュレーションは、GstD3、GstD5、GstE6、GstE1のmRNA量を有意に変化させ、Scsα1の機能障害とグルタチオンS-トランスフェラーゼ(GST)発現の変化との関連を示した。これと一致して、精原細胞でのScsα1のダウンレギュレーションは活性酸素種(ROS)レベルの上昇をもたらした。総じて、これらの知見は、Scsα1、GST発現、ショウジョウバエにおける腫瘍様の胚細胞蓄積の間の潜在的な関連を示唆し、生殖細胞系の腫瘍形成の根底にある分子機序に関する新たな知見を提供する。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "人の判断(2026-12-21): 掲載。",
+    "relevance_reviewed_at": "2026-12-21 02:24:55"
+  },
+  {
+    "id": "pmid-43206079",
+    "title": "Recurrent demyelination as a presentation of a paraneoplastic neurological syndrome.",
+    "title_ja": "傍腫瘍性神経症候群としての再発性脱髄",
+    "authors": [
+      "Shah PD",
+      "Thakkar K"
+    ],
+    "journal": "BMJ Case Rep",
+    "year": 2026,
+    "pmid": "43206079",
+    "doi": "10.1136/bcr-2026-273465",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a patient with three demyelinating episodes in one year, initially diagnosed as clinically isolated syndrome, then multiple sclerosis, and later demyelinating polyneuropathy. Abdominal CT after the third episode revealed metastatic disease, and lymph node biopsy confirmed seminoma, with testicular ultrasonography identifying the primary tumour. Paraneoplastic antibodies were negative, yet the patient met 2024 Graus criteria for possible paraneoplastic neurological syndrome. The authors emphasize interval cancer screening in patients with atypical neuroimmunological presentations.",
+    "summary_ja": "1年間に3回の脱髄エピソードを呈した患者の症例です。当初は多発性硬化症などと診断されましたが、転移性セミノーマが判明しました。精巣超音波検査で原発腫瘍が特定されました。傍腫瘍性抗体は陰性でしたが、2024年Grausの基準で傍腫瘍性神経症候群の可能性ありと判断されました。非典型的な神経免疫疾患では、定期的ながん検診が重要とされています。",
+    "abstract": "A patient presented with three demyelination episodes in 1 year: (1) left anterior optic neuritis and single tumefactive brain lesion leading to the diagnosis of clinically isolated syndrome, (2) short segment partial cervical transverse myelitis leading to the diagnosis of clinically definite multiple sclerosis and (3) demyelinating sensorimotor polyneuropathy prompting further diagnostic exploration. Metastatic disease was identified on abdominal CT after the third episode and confirmed to be seminoma on lymph node biopsy; testicular ultrasonography revealed the primary tumour. Paraneoplastic antibody testing was negative, but this patient met the 2024 Graus criteria for possible paraneoplastic neurological syndrome given the presence of encephalomyelitis with polyneuropathy in the context of metastatic seminoma. This case highlights the importance of interval cancer screening, including testicular ultrasonography when applicable, for patients with atypical neuroimmunological presentations.",
+    "abstract_ja": "患者は1年の間に3回の脱髄エピソードを呈した: (1)左前部視神経炎と単一の腫瘤形成性脳病変により臨床的孤立症候群と診断、(2)短い区域の部分的頸髄横断性脊髄炎により臨床的確定多発性硬化症と診断、(3)脱髄性感覚運動型多発神経障害により、さらなる診断的検索が行われた。3回目のエピソード後の腹部CTで転移性疾患が同定され、リンパ節生検でセミノーマと確定した。精巣超音波検査で原発腫瘍が明らかになった。傍腫瘍性抗体検査は陰性であったが、本患者は、転移性セミノーマの文脈で脳脊髄炎と多発神経障害が併存したことから、2024年Grausの基準による傍腫瘍性神経症候群の「可能性あり」を満たした。本症例は、非典型的な神経免疫学的な症状を呈する患者において、間隔を空けたがん検診の重要性を強調し、該当する場合には精巣超音波検査を含む検診の重要性を示している。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣セミノーマ(転移)に伴う傍腫瘍性神経症候群の症例で、非中枢神経の胚細胞腫瘍の神経合併症のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "testis",
+      "hi": [
+        "seminoma_germinoma"
+      ],
+      "n": 1,
+      "th": [
+        "surveillance"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43207010",
+    "title": "Benign struma ovarii in a patient with persistent thyroglobulin elevation after papillary thyroid carcinoma in the era of RAI de-escalation.",
+    "title_ja": "RAI減量療法時代における甲状乳頭癌後の持続的サイログロブリン上昇を示した良性卵巣甲状腺腫",
+    "authors": [
+      "Yoon JH",
+      "Park JY",
+      "Hong AR",
+      "Kim SS",
+      "Rye YJ",
+      "Kim HK",
+      "Kang HC"
+    ],
+    "journal": "Thyroid Res",
+    "year": 2026,
+    "pmid": "43207010",
+    "doi": "10.1186/s13044-026-00317-3",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 51-year-old woman who had papillary thyroid carcinoma treated with total thyroidectomy but developed persistently elevated thyroglobulin despite negative neck and chest imaging. PET-CT and pelvic MRI identified a 7.2-cm multiloculated cystic left ovarian lesion, which was confirmed as struma ovarii after hysterectomy with bilateral salpingo-oophorectomy. Thyroglobulin normalized and stayed undetectable over two years of surveillance. The authors suggest that ectopic functional thyroid tissue, including struma ovarii, should be considered when thyroglobulin remains unexplainedly elevated.",
+    "summary_ja": "甲状乳頭癌で甲状腺全摘を受けた51歳女性の症例です。頸部・胸部画像で再発はないのに、血清サイログロブリンが持続的に高値でした。骨盤部の画像で7.2cmの多嚢胞性の左卵巣病変が見つかり、子宮全摘と両側付属器切除後に卵巣甲状腺腫と確定しました。原因不明の上昇では異所性甲状腺組織を考慮すべきと述べています。",
+    "abstract": "BACKGROUND: Struma ovarii (SO) is a rare mature ovarian teratoma composed predominantly of thyroid tissue. In patients with thyroid cancer, distinguishing benign SO from metastatic thyroid carcinoma can pose a substantial diagnostic challenge. CASE PRESENTATION: A 51-year-old woman with T1bN0 papillary thyroid carcinoma developed persistently elevated serum thyroglobulin (Tg) levels after total thyroidectomy, ranging from 37.9 to 45.8 ng/mL, despite negative findings on neck and chest imaging. Positron emission tomography-computed tomography and pelvic magnetic resonance imaging revealed a 7.2-cm multiloculated cystic lesion in the left ovary, and pathological examination confirmed struma ovarii. After total abdominal hysterectomy with bilateral salpingo-oophorectomy, serum Tg levels normalized and remained undetectable throughout a 2-year surveillance period. CONCLUSIONS: Serum Tg may serve as an important biomarker for detecting functional ectopic thyroid tissue, including SO. In the contemporary era of de-escalated radioactive iodine therapy for low-risk thyroid cancer, ectopic thyroid tissue should be considered in patients with unexplained persistent Tg elevation and no evidence of recurrence on standard surveillance. In such cases, clinically guided abdominal or pelvic imaging may facilitate timely identification of ectopic thyroid tissue.",
+    "abstract_ja": "背景: 卵巣甲状腺腫(SO)は、主に甲状腺組織から構成される稀な成熟卵巣奇形腫である。甲状腺がん患者では、良性のSOと転移性甲状腺がんを鑑別することが大きな診断上の課題となりうる。症例提示: T1bN0の甲状乳頭癌の51歳女性は、甲状腺全摘術後に血清サイログロブリン(Tg)値が37.9〜45.8 ng/mLと持続的に高値となったが、頸部と胸部の画像検査では異常を認めなかった。陽電子放射断層撮影-コンピュータ断層撮影と骨盤磁気共鳴画像法で、左卵巣に7.2cmの多房性嚢胞性病変が認められ、病理組織学的検査で卵巣甲状腺腫と確定した。子宮全摘術と両側卵巣卵管摘出術後、血清Tg値は正常化し、2年間の経過観察中、検出限界以下のまま推移した。結論: 血清Tgは、SOを含む機能的な異所性甲状腺組織を検出するための重要なバイオマーカーとなりうる。低リスク甲状腺がんに対して放射性ヨウ素療法を減量する現代において、標準的な経過観察で再発の証拠がないにもかかわらず、原因不明の持続的なTg上昇を示す患者では、異所性甲状腺組織を考慮すべきである。このような場合、臨床的に指示された腹部または骨盤の画像検査は、異所性甲状腺組織の適時の同定に役立つ可能性がある。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣甲状腺腫(奇形腫の一型)の症例報告で、胚細胞腫瘍関連のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "surveillance"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43210292",
+    "title": "Single-cell transcriptomic analysis uncovers metabolic reprogramming and tumor-immune-stroma interactions in testicular mixed germ cell tumors.",
+    "title_ja": "一細胞転写解析により、精巣混合型胚細胞腫瘍における代謝リプログラミングと腫瘍-免疫-間質相互作用を解明",
+    "authors": [
+      "Cao J",
+      "Li G",
+      "Yi X",
+      "Liu Z",
+      "Xue L",
+      "Bo H",
+      "Xu K",
+      "Guo H"
+    ],
+    "journal": "Cell Oncol (Dordr)",
+    "year": 2026,
+    "pmid": "43210292",
+    "doi": "10.1007/s13402-026-01283-6",
+    "url": "",
+    "tags": [
+      "基礎・トランスレーショナル"
+    ],
+    "summary_en": "This study presents a single-cell transcriptomic atlas of testicular mixed germ cell tumors, identifying 13 major cell types, marked immune infiltration, and loss of spermatogenic lineages. Tumor cells split into three subclusters, and pseudotime analysis suggested a developmental hierarchy involving pluripotency factors such as POU5F1. Tumor cells showed upregulated m6A RNA modification machinery, with METTL16 and POU5F1 linked to prognosis. Higher FOXP3 and COL4A1 expression was associated with poorer survival. The authors propose these as potential biomarkers and therapeutic targets.",
+    "summary_ja": "精巣混合型胚細胞腫瘍の一細胞転写解析アトラスで、13種の主要細胞型、顕著な免疫細胞浸潤、精子形成系譜の消失が示されました。腫瘍細胞は3つのサブクラスターに分かれ、多能性因子POU5F1を含む発生階層が示唆されました。FOXP3やCOL4Aの高発現は予後不良と関連しました。潜在的なバイオマーカーや治療標的として提案されています。",
+    "abstract": "Testicular mixed germ cell tumors (TMGCTs) are a rare but increasingly prevalent subtype of testicular germ cell tumors, yet their heterogeneity and microenvironment remain poorly understood. This study presents a comprehensive single-cell transcriptomic atlas of TMGCTs, identifying 13 major cell types, marked immune infiltration, and loss of spermatogenic lineages. Malignant cells were subdivided into three distinct subclusters with unique transcriptional programs, and pseudotime trajectory analysis suggested a developmental hierarchy supported by the dynamic expression of pluripotency factors like POU5F1. We further uncovered a significant upregulation of N6-methyladenosine (m6A) RNA modification machinery in tumor cells, with METTL16 and POU5F1 showing prognostic relevance. Within the tumor microenvironment, we found a predominance of MRC1(+) macrophages with pro-angiogenic features and distinct T cell subsets, including the presence of more effector T cells (Teff), naïve T cells (Tnai) and Treg cells. Notably, elevated expression of the Treg marker FOXP3 was significantly associated with poor overall survival. Additionally, tumor endothelial cells were enriched in Tip_cells and Veins, and exhibited high expression of angiogenesis-related genes and genes involved in collagen formation. Specially, high COL4A1 expression is significantly associated with poorer overall and recurrence-free survival. Collectively, this comprehensive single-cell transcriptomic atlas reveals cellular ecosystems, transcriptomic drivers, and potential biomarkers and therapeutic targets in TMGCTs.",
+    "abstract_ja": "精巣混合型胚細胞腫瘍(TMGCT)は精巣胚細胞腫瘍の稀なサブタイプであるが、近年増加傾向にあるとされる一方、その異質性と微小環境は十分に理解されていない。本研究は、TMGCTの包括的な一細胞転写解析アトラスを提示し、13の主要な細胞型、顕著な免疫浸潤、精子形成系譜の消失を同定した。腫瘍細胞は、独自の転写プログラムを持つ3つの異なるサブクラスターに分けられ、擬時間軌跡解析により、POU5F1などの多能性因子の動的発現に裏付けられた発生階層が示唆された。さらに、腫瘍細胞においてN6-メチルアデノシン(m6A)RNA修飾機構の有意な上昇を見出し、METTL16とPOU5F1が予後に関連することが示された。腫瘍微小環境では、前血管新生の特徴を持つMRC1(+)マクロファージ、および効果T細胞(Teff)、ナイーブT細胞(Tnai)、Treg細胞を含む異なるT細胞サブセットが優勢であった。特に、Tregマーカーの FOXP3 の高発現は全生存期間の不良と有意に関連した。また、腫瘍内皮細胞はTip細胞と静脈で濃縮され、血管新生関連遺伝子とコラーゲン形成に関わる遺伝子の高発現を示した。特に、COL4A1の高発現は全生存期間と無再発生存期間の不良と有意に関連した。総じて、この包括的な一細胞転写解析アトラスは、TMGCTにおける細胞の生態系、転写的な駆動因子、潜在的なバイオマーカーと治療標的を明らかにする。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣混合型胚細胞腫瘍の一細胞解析が主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00"
+  },
+  {
+    "id": "pmid-43212572",
+    "title": "Testicular seminoma in the West Bank, Palestine: a 20-year laboratory-based clinicopathological series.",
+    "title_ja": "西岸(パレスチナ)における精巣セミノーマ：20年間の検査室ベースの臨床病理学的症例集積",
+    "authors": [
+      "Salhi I",
+      "Bannoura S",
+      "Salah Z"
+    ],
+    "journal": "Diagn Pathol",
+    "year": 2026,
+    "pmid": "43212572",
+    "doi": "10.1186/s13000-026-01852-1",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This retrospective, laboratory-based descriptive series reviewed 123 germ cell tumor records from a West Bank pathology network and retained 93 pure testicular seminomas. All patients were male, with a mean age of 35.7 years, and 70.3% were aged 25 to 44. Most diagnoses were made on radical orchiectomy specimens. Recorded cases rose over 2006 to 2025, which the authors attribute to expanding network activity rather than a true change in disease occurrence. Because no population denominator exists, incidence could not be estimated.",
+    "summary_ja": "西岸(パレスチナ)の病理ネットワークで記録された精巣セミノーマ93例の後方視的な症例集積です。全例男性で、平均年齢は35.7歳、70.3%が25〜44歳でした。診断の多くは根治的精巣摘除術の検体で行われました。記録数の増加は、疾患発生の変化よりもネットワークの拡大を反映すると考えられています。",
+    "abstract": "BACKGROUND: Testicular seminoma is the most common germ cell tumor of young men, yet its profile has never been described in the Palestinian population. We aimed to describe the demographic, pathological, specimen-based, temporal, and reporting-branch distribution of histologically confirmed testicular seminoma diagnosed within a single diagnostic pathology network serving the West Bank; the study is descriptive and makes no inference about population incidence. METHODS: We retrospectively searched the laboratory information system of Medicare Laboratories (records issued February 2004-June 2026) for germ cell tumor terms and individually reviewed every candidate report. After excluding mixed and non-seminomatous germ cell tumors and non-germ-cell tumors, we retained 93 patients with pure testicular seminoma. Records were de-identified and consolidated to one index diagnostic specimen per patient. Variables were summarized descriptively; the temporal trend across complete calendar years (2006-2025) was assessed by the Mann-Kendall test. RESULTS: Of 123 germ cell tumor records retrieved, 93 (75.6%) were pure seminoma; the remainder were mixed (18), non-seminomatous (10), or non-germ-cell/unclassifiable (2). Among the 93 seminomas, all were male; the mean age was 35.7 ± 9.6 years (median 35; interquartile range 29-42; range 19-68), and 70.3% were aged 25-44 years. Diagnosis was established on a radical orchiectomy specimen in 58 patients (62.4%); the specimen-type field was uncoded in 27 (29.0%), and few were diagnosed on biopsy/fine-needle aspiration (4; 4.3%) or nodal/extragonadal material (4; 4.3%). Classic seminoma was explicitly documented in 55 (59%). Recorded cases rose from 3.6/year in 2006-2015 to 5.7/year in 2016-2025 (Mann-Kendall p = 0.003). CONCLUSIONS: This is, to our knowledge, the first dedicated series of testicular seminoma from the Palestinian population. These laboratory-based data provide an initial baseline for seminoma diagnosed within a major West Bank pathology network; because no population denominator is available, they cannot estimate incidence. The rising recorded caseload most likely reflects the expanding activity and catchment of the network rather than a true change in disease occurrence, and supports the need for standardized synoptic pathology reporting and population-based cancer registration.",
+    "abstract_ja": "背景: 精巣セミノーマは若年男性で最も一般的な胚細胞腫瘍であるが、西岸(パレスチナ)の集団ではその特徴が記述されたことがない。本研究は、西岸地域にサービスを提供する単一の診断病理ネットワーク内で、組織学的に確定した精巣セミノーマの人口統計学的、病理学的、検体ベース、時間的、報告部門別の分布を記述することを目的とした。本研究は記述的であり、集団の発生率についての推論は行わない。方法: Medicare Laboratories(2004年2月〜2026年6月発行分)の検査室情報システムを後方視的に検索し、胚細胞腫瘍の用語で検索した。候補となる各報告書を個別に精査した。混合型および非セミノーマ性胚細胞腫瘍、非胚細胞腫瘍を除外した後、純粋な精巣セミノーマ93例を抽出した。記録は匿名化し、患者ごとに1つの初回診断検体に統合した。変数は記述的に要約した。完全な暦年(2006〜2025年)の時間的傾向は、Mann-Kendall検定で評価した。結果: 検索された123件の胚細胞腫瘍記録のうち、93件(75.6%)が純粋なセミノーマであった。残りは混合型(18件)、非セミノーマ性(10件)、または非胚細胞腫瘍・分類不能(2件)であった。93例のセミノーマはすべて男性であった。平均年齢は35.7±9.6歳(中央値35、四分位範囲29〜42、範囲19〜68)で、70.3%が25〜44歳であった。診断は58例(62.4%)では根治的精巣摘除術検体で確定した。検体種別の欄が未入力のものが27例(29.0%)あり、生検・穿刺吸引(4例、4.3%)やリンパ節・性腺外材料(4例、4.3%)で診断されたものは少なかった。古典型セミノーマは55例(59%)で明記されていた。記録された症例数は、2006〜2015年の年3.6例から2016〜2025年の年5.7例へ増加した(Mann-Kendall p=0.003)。結論: これは我々の知る限り、パレスチナ集団からの初めての専門的なセミノーマ症例集積である。これらの検査室ベースのデータは、西岸の主要な病理ネットワークで診断されたセミノーマの初期基準値を提供する。集団の分母が得られないため、発生率を推定することはできない。記録された症例数の増加は、疾患発生の真の変化ではなく、ネットワークの活動と対象地域の拡大を反映している可能性が最も高く、標準化された病理報告書作成と集団ベースのがん登録の必要性を支持する。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣セミノーマの病理学的症例集積で、胚細胞腫瘍が主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "hi": [
+        "seminoma_germinoma"
+      ],
+      "n": 93,
+      "th": [
+        "epidemiology",
+        "pathology_molecular"
+      ],
+      "st": "cross_sectional"
+    }
+  },
+  {
+    "id": "pmid-43214332",
+    "title": "Primary Mediastinal Choriocarcinoma with Favorable Initial Treatment Response: A Case Report with Literature Review.",
+    "title_ja": "初期治療への反応が良好であった原発性縦隔絨毛癌：文献レビューを含む症例報告",
+    "authors": [
+      "Kim MY",
+      "Park JH",
+      "Kim JE",
+      "Choi YR",
+      "Jin KN"
+    ],
+    "journal": "J Korean Soc Radiol",
+    "year": 2026,
+    "pmid": "43214332",
+    "doi": "10.3348/jksr.2025.0070",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 51-year-old man with primary mediastinal choriocarcinoma, an extremely rare and aggressive extragonadal germ cell tumor. He presented with dyspnea and hoarseness, and a mediastinal mass without distant metastasis. Elevated beta-hCG and positive immunohistochemistry for beta-hCG, GATA3, and CK7 confirmed the diagnosis by endobronchial ultrasound-guided needle aspiration. After bleomycin-etoposide-platinum chemotherapy, the tumor shrank markedly and beta-hCG fell substantially. The authors note a favorable response despite a poor risk classification.",
+    "summary_ja": "51歳男性の原発性縦隔絨毛癌の症例報告です。呼吸困難と嗄声で受診し、遠隔転移のない縦隔腫瘤が認められました。β-hCGの上昇と免疫組織化学により診断が確定しました。ブレオマイシン・エトポシド・白金製剤による化学療法で腫瘍は著明に縮小しました。予後不良の分類にもかかわらず、初期治療への反応は良好でした。",
+    "abstract": "Primary mediastinal choriocarcinoma is an extremely rare and aggressive extragonadal germ cell tumor that typically presents with metastasis and has a poor prognosis. We report the case of a 51-year-old male presenting with dyspnea and hoarseness. Chest CT revealed a heterogeneously enhancing mediastinal mass predominantly involving the visceral compartment without distant metastasis. Elevated serum beta-human chorionic gonadotropin (β-hCG, 324.1 IU/L; normal range, 0-5) and positive immunohistochemistry (β-hCG, GATA-binding protein 3 (GATA3), cytokeratin 7 [CK7]) confirmed the diagnosis via endobronchial ultrasound-guided transbronchial needle aspiration biopsy. After bleomycin-etoposide-platinum chemotherapy, symptoms improved, imaging demonstrated significant tumor regression, and β-hCG declined to 2.3 IU/L. This case highlights a locally advanced mediastinal choriocarcinoma that showed a favorable initial treatment response despite a poor risk classification, underscoring the potential prognostic heterogeneity among primary mediastinal choriocarcinomas.",
+    "abstract_ja": "原発性縦隔絨毛癌は極めて稀で侵襲性の高い性腺外胚細胞腫瘍であり、典型的には転移の状態で発見され、予後は不良である。51歳の男性が呼吸困難と嗄声を主訴に受診した。胸部コンピュータ断層撮影(CT)で、主に臓側区画を占める不均一に造影される縦隔腫瘤が認められ、遠隔転移はなかった。血清β-ヒト絨毛性ゴナドトロピン(β-hCG、324.1 IU/L、基準値0-5)が上昇し、超音波気管支鏡ガイド下経気管針生検による免疫組織化学でβ-hCG、GATA結合タンパク3(GATA3)、サイトケラチン7(CK7)が陽性であり、診断が確定した。ブレオマイシン・エトポシド・白金製剤による化学療法後、症状は改善し、画像上で腫瘍の著明な縮小が認められ、β-hCGは2.3 IU/Lまで低下した。本症例は、予後不良のリスク分類にもかかわらず、初期治療への反応が良好であった局所進行型の縦隔絨毛癌を示しており、原発性縦隔絨毛癌の間での予後の不均一性を強調している。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "原発性縦隔絨毛癌(性腺外胚細胞腫瘍)の症例報告で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "mediastinum",
+      "sx": "male",
+      "ag": "adult",
+      "ig": "poor",
+      "hi": [
+        "choriocarcinoma"
+      ],
+      "tr": [
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "chemotherapy",
+        "prognosis",
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43214960",
+    "title": "Everything, Everywhere, All at One Place- A Case Report on a Pediatric Immature Gastric Teratoma.",
+    "title_ja": "すべてが一か所に――小児の未熟胃奇形腫の症例報告",
+    "authors": [
+      "Saravanan P",
+      "Ratish GR",
+      "Divakar MP",
+      "Paul AJ",
+      "Adalarasan S",
+      "Chandrasekaran SB"
+    ],
+    "journal": "J Indian Assoc Pediatr Surg",
+    "year": 2026,
+    "pmid": "43214960",
+    "doi": "10.4103/jiaps.jiaps_262_26",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 7-month-old male infant who presented with upper gastrointestinal bleeding, severe anemia, metabolic acidosis, and shock caused by a gastric mass. Endoscopic biopsy was nondiagnostic, but complete surgical excision established a diagnosis of Grade 2 immature gastric teratoma. The infant recovered well after surgery and received adjuvant etoposide-cisplatin chemotherapy. The case illustrates that extragonadal immature teratoma of the stomach can mimic gastric malignancy and may require surgical excision for diagnosis.",
+    "summary_ja": "7か月の男児が、上部消化管出血、重度の貧血、ショックを呈した胃の未熟奇形腫の症例です。内視鏡生検では診断に至らず、完全切除によりGrade 2の未熟胃奇形腫と確定しました。術後は良好に回復し、エトポシド・シスプラチンによる化学療法を受けました。胃悪性腫瘍と紛らわしい稀な性腺外の胚細胞腫瘍として注目されます。",
+    "abstract": "A 7-month-old male infant presented with vomiting, upper gastrointestinal bleeding, severe anemia, metabolic acidosis, and shock secondary to a gastric mass. Imaging suggested gastric malignancy with possible splenic involvement, while endoscopic biopsy was nondiagnostic. Complete surgical excision revealed Grade 2 immature gastric teratoma. The patient recovered well following surgery and adjuvant etoposide-cisplatin chemotherapy.",
+    "abstract_ja": "7か月の男児が、嘔吐、上部消化管出血、重度の貧血、代謝性アシドーシス、ショックを呈し、胃の腫瘤が原因だった。画像検査では脾臓浸潤の可能性を伴う胃悪性腫瘍が示唆されたが、内視鏡生検では診断に至らなかった。完全外科切除により、Grade 2の未熟胃奇形腫と診断された。患者は手術後に順調に回復し、補助療法としてエトポシド・シスプラチン化学療法を受けた。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "小児の胃に生じた未熟奇形腫の症例報告で、胚細胞腫瘍が主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "male",
+      "ag": "infant",
+      "hi": [
+        "immature_teratoma"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "chemotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43216561",
+    "title": "Nectin-4 Expression Across in Subtypes of Germ Cell Tumors.",
+    "title_ja": "胚細胞腫瘍の組織亜型におけるNectin-4発現",
+    "authors": [
+      "Salous T",
+      "Sandusky G",
+      "Masterson TA",
+      "Cary C",
+      "Einhorn LH",
+      "Adra N"
+    ],
+    "journal": "Clin Genitourin Cancer",
+    "year": 2026,
+    "pmid": "43216561",
+    "doi": "10.1016/j.clgc.2026.102723",
+    "url": "",
+    "tags": [
+      "観察研究"
+    ],
+    "summary_en": "This retrospective study assessed Nectin-4 expression by immunohistochemistry in 88 evaluable germ cell tumor specimens from patients treated at Indiana University between 2010 and 2022. Positivity was defined as any staining above 0%. Overall, 48.9% of samples were positive. Expression depended strongly on histology: teratoma was positive in 86.8%, whereas seminoma and embryonal carcinoma were rarely positive. The authors suggest Nectin-4 may be a therapeutic target in selected patients with unresectable or refractory teratoma.",
+    "summary_ja": "インディアナ大学で2010〜2022年に治療された胚細胞腫瘍88検体の後方視的研究です。Nectin-4陽性は全体の48.9%で、組織型により大きく異なりました。奇形腫の陽性率は86.8%と高く、セミノーマと胎児性癌は稀でした。切除不能または難治性の奇形腫患者で、Nectin-4を治療標的として検討する根拠を示しています。",
+    "abstract": "BACKGROUND: Nectin-4 is an epithelial cell adhesion molecule and clinically validated antibody-drug conjugate target in urothelial carcinoma, but its expression in GCT has not been well characterized. We evaluated Nectin-4 expression in GCT specimens to define expression patterns across histologic subtypes and anatomic sites. METHODS: We performed a retrospective analysis of formalin-fixed, paraffin-embedded tumor specimens from patients with GCT treated at Indiana University Simon Comprehensive Cancer Center between 2010 and 2022. Samples included primary testicular tumors and metastatic resections. Nectin-4 staining was performed centrally using a noncommercial anti-Nectin-4 antibody (clone M22-312B41.1). Positivity was defined as any neoplastic cell staining greater than 0%. RESULTS: Ninety-three samples were identified; 5 were nonevaluable because of absent tumor, insufficient tissue, artifactual staining, or missing histology/site annotation, leaving 88 evaluable specimens. Overall, 43 of 88 evaluable samples (48.9%) demonstrated Nectin-4 expression. Expression differed markedly by histology. Teratoma had the highest prevalence of positivity (33/38, 86.8%), including 18/38 (47.4%) with at least 20% neoplastic cell staining. Mixed histology tumors were positive in 4/6 cases (66.7%), yolk sac tumors in 3/7 (42.9%), seminoma in 3/29 (10.3%), and embryonal carcinoma in 0/8 (0%). Nectin-4 positivity was observed across multiple sites, including testis, retroperitoneal lymph nodes, thoracic sites, mediastinum, kidney, ureter, and neck lymph nodes. CONCLUSIONS: Nectin-4 expression in GCT is histology-dependent, with frequent expression in teratoma and rare or absent expression in seminoma and embryonal carcinoma. These data support investigation of Nectin-4 as a therapeutic target in selected GCT populations, particularly patients with unresectable or refractory teratoma.",
+    "abstract_ja": "背景: Nectin-4は上皮細胞接着分子で、尿路上皮癌では臨床的に有効性が確認された抗体薬物複合体の標的である。しかし胚細胞腫瘍(GCT)での発現はよくわかっていない。組織学的サブタイプと解剖学的部位を横断したパターンを明らかにするため、GCT検体のNectin-4発現を評価した。方法: 2010年から2022年にIndiana University Simon Comprehensive Cancer Centerで治療されたGCT患者のホルマリン固定パラフィン包埋腫瘍検体を用いた後方視的解析を行った。原発性精巣腫瘍と転移切除検体を含んだ。Nectin-4染色は、非市販の抗Nectin-4抗体(クローンM22-312B41.1)を用いて中央で実施した。陽性は、腫瘍細胞の0%を超える染色と定義した。結果: 93検体が同定され、5検体は腫瘍欠如、組織不足、人工的染色、または病理組織・部位の注釈欠如により評価不能であり、88検体が評価可能であった。全体で、評価可能な88検体中43検体(48.9%)がNectin-4発現を示した。発現は組織型により著しく異なった。奇形腫が最も陽性率が高く(33/38, 86.8%)、このうち18/38(47.4%)は腫瘍細胞の20%以上で染色された。混合型組織の腫瘍は6例中4例(66.7%)、卵黄嚢腫瘍は7例中3例(42.9%)、セミノーマは29例中3例(10.3%)、胎児性癌は8例中0例(0%)で陽性であった。Nectin-4陽性は、精巣、後腹膜リンパ節、胸部、縦隔、腎臓、尿管、頸部リンパ節を含む複数の部位で認められた。結論: GCTにおけるNectin-4発現は組織型依存的で、奇形腫では高頻度に、セミノーマと胎児性癌では稀または欠如していた。これらの結果は、特に切除不能または難治性の奇形腫を有する患者など、選択されたGCT集団でNectin-4を治療標的として検討することを支持する。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "胚細胞腫瘍の組織型ごとのNectin-4発現を検討した研究で、主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00",
+    "attrs": {
+      "si": "multiple",
+      "hi": [
+        "yolk_sac_tumor",
+        "seminoma_germinoma",
+        "embryonal_carcinoma",
+        "mixed_gct"
+      ],
+      "th": [
+        "pathology_molecular"
+      ],
+      "st": "retrospective_cohort"
+    }
+  },
+  {
+    "id": "pmid-43188959",
+    "title": "XPO1 Inhibition by Selinexor Induces Nuclear p53 and p21 Accumulation, Cell-Cycle Arrest, and Apoptosis in Testicular Germ Cell Tumors.",
+    "title_ja": "セリネキソルによるXPO1阻害は、精巣胚細胞腫瘍においてp53およびp21の核内蓄積、細胞周期停止、アポトーシスを誘導する",
+    "authors": [
+      "Islam R",
+      "Waldhaus A",
+      "Bollen IF",
+      "Descher L",
+      "Shalan A",
+      "Balde VAA",
+      "Liesen A",
+      "Kovacevic A",
+      "Merges GE",
+      "Kristiansen G",
+      "Schorle H"
+    ],
+    "journal": "Andrology",
+    "year": 2027,
+    "pmid": "43188959",
+    "doi": "10.1111/andr.70464",
+    "url": "",
+    "tags": [
+      "基礎・トランスレーショナル"
+    ],
+    "summary_en": "This laboratory study tested selinexor, an FDA-approved XPO1 inhibitor, in testicular germ cell tumor cell lines. Public microarray data and tissue microarrays characterized XPO1 expression across normal testis, tumors, and cell lines. Selinexor reduced cell viability, induced G1 or G2/M arrest and apoptosis, and increased total and nuclear p53 and p21. A non-malignant fibroblast showed limited sensitivity. The authors suggest XPO1 inhibition may be a potential therapeutic strategy for testicular germ cell tumors, particularly given cisplatin resistance.",
+    "summary_ja": "精巣胚細胞腫瘍の細胞株を用いて、XPO1阻害薬セリネキソルの作用を検討した基礎研究です。セリネキソルは細胞生存率を低下させ、細胞周期停止とアポトーシスを誘導し、p53とp21の核内蓄積を増加させました。非悪性の線維芽細胞への感受性は限定的でした。シスプラチン耐性への新たな治療戦略となる可能性が示唆されています。",
+    "abstract": "BACKGROUND: Testicular germ cell tumors (TGCTs) are highly curable, yet cisplatin resistance and treatment-related toxicities remain clinical challenges. Exportin 1 (XPO1), often overexpressed in cancer, transports proteins, including tumor suppressors, and RNAs from the nucleus to the cytoplasm. Selinexor, an FDA-approved XPO1 inhibitor, shows antitumor activity in other cancers, but its potential in TGCTs remains unknown. OBJECTIVE: We investigated the antitumor effects of selinexor in TGCT cell lines. MATERIALS AND METHODS: XPO1 transcript levels were assessed by meta-analysis of microarray datasets from normal testes, TGCTs, and TGCT cell lines; protein abundance was assessed by immunohistochemistry in TGCT tissue microarrays and non-neoplastic testes. Selinexor effects on cell viability, cell-cycle distribution, and apoptosis were assessed by XTT assay and flow cytometry. p53 and p21 abundance and localization were analyzed by Western blotting and immunofluorescence. RESULTS: XPO1 transcript and protein levels were heterogeneous across normal testis, TGCT tissues, and cell lines. Selinexor reduced TGCT cell viability and induced G1 or G2/M cell-cycle arrest, apoptosis, increased total p53 and p21 protein levels, and their nuclear accumulation. The non-malignant fibroblast exhibited limited sensitivity to selinexor. DISCUSSION AND CONCLUSION: Our findings demonstrate that XPO1 inhibition with selinexor might be a potential therapeutic strategy for TGCTs.",
+    "abstract_ja": "背景: 精巣胚細胞腫瘍(TGCT)は治癒率が高い一方で、シスプラチン耐性と治療関連毒性が臨床上の課題である。Exportin 1(XPO1)はがんで過剰発現することが多く、腫瘍抑制因子を含むタンパク質やRNAを核から細胞質へ輸送する。FDA承認済みのXPO1阻害薬であるセリネキソルは、他のがんで抗腫瘍効果を示すが、TGCTでの可能性は不明である。目的: TGCT細胞株におけるセリネキソルの抗腫瘍効果を検討した。方法と材料: XPO1転写産物量は、正常精巣、TGCT、TGCT細胞株のマイクロアレイデータのメタ解析により評価した。タンパク質量は、TGCT組織マイクロアレイと非腫瘍性精巣の免疫組織化学により評価した。セリネキソルの細胞生存率、細胞周期分布、アポトーシスは、XTTアッセイとフローサイトメトリーにより評価した。p53とp21の量と局在は、ウェスタンブロッティングと免疫蛍光法により解析した。結果: XPO1の転写産物量とタンパク質量は、正常精巣、TGCT組織、細胞株の間で不均一であった。セリネキソルはTGCT細胞の生存率を低下させ、G1期またはG2/M期の細胞周期停止、アポトーシスを誘導し、総p53とp21タンパク質量およびそれらの核内蓄積を増加させた。非悪性線維芽細胞はセリネキソルへの感受性が限定的であった。考察と結論: 本研究の結果は、XPO1阻害がセリネキソルにより、TGCTに対する潜在的な治療戦略となりうることを示している。",
+    "added_at": "2026-12-21",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍の細胞株を用いた基礎研究で、胚細胞腫瘍が主題のため関連する。",
+    "relevance_reviewed_at": "2026-12-21T01:27:11+00:00"
   }
 ]
