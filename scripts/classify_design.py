@@ -59,7 +59,7 @@ def candidates(db_dir, only=None):
 
 
 def prompt_for(rows):
-    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"][:1800],
+    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"],
                 "pubmed_publication_types": r["types"]} for r in rows]
     return (
         "Each paper below is about germ cell tumors. " + study_design.DESIGN_NOTE +
@@ -89,6 +89,9 @@ def redo_set(args):
 
 def run(args):
     only = redo_set(args)
+    if args.only_pmids:   # PMID を1行ずつ書いたファイル。その論文だけを対象にする
+        listed = set(args.only_pmids.read_text(encoding="utf-8").split())
+        only = listed if only is None else only & listed
     for attempt in range(1, args.passes + 1):
         done = read_done(args.out)
         todo = [r for r in candidates(args.db_dir, only) if r["pmid"] not in done]
@@ -151,6 +154,7 @@ def main():
     parser.add_argument("--out", type=pathlib.Path, required=True)
     parser.add_argument("--claude", action="store_true")
     parser.add_argument("--stats", action="store_true")
+    parser.add_argument("--only-pmids", type=pathlib.Path, help="PMIDを1行ずつ書いたファイル。その論文だけを対象にする")
     parser.add_argument("--redo-from", type=pathlib.Path, help="再判定する論文を、この結果ファイルの分類で選ぶ")
     parser.add_argument("--redo-designs", default="症例報告・集積,観察研究", help="--redo-from で選ぶ分類(カンマ区切り)")
     parser.add_argument("--limit", type=int, default=0, help="Stop after this many papers in total (for a pilot)")
