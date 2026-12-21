@@ -6981,8 +6981,7 @@
     "relevance_reviewed_at": "2026-10-10T21:46:23+00:00",
     "attrs": {
       "th": [
-        "pathology_molecular",
-        "epidemiology"
+        "pathology_molecular"
       ]
     }
   },
@@ -18231,7 +18230,7 @@
     "doi": "10.1210/jcem-42-6-1048",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Analyzed hCG and its subunit forms in molar tissue, choriocarcinoma, and patient plasma and urine from 21 women with gestational trophoblastic disease. Patients who responded to chemotherapy had intact hCG without free subunits. Women with widely metastatic, fatal disease had free hCG subunits in tumor extracts and plasma. The results indicate altered hCG synthesis in neoplastic trophoblast. The absence of free alpha subunit in responders may be a favorable marker.",
     "summary_ja": "妊娠性絨毛性疾患の女性21例について、胞状奇胎や絨毛癌の組織、血漿、尿中のhCGとそのサブユニットの型を分析しました。化学療法に反応した例では遊離サブユニットのないhCGのみが認められました。広範に転移して死亡した例では、腫瘍と血漿に遊離サブユニットが認められました。腫瘍性栄養膜でhCG合成が変化していることを示します。",
@@ -21613,7 +21612,7 @@
     "doi": "10.1016/s0046-8177(76)80076-7",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "A clinicopathologic review of 20 cases of ovarian immature teratoma containing neural tissue, using WHO nomenclature. All tumors contained immature elements and were graded 1 to 3. Prognosis correlated more with histologic grade than with clinical stage, since peritoneal implants of mature glial tissue (present in 25 percent) behaved benignly. Because most patients are young, conservative surgery with unilateral salpingo-oophorectomy is often sufficient. Patients with high-grade disseminated disease responded well to triple chemotherapy, while adjuvant therapy was not advised for grade 0 implants alone.",
     "summary_ja": "神経成分を含む卵巣未熟奇形腫20例の臨床病理学的検討。全例が未熟組織を含み、組織学的グレード1〜3に分類された。予後は臨床病期よりも組織学的グレードと強く相関し、成熟グリア組織からなる腹膜播種は良好な経過をたどった。若年者が多いため片側卵管卵巣摘出術などの保存的手術が基本とされ、高グレードの播種例では多剤化学療法が有効であった。",
@@ -22165,8 +22164,7 @@
     "relevance_reviewed_at": "2026-10-10T22:08:21+00:00",
     "attrs": {
       "th": [
-        "pathology_molecular",
-        "epidemiology"
+        "pathology_molecular"
       ]
     }
   },

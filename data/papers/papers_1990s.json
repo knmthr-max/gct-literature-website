@@ -1553,7 +1553,7 @@
     "doi": "10.1097/00004347-199904000-00008",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This immunohistochemical study examined inhibin-alpha expression in normal placentas and gestational trophoblastic lesions. Inhibin-alpha was detected in the syncytiotrophoblast of normal placenta and in all hydatidiform moles, placental site nodules, placental site trophoblastic tumors, epithelioid trophoblastic tumors, and choriocarcinomas. Cytotrophoblast remained negative throughout. Non-trophoblastic tumors, including squamous cell carcinoma of the cervix and endometrial carcinoma, were negative. Inhibin-alpha therefore appears useful for the differential diagnosis of gestational trophoblastic lesions.",
     "summary_ja": "正常胎盤および妊娠性絨毛性疾患病変でインヒビンαの免疫染色を行った研究である。胞状奇胎、胎盤部結節、胎盤部トロホブラスト腫瘍、絨毛癌などで陽性となり、細胞性栄養膜細胞は陰性であった。扁平上皮癌や子宮内膜癌などは陰性で、妊娠性絨毛性疾患病変の鑑別診断に有用であると結論づけられている。",
@@ -2276,7 +2276,7 @@
     "doi": "10.1038/sj.bmt.1701622",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "This Bone Marrow Transplantation study retrospectively evaluated peripheral blood progenitor cell mobilization in 34 heavily pretreated patients with germ cell tumours scheduled for high-dose chemotherapy. Mobilization regimens included VeIP, VIP, or high-dose cyclophosphamide. Successful collection was achieved in 25 patients. VeIP failed to mobilize target CD34+ cells in eight patients, and VIP appeared more satisfactory. High-dose cyclophosphamide remained an alternative for patients refractory to salvage chemotherapy.",
     "summary_ja": "大量化学療法が予定された、前治療歴の多い進行胚細胞腫瘍34例で末梢血前駆細胞の動員を後方視的に検討した研究です。25例で採取に成功しました。VeIP療法では8例で目標量のCD34陽性細胞を動員できず、VIP療法の方が良好と考察されています。救援化学療法に抵抗性の患者には大量シクロホスファミド療法が代替になりうるとされています。",
@@ -5252,8 +5252,8 @@
         "nonseminomatous_gct"
       ],
       "tr": [
-        "chemotherapy",
         "surgery",
+        "chemotherapy",
         "radiotherapy"
       ],
       "n": 38,
@@ -6333,8 +6333,8 @@
         "nonseminomatous_gct"
       ],
       "tr": [
-        "chemotherapy",
-        "surgery"
+        "surgery",
+        "chemotherapy"
       ],
       "n": 164,
       "th": [
@@ -8115,11 +8115,11 @@
     "attrs": {
       "th": [
         "surgery",
-        "radiotherapy",
         "chemotherapy",
+        "radiotherapy",
         "surveillance",
-        "prognosis",
-        "late_effects"
+        "late_effects",
+        "prognosis"
       ]
     }
   },
@@ -10900,22 +10900,21 @@
     "attrs": {
       "si": "testis",
       "sx": "male",
-      "ag": "mixed",
       "hi": [
         "seminoma_germinoma",
         "nonseminomatous_gct"
       ],
       "tr": [
         "surgery",
-        "chemotherapy",
-        "radiotherapy"
+        "radiotherapy",
+        "chemotherapy"
       ],
       "th": [
         "surgery",
-        "chemotherapy",
         "radiotherapy",
-        "prognosis",
-        "epidemiology"
+        "chemotherapy",
+        "epidemiology",
+        "prognosis"
       ],
       "st": "registry_epidemiology"
     }
@@ -11105,7 +11104,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "基礎・トランスレーショナル"
     ],
     "summary_en": "This study examined apoptosis and Bcl-2 and Bax expression in gestational trophoblastic disease, including normal placentas, spontaneous abortions, partial and complete hydatidiform moles, and choriocarcinomas. The apoptotic index was highest in complete moles and choriocarcinomas and correlated inversely with Bcl-2 expression, but not with Bax. It was higher in spontaneously regressing cases than in those needing chemotherapy, suggesting it may serve as a prognostic marker for hydatidiform moles and a diagnostic adjunct.",
     "summary_ja": "妊娠性絨毛性疾患において、細胞のアポトーシス活性とBcl-2・Baxの発現を免疫組織化学的に解析した。アポトーシス指数は胞状奇胎や絨毛癌で高く、Bcl-2発現と逆相関した。自然退縮例で高値を示し、胞状奇胎の予後マーカーとしての有用性が示唆された。",
@@ -12841,7 +12840,7 @@
     "doi": "10.1016/s0090-4295(99)00289-7",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "This retrospective study of 29 patients with clinical stage I nonseminomatous testicular germ cell tumors evaluated laparoscopic retroperitoneal lymph node dissection (RPLND). Retroperitoneal nodes were positive in 41% of patients, and about 30% of clinical stage I cases were pathologically upstaged. Ten node-positive patients received adjuvant platinum-based chemotherapy. No retroperitoneal recurrence was seen during 1 to 65 months of follow-up. Dissection was limited when nodes were grossly positive, and two cases required conversion to open surgery for hemorrhage. The authors conclude that laparoscopic RPLND is a feasible, minimally invasive alternative to surveillance or open RPLND, though larger, longer studies are needed.",
     "summary_ja": "臨床病期Iの非セミノーマ性精巣胚細胞腫瘍29例に対する腹腔鏡下後腹膜リンパ節郭清(RPLND)を後方視的に検討した。後腹膜リンパ節の41%が陽性で、臨床病期I症例の約30%が病理学的に病期IIへ上方修正された。陽性例10例は補助的白金製剤ベース化学療法を受けた。フォローアップ期間1〜65か月では後腹膜再発は認められなかった。陽性リンパ節が肉眼的に確認された場合は郭清範囲を制限し、2例は出血のため開腹移行した。著者らは、より大規模で長期の研究が必要としつつ、腹腔鏡下RPLNDは経過観察や開腹RPLNDに代わる実行可能で低侵襲な選択肢と結論した。",
@@ -13295,7 +13294,7 @@
     "doi": "10.1007/s003830050675",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective study reviewed 23 children treated for sacrococcygeal teratoma between 1976 and 1995. Three patients with tumors presenting after infancy had malignant histology, including yolk sac tumor, and all three recurred. Eight children overall had recurrences, six of them malignant. Among 17 survivors reviewed after a mean interval of 12.3 years, several had urinary or anorectal functional impairment, including incontinence, enuresis and neurogenic bladder with reflux. The authors conclude that follow-up after sacrococcygeal teratoma surgery should screen not only for recurrence but also for secondary urinary and fecal incontinence.",
     "summary_ja": "本後方視的研究は、1976～1995年に仙尾部奇形腫の治療を受けた23例の小児を検討した。乳児期以降に発見された3例は悪性組織型（卵黄嚢腫瘍を含む）で、全例が再発した。全体で8例が再発し、うち6例は悪性であった。平均12.3年後に受診した生存者17例のうち、5例（29.4%）に尿路または肛門直腸の機能障害が認められた。著者らは、術後のフォローアップでは再発に加え、二次的な尿失禁と便失禁も評価すべきと結論している。",
@@ -13861,7 +13860,7 @@
       "n": 35,
       "th": [
         "chemotherapy",
-        "surgery"
+        "prognosis"
       ],
       "ln": "salvage",
       "ph": "II"
@@ -15531,7 +15530,7 @@
     "doi": "10.1016/s0046-8177(99)90296-4",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study evaluates inhibin alpha-subunit immunohistochemistry in trophoblastic neoplasms, including hydatidiform moles, gestational, testicular, and mediastinal choriocarcinomas, and placental site trophoblastic tumors. Compared with beta-hCG and hPL, inhibin stained syncytiotrophoblasts less intensely than beta-hCG but without the marked background staining seen with beta-hCG. In placental site trophoblastic tumors, inhibin outperformed hPL in some cases. The authors conclude that inhibin is a useful marker and should be included in the antibody panel alongside beta-hCG and hPL.",
     "summary_ja": "胞状奇胎、絨毛癌(妊娠性、精巣・縦隔由来)、胎盤部トロホブラスト腫瘍を対象に、インヒビンαの免疫染色性を検討した研究である。インヒビンはβ-hCGより合体栄養膜細胞での染色は弱いものの、β-hCGで見られる強い背景染色がない。胎盤部トロホブラスト腫瘍ではhPLより優れる症例もあり、β-hCG・hPLとともに抗体パネルに加えるべき有用なマーカーであると結論づけている。",
@@ -17236,10 +17235,11 @@
       "n": 46,
       "th": [
         "pathology_molecular",
-        "prognosis",
         "surgery",
-        "chemotherapy"
-      ]
+        "chemotherapy",
+        "prognosis"
+      ],
+      "st": "retrospective_cohort"
     }
   },
   {
@@ -18248,7 +18248,7 @@
     "doi": "10.1200/JCO.1998.16.2.725",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "This study describes 38 patients with primary mediastinal nonseminomatous germ cell tumors treated with cisplatin-based chemotherapy between 1976 and 1993, most at the Institut Gustave-Roussy. Complete response was achieved in 66% of initially treated patients, and about 34% remained disease-free at median 89 months. Extrapulmonary metastasis was the only significant prognostic factor. Leukemia developed in five patients, with 12p isochromosome in two, and was seen in 21% of complete responders. The authors conclude that primary mediastinal NSGCT is biologically distinct and that around 40% can achieve long-term survival.",
     "summary_ja": "1976～1993年にシスプラチン併用化学療法を受けた原発性縦隔非セミノーマ性胚細胞腫瘍38例を報告した。初回治療例の完全奏効率は66%であった。予後因子は肺外転移のみであった。完全奏効例の21%に血液悪性腫瘍が発生し、約40%で長期生存が期待できると結論された。",
@@ -19466,7 +19466,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "基礎・トランスレーショナル"
     ],
     "summary_en": "This immunohistochemical study examined p53, p21, Rb, and mdm2 expression in normal placentas, partial and complete hydatidiform moles, and choriocarcinomas. p53, p21, and Rb were significantly overexpressed in complete mole and choriocarcinoma, and mdm2 was elevated in both mole types. Only one nonsense p53 mutation was found, suggesting that the overexpressed p53 is wild type. The authors suggest these alterations may relate to aggressive behavior in gestational trophoblastic disease.",
     "summary_ja": "正常胎盤、部分および完全胞状奇胎、絨毛癌において、p53、p21、Rb、mdm2蛋白の発現を免疫組織化学的に検討した。完全胞状奇胎と絨毛癌ではp53、p21、Rbが有意に過剰発現していた。過剰発現したp53は野生型と考えられた。これらの変化は妊娠性絨毛性疾患の侵襲的な振る舞いと関連する可能性がある。",
@@ -20011,7 +20011,7 @@
     "doi": "10.1111/j.1699-0463.1998.tb01324.x",
     "url": "",
     "tags": [
-      "観察研究"
+      "基礎・トランスレーショナル"
     ],
     "summary_en": "The authors examined p53 and bcl-2 in 151 clinical stage I nonseminomatous testicular germ cell tumours, 52 carcinoma in situ lesions, and 10 normal testes. p53 overexpression was found in 94% of tumours but no p53 missense mutations or deletions were detected by PCR-SSCP. Bcl-2 was expressed in only 9.3% of tumours, mainly in glandular and stromal elements of teratomatous components. Mature teratomas showed lower p53 expression, and the authors suggest bcl-2 overexpression and p53 underexpression may explain their radiation and chemotherapy resistance.",
     "summary_ja": "精巣胚細胞腫瘍151例を解析し、p53は94%で過剰発現したが変異は認めなかった。bcl-2は9.3%でのみ発現し、主に奇形腫成分の腺・間質に限られた。成熟奇形腫の放射線・化学療法抵抗性の一因として、bcl-2とp53の発現パターンが示唆された。",
@@ -20025,11 +20025,11 @@
     "attrs": {
       "si": "testis",
       "sx": "male",
+      "sg": "I",
       "hi": [
-        "nonseminomatous_gct",
-        "mature_teratoma"
+        "nonseminomatous_gct"
       ],
-      "n": 203,
+      "n": 151,
       "th": [
         "pathology_molecular"
       ]
@@ -21511,8 +21511,8 @@
     "attrs": {
       "th": [
         "chemotherapy",
-        "surgery",
-        "prognosis"
+        "prognosis",
+        "late_effects"
       ]
     }
   },
@@ -22294,7 +22294,7 @@
         "chemotherapy",
         "high_dose_chemo_transplant"
       ],
-      "n": 218,
+      "n": 141,
       "th": [
         "chemotherapy",
         "prognosis"
@@ -23661,8 +23661,10 @@
       "th": [
         "surgery",
         "chemotherapy",
-        "surveillance"
-      ]
+        "surveillance",
+        "prognosis"
+      ],
+      "st": "retrospective_cohort"
     }
   },
   {
@@ -25102,7 +25104,7 @@
     "doi": "10.1016/s0046-8177(98)90284-2",
     "url": "",
     "tags": [
-      "観察研究"
+      "基礎・トランスレーショナル"
     ],
     "summary_en": "This immunohistochemical study compared 120 mediastinal and testicular germ cell tumors using a marker panel including CAM 5.2, PLAP, AFP, hCG, vimentin and CD30. Mediastinal seminomas more frequently expressed CAM 5.2, PLAP and vimentin than testicular seminomas, suggesting a more mature phenotype. Staining patterns for yolk sac tumor, embryonal carcinoma and choriocarcinoma did not differ by site. CD30 was strongly expressed in embryonal carcinoma and occasionally in yolk sac tumor and seminoma, supporting a close histogenetic relationship among these types.",
     "summary_ja": "縦隔と精巣の胚細胞腫瘍120例を免疫染色で比較した研究です。縦隔セミノーマは精巣セミノーマに比べCAM 5.2、PLAP、ビメンチンの陽性率が高く、より成熟した表現型が示唆されました。CD30は胎児性癌に加え一部の卵黄嚢腫瘍やセミノーマでも陽性となり、腫瘍型間の近い起源関係を支持します。",
@@ -26596,7 +26598,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "基礎・トランスレーショナル"
     ],
     "summary_en": "The authors compared immunohistochemical markers in testicular sex cord-stromal tumors and germ cell tumors. Inhibin A was the most sensitive marker, expressed in 91% of Sertoli cell tumors and in all Sertoli and Leydig cell adenomas and benign Leydig cell tumors. It was also expressed in non-neoplastic Sertoli and Leydig cells, while none of the germ cell tumors stained. Chromogranin, synaptophysin, S-100, cytokeratins, and steroid receptors showed variable expression. Inhibin is proposed as a characteristic marker that distinguishes sex cord-stromal tumors from germ cell tumors.",
     "summary_ja": "精巣の性索間質性腫瘍と胚細胞腫瘍の免疫組織化学的マーカーを比較した研究です。インヒビンAは感度が最も高く、胚細胞腫瘍では全く陽性を示しませんでした。インヒビンは性索間質性腫瘍と胚細胞腫瘍を鑑別する特徴的マーカーと結論づけられています。",
@@ -27363,18 +27365,19 @@
     "relevance_note": "臨床病期Iの非セミノーマ性胚細胞腫瘍における後腹膜転移の予測因子を検討しており、胚細胞腫瘍が主題であるため。",
     "relevance_reviewed_at": "2026-10-10T14:58:49+00:00",
     "attrs": {
+      "si": "testis",
+      "sx": "male",
       "sg": "I",
       "hi": [
-        "nonseminomatous_gct",
-        "embryonal_carcinoma"
+        "nonseminomatous_gct"
       ],
       "tr": [
         "surgery"
       ],
       "n": 149,
       "th": [
-        "pathology_molecular",
         "surgery",
+        "pathology_molecular",
         "prognosis"
       ],
       "st": "prognostic_biomarker"
@@ -27760,11 +27763,13 @@
     "relevance_reviewed_at": "2026-10-10T14:58:37+00:00",
     "attrs": {
       "th": [
-        "pathology_molecular",
-        "surgery",
         "chemotherapy",
+        "surgery",
+        "radiotherapy",
         "surveillance",
-        "prognosis"
+        "late_effects",
+        "prognosis",
+        "pathology_molecular"
       ]
     }
   },
@@ -27972,14 +27977,16 @@
         "nonseminomatous_gct"
       ],
       "tr": [
-        "chemotherapy",
-        "surgery"
+        "surgery",
+        "chemotherapy"
       ],
       "n": 77,
       "th": [
+        "surgery",
         "chemotherapy",
-        "surgery"
-      ]
+        "late_effects"
+      ],
+      "st": "retrospective_cohort"
     }
   },
   {
@@ -28655,13 +28662,9 @@
     "relevance_reviewed_at": "2026-10-10T14:57:13+00:00",
     "attrs": {
       "si": "multiple",
-      "sx": "male",
       "ag": "adult",
       "hi": [
-        "seminoma_germinoma",
-        "mixed_gct",
-        "yolk_sac_tumor",
-        "embryonal_carcinoma"
+        "seminoma_germinoma"
       ],
       "tr": [
         "surgery",
@@ -28670,9 +28673,12 @@
       ],
       "n": 10,
       "th": [
-        "pathology_molecular",
+        "diagnosis_imaging",
+        "surgery",
         "chemotherapy",
-        "radiotherapy"
+        "radiotherapy",
+        "pathology_molecular",
+        "prognosis"
       ]
     }
   },
@@ -30099,7 +30105,7 @@
     "doi": "10.1046/j.1365-2605.1998.00131.x",
     "url": "",
     "tags": [
-      "観察研究"
+      "基礎・トランスレーショナル"
     ],
     "summary_en": "This study evaluated monoclonal antibody 43-9F immunostaining in testicular germ cell tumors, aiming to distinguish embryonal carcinoma from other malignant germ cell components in clinical stage I NSGCT. Positivity was found in all embryonal carcinomas and yolk sac tumors, but also in about half of seminomatous components. AFP and PLAP staining were also compared. The authors concluded that 43-9F was not clinically useful for this distinction, and that PLAP with light microscopy was superior for detecting carcinoma in situ.",
     "summary_ja": "精巣胚細胞腫瘍におけるモノクローナル抗体43-9Fの免疫染色を検討した研究。胎児性癌と卵黄嚢腫瘍の両方で陽性を示したが、両者の鑑別には有用でないと結論された。上皮内癌の検出にはPLAP染色と光学顕微鏡の併用がより優れており、胎児性癌が上皮内癌から直接発生する可能性も示唆された。",
@@ -30186,11 +30192,15 @@
     "relevance_note": "類上皮性トロホブラスト腫瘍という妊娠性絨毛性腫瘍が主題であるため。",
     "relevance_reviewed_at": "2026-10-10T14:55:32+00:00",
     "attrs": {
-      "si": "other_extragonadal",
+      "si": "multiple",
       "sx": "female",
+      "tr": [
+        "surgery"
+      ],
       "n": 14,
       "th": [
-        "pathology_molecular"
+        "pathology_molecular",
+        "prognosis"
       ]
     }
   },
@@ -35674,7 +35684,7 @@
     "doi": "10.1200/JCO.1997.15.2.594",
     "url": "",
     "tags": [
-      "SR・MA"
+      "観察研究"
     ],
     "summary_en": "This 1997 collaborative analysis of 5,202 non-seminomatous and 660 seminoma patients with metastatic germ cell tumours identified independent adverse factors, including mediastinal primary site, elevated AFP, hCG and LDH, and non-pulmonary visceral metastases. Integrating these yielded good, intermediate and poor prognosis groups, with 5-year survival of 91%, 79% and 48%, respectively. The International Germ Cell Consensus Classification provides a simple, clinically applicable framework for risk-based treatment decisions and for designing and reporting clinical trials.",
     "summary_ja": "転移性胚細胞腫瘍の大規模国際共同解析により、予後不良因子(縦隔原発、AFP・hCG・LDHの高値、非肺内臓転移)を同定した。これらを統合し、予後良好・中間・不良の3群に分類した。5年生存率はそれぞれ91%、79%、48%であり、臨床試験や治療判断に用いる国際的な分類として提案された。",
@@ -37518,7 +37528,7 @@
     "doi": "10.1046/j.1464-410x.1997.00027.x",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "Seven men who underwent orchiectomy for bilateral testicular cancer received intramuscular testosterone every three weeks. Plasma testosterone fell sixfold between injections, with levels below normal in many patients. Adverse effects such as irritability, sweating, and loss of libido occurred at the end of the injection interval. Sexual function measures such as nocturnal penile tumescence and visual erotic stimulation did not correlate with testosterone levels, suggesting that fluctuating hormone levels mainly affect subjective psychological symptoms.",
     "summary_ja": "両側精巣がんで精巣摘除術を受けた男性7例にテストステロンを筋注し、性ホルモン値と性機能を検討した。注射間隔で血中テストステロンは大きく低下し、注射直前には不快症状や性欲低下が出現した。性機能の客観的指標は血中濃度と相関せず、主に主観的症状に影響したと考えられる。",
@@ -37533,6 +37543,12 @@
       "si": "testis",
       "sx": "male",
       "ag": "adult",
+      "hi": [
+        "gct_nos"
+      ],
+      "tr": [
+        "surgery"
+      ],
       "n": 7,
       "th": [
         "late_effects",
@@ -38330,7 +38346,7 @@
     "doi": "10.1007/BF01037927",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Short-term cell cultures were established from primary testicular germ cell tumors and from retroperitoneal metastases after chemotherapy, to detect viable tumor cells by measuring beta-hCG and AFP in culture supernatants. Supernatant marker levels exceeded serum levels in untreated primary tumors. Among 12 post-chemotherapy patients with normal serum markers, three cultures showed elevated markers and all three progressed. The nine patients without elevation remained in complete remission.",
     "summary_ja": "精巣胚細胞腫瘍の原発巣と化学療法後の後腹膜転移から短期細胞培養を作成し、培養上清中のβ-hCGとαフェトプロテイン(AFP)を測定した。化学療法後12例中3例で上清マーカーが上昇し、いずれも進行した。上昇がなかった9例は完全寛解を維持した。",
@@ -42236,8 +42252,8 @@
       ],
       "n": 243,
       "th": [
-        "fertility",
-        "late_effects"
+        "late_effects",
+        "fertility"
       ]
     }
   },
@@ -42736,7 +42752,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This analysis of 322 primary mediastinal germ cell tumors emphasizes teratomatous lesions. Nearly all patients were men, with a mean age of 40 years. Teratomas were most common (138 cases), followed by seminomas (120). Yolk sac tumors predominated among nonseminomatous, non-teratomatous types. Most patients with staging data were in stage I. The authors propose a histopathologic classification and a clinical staging scheme based on extent and location, which may help predict outcome and guide therapy.",
     "summary_ja": "縦隔原発の胚細胞腫瘍322例を、奇形腫病変を中心に解析した。ほぼ全例が男性であった。奇形腫(138例)が最も多く、次いでセミノーマ(120例)であった。非セミノーマ性で奇形腫を含まない型では卵黄嚢腫瘍が多かった。病変の範囲と部位に基づく組織学的分類と臨床病期分類を提案し、予後予測や治療選択に役立つ可能性がある。",
@@ -42764,10 +42780,9 @@
       "n": 322,
       "th": [
         "pathology_molecular",
-        "epidemiology",
-        "prognosis"
-      ],
-      "st": "retrospective_cohort"
+        "prognosis",
+        "epidemiology"
+      ]
     }
   },
   {
@@ -42806,7 +42821,6 @@
       ],
       "n": 120,
       "th": [
-        "epidemiology",
         "pathology_molecular",
         "prognosis"
       ]
@@ -42846,13 +42860,18 @@
         "yolk_sac_tumor",
         "embryonal_carcinoma",
         "choriocarcinoma",
-        "mixed_gct"
+        "mixed_gct",
+        "nonseminomatous_gct"
+      ],
+      "tr": [
+        "chemotherapy",
+        "radiotherapy"
       ],
       "n": 64,
       "th": [
-        "epidemiology",
         "pathology_molecular",
-        "prognosis"
+        "prognosis",
+        "epidemiology"
       ]
     }
   },
@@ -47198,7 +47217,7 @@
     "doi": "10.1016/S0090-4295(97)00458-5",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This study reviews 23 patients with metastatic testicular cancer and elevated tumor markers after cisplatin-based induction chemotherapy who underwent postchemotherapy retroperitoneal lymph node dissection instead of salvage chemotherapy. Seven had teratoma only and two had necrosis only; nine of these remained disease-free. Among six with cancer in the resected specimen, outcomes were poorer, though some were cured. The authors conclude that selected patients may avoid salvage chemotherapy with surgery alone.",
     "summary_ja": "初回化学療法後も腫瘍マーカーが上昇した転移性精巣がん23例を検討しました。奇形腫のみ、または壊死のみであった9例は無病生存を続けました。切除標本にがんが残った6例の予後は不良でした。選択された患者では、救援化学療法を避けて手術のみで治癒が得られる可能性が示唆されています。",
@@ -48813,7 +48832,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study examined p53 protein expression and tumor proliferation (Ki-67 and PCNA) in 26 patients with seminomatous and nonseminomatous testicular germ cell tumors, comprising 45 tumors or components. p53 positivity was high in embryonal carcinoma (91%) and yolk sac tumor (38%), while seminoma and most mature and immature teratomas were focally or rarely positive. Proliferation indices were highest in embryonal carcinoma and yolk sac tumor. p53 expression correlated with proliferation and aggressive histology but showed no clear relation to clinical stage or outcome in this small series.",
     "summary_ja": "精巣胚細胞腫瘍26例（45腫瘍・成分）を対象に、p53発現と増殖活性（Ki-67・PCNA）を検討した研究。胎児性癌と卵黄嚢腫瘍でp53陽性率と増殖指数が高く、侵襲性の高い組織型と相関した。臨床病期や転帰との明確な関連は、小規模なシリーズでは認められなかった。",
@@ -49466,7 +49485,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective review of 15 patients with primary pure testicular teratoma treated over 15 years examines natural history and management. Metastases developed in 6 of 14 followed-up patients, all confined to the retroperitoneum, and some metastases contained yolk sac tumour as well as teratoma. Relapse was uncommon in stage I patients under surveillance, but the authors conclude management should follow that of other nonseminomatous tumours, with an excellent prognosis.",
     "summary_ja": "精巣原発純粋奇形腫の15例を15年間にわたり検討した後方視的研究です。追跡可能な14例中6例に後腹膜転移が生じ、一部では卵黄嚢腫瘍成分も含まれていました。病期Iでの再発は少なく、治療は他の非セミノーマ性胚細胞腫瘍に準じるとされています。",
@@ -51642,9 +51661,9 @@
       "n": 7,
       "th": [
         "epidemiology",
+        "surgery",
         "chemotherapy",
         "radiotherapy",
-        "surgery",
         "prognosis"
       ]
     }
@@ -52316,7 +52335,7 @@
         "seminoma_germinoma",
         "nonseminomatous_gct"
       ],
-      "n": 1136,
+      "n": 232,
       "th": [
         "epidemiology"
       ],
@@ -53606,7 +53625,8 @@
       "n": 26,
       "th": [
         "surgery"
-      ]
+      ],
+      "ln": "mixed"
     }
   },
   {
@@ -55744,8 +55764,8 @@
       ],
       "n": 39,
       "th": [
-        "chemotherapy",
         "surgery",
+        "chemotherapy",
         "radiotherapy"
       ],
       "ln": "neoadjuvant"
@@ -57926,6 +57946,7 @@
     "relevance_reviewed_at": "2026-10-10T15:50:29+00:00",
     "attrs": {
       "si": "multiple",
+      "ig": "poor",
       "hi": [
         "gct_nos"
       ],
@@ -59883,13 +59904,13 @@
         "nonseminomatous_gct"
       ],
       "tr": [
+        "surgery",
         "observation"
       ],
       "n": 352,
       "th": [
         "epidemiology",
-        "prognosis",
-        "surveillance"
+        "prognosis"
       ],
       "st": "retrospective_cohort"
     }
@@ -61955,7 +61976,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective single-institution series reviewed 283 consecutive mature cystic teratomas of the ovary treated at National Taiwan University Hospital from 1988 to 1993. Mature cystic teratoma accounted for 32.6% of primary ovarian neoplasms, with a mean age of 35.4 years. Pain was the most common complaint, and 16.6% of cysts were found incidentally. Torsion (9.2%) was the most frequent complication. Malignant transformation, usually to squamous cell carcinoma, occurred in 0.7% of cases, and the authors note it is more common in postmenopausal women with a poorer prognosis.",
     "summary_ja": "1988〜1993年に国立台湾大学病院で手術を受けた卵巣成熟嚢胞性奇形腫283例の後方視的研究です。原発性卵巣腫瘍の32.6%を占め、平均年齢は35.4歳でした。主訴は疼痛が最多で、16.6%は無症状で発見されました。合併症では捻転が9.2%と最も多く、悪性転化は0.7%（扁平上皮癌）でした。悪性転化は閉経後女性に多く、予後は不良とされています。",
@@ -62475,6 +62496,7 @@
     "relevance_note": "予後良好な転移性非セミノーマ性胚細胞腫瘍に対し、シスプラチン併用療法とカルボプラチン併用療法をランダム化比較した臨床試験であり、胚細胞腫瘍の化学療法が主題である。",
     "relevance_reviewed_at": "2026-10-10T15:42:10+00:00",
     "attrs": {
+      "si": "testis",
       "sx": "male",
       "ig": "good",
       "hi": [
@@ -74362,6 +74384,7 @@
         "surgery",
         "radiotherapy"
       ],
+      "ln": "mixed",
       "ep": "response_rate",
       "ph": "II"
     }
@@ -76806,7 +76829,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "A Vietnamese clinical study evaluated a modified scoring system to preoperatively distinguish choriocarcinoma from invasive mole in gestational trophoblastic neoplasia. A retrospective analysis of 122 patients was followed by a prospective evaluation of 151 surgical patients, comparing the JSOG system with the modified TUDU hospital system. The modified system showed high specificity (94.2%) for choriocarcinoma and a low false-negative rate, supporting its diagnostic value.",
     "summary_ja": "妊娠性絨毛性腫瘍の患者で、絨毛癌と侵入奇胎を術前に鑑別するための改変診断スコアリングシステムをベトナムで評価した。後方視的解析122例と前向き解析151例で、JSOG法と比較した。改変法は絨毛癌に対する特異度が94.2%と高く、鑑別診断に有用であった。",
@@ -78301,7 +78324,7 @@
     "doi": "10.1002/1097-0142(19950401)75:7<1663::aid-cncr2820750717>3.0.co;2-o",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Many nonseminomatous germ cell tumors produce elevated serum alpha-fetoprotein, which is used for diagnosis and monitoring. This study used isoelectric focusing and immunoblotting to examine AFP variants in nine patients with nonseminomatous GCTs, five pregnant women and five patients with hepatocellular carcinoma. Patients with GCTs showed a consistent, distinct pattern of AFP bands, different from HCC and late pregnancy. Serial sampling showed that total and malignant AFP levels changed in parallel during treatment.",
     "summary_ja": "非セミノーマ性胚細胞腫瘍の多くは血清αフェトプロテイン(AFP)を高値に示し、診断と治療効果判定に用いられる。本研究では等電点電気泳動で、非セミノーマ性胚細胞腫瘍患者9例のAFP変異体を、妊婦5例および肝細胞癌5例と比較した。胚細胞腫瘍では一貫した特異的なバンドパターンが認められ、治療中の総AFPと悪性由来AFPは並行して変化した。",
@@ -78705,7 +78728,7 @@
     "doi": "10.1046/j.1525-1438.1994.04010029.x",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This 20-year single-institution series of 36 patients with ovarian malignant germ cell tumors reports that endodermal sinus tumor was most common, followed by immature teratoma, dysgerminoma, and mixed germ cell tumor. Surgical staging changed the stage in 10 of 31 patients. Most patients were alive without disease at a median follow-up of 47 months. Combination chemotherapy substantially improved prognosis, and second-look laparotomy identified patients needing additional therapy. Fertility-preserving surgery was feasible in most patients.",
     "summary_ja": "卵巣の悪性胚細胞腫瘍36例を20年間にわたり後方視的に検討した報告です。卵黄嚢腫瘍が最も多く、次いで未熟奇形腫、ディスジャーミノーマでした。手術による病期分類で31例中10例の病期が変更されました。多剤併用化学療法により予後は大きく改善し、大半の患者が無病生存しています。妊孕性温存手術も多くの症例で可能でした。",
@@ -79678,7 +79701,7 @@
     "doi": "10.1093/oxfordjournals.annonc.a058797",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "A single-institution retrospective review of 43 females with ovarian and extragonadal malignant germ cell tumors treated from 1978 to 1992. Histologies included dysgerminoma, yolk sac tumor, immature teratoma, and mixed tumors. Most ovarian tumors were treated with cisplatin-based chemotherapy (PVB or BEP), and unilateral oophorectomy preserved fertility without compromising cure. Ten-year overall survival was 89%, with poorer outcomes in yolk sac tumor, AFP above 1000 ng/ml, and older age. Extragonadal tumors, including pineal cases, had lower event-free survival.",
     "summary_ja": "1978〜1992年に当施設で治療した女性の卵巣および性腺外悪性胚細胞腫瘍43例の後方視的検討です。卵巣腫瘍ではシスプラチン併用化学療法により良好な成績が得られ、片側卵巣摘出で妊孕性を温存しても治癒を損なわないことが示されました。予後不良因子として卵黄嚢腫瘍、高AFP、高年齢が挙げられています。",
@@ -79958,7 +79981,7 @@
     "doi": "10.1002/1097-0142(19940601)73:11<2843::aid-cncr2820731130>3.0.co;2-d",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Platinum-DNA adducts were measured in leukocytes of 36 patients with germ cell tumors receiving cisplatin-based chemotherapy, using atomic absorption spectrometry and an ELISA. Three regimens were compared: cisplatin with etoposide, carboplatin with etoposide, and VAB-6 with or without high-dose therapy. Adducts rose after each cycle and persisted for 4 to 8 weeks after therapy. Contrary to earlier studies, adduct levels did not correlate with favorable clinical response. The authors attribute differences between studies to variations in platinum analogue, dose, schedule, and sampling timing.",
     "summary_ja": "胚細胞腫瘍患者36例を対象に、白血球中の白金-DNA付加体を原子吸光分析法とELISAで測定した研究です。付加体量は投与レジメンにより異なりましたが、治療反応とは相関しませんでした。過去の報告との不一致は、白金製剤、用量、投与スケジュール、採血時期の違いによると考察されています。",
@@ -84793,7 +84816,7 @@
       "si": "multiple",
       "sx": "mixed",
       "hi": [
-        "seminoma_germinoma"
+        "gct_nos"
       ],
       "tr": [
         "chemotherapy",
@@ -84802,8 +84825,7 @@
       "n": 51,
       "th": [
         "diagnosis_imaging"
-      ],
-      "ln": "mixed"
+      ]
     }
   },
   {
@@ -88464,9 +88486,6 @@
         "seminoma_germinoma",
         "nonseminomatous_gct",
         "embryonal_carcinoma"
-      ],
-      "tr": [
-        "surgery"
       ],
       "n": 152,
       "th": [
@@ -92989,7 +93008,7 @@
     "doi": "10.1111/j.1471-0528.1994.tb13620.x",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This 16-year retrospective review examined persistent gestational trophoblastic tumor after partial hydatidiform mole in 207 women, of whom six had partial mole as the antecedent pregnancy. Two developed pulmonary metastases, and none developed choriocarcinoma. Five of six achieved remission with chemotherapy, and one with hysterectomy. DNA ploidy was triploid in three and diploid in two. The authors conclude that partial mole can be malignant, that follow-up of serum beta-hCG and early chest X-ray are needed.",
     "summary_ja": "部分胞状奇胎を先行妊娠とする持続性妊娠性絨毛性腫瘍6例を16年間にわたり後方視的に検討。2例で肺転移を生じ、5例は化学療法で寛解した。部分胞状奇胎も悪性化しうるため、β-hCGのフォローアップと早期の胸部X線検査が必要と結論づけている。",
@@ -94212,14 +94231,11 @@
       "sx": "male",
       "ag": "adult",
       "hi": [
-        "gct_nos",
-        "seminoma_germinoma",
-        "embryonal_carcinoma"
+        "gct_nos"
       ],
       "tr": [
         "chemotherapy"
       ],
-      "n": 190,
       "th": [
         "chemotherapy"
       ],
@@ -96517,7 +96533,7 @@
     "doi": "10.1002/1097-0142(19930615)71:12<4118::aid-cncr2820711251>3.0.co;2-h",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Immunoperoxidase staining compared EGF and EGF receptor expression across hydatidiform mole, invasive mole, and choriocarcinoma tissues. Most moles stained intensely, most choriocarcinomas weakly, and invasive moles were intermediate. Expression decreased with progression from benign to malignant trophoblastic disease. The authors suggest EGF acts in an autocrine-paracrine manner, and that reduced EGF signaling accompanies the malignant transformation of trophoblasts.",
     "summary_ja": "胞状奇胎、侵入奇胎、絨毛癌の組織でEGFおよびEGF受容体の発現を免疫組織化学で比較した研究である。良性から悪性へ進むにつれて発現は低下し、侵入奇胎はその中間を示した。EGFは自己分泌・傍分泌的に作用し、その発現低下が栄養膜細胞の悪性転化に関与する可能性が示された。",
@@ -97549,6 +97565,7 @@
     "relevance_reviewed_at": "2026-10-10T17:18:18+00:00",
     "attrs": {
       "sx": "male",
+      "ig": "poor",
       "hi": [
         "gct_nos"
       ],
@@ -100145,7 +100162,7 @@
     "doi": "10.1097/00004347-199310000-00008",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This clinicopathologic study reviews 54 struma ovarii cases, divided into 41 proliferative and 13 malignant lesions. Proliferative struma showed densely packed follicles or papillary structures but no unequivocal malignant features, and none developed metastases or recurrence. Malignant struma ovarii displayed classic thyroid carcinoma features, and one patient had persistent peritoneal disease without distant metastases. The authors propose strict criteria for diagnosing malignancy, which would make the diagnosis less frequent.",
     "summary_ja": "卵巣甲状腺腫54例を検討した病理組織学的研究である。増殖性卵巣甲状腺腫41例では悪性所見は確認されず、再発や転移もなかった。悪性卵巣甲状腺腫13例は甲状腺癌の典型的所見を示し、1例で腹膜病変が持続した。悪性と診断する基準を厳格化すべきと提言している。",
@@ -103633,19 +103650,19 @@
     "relevance_note": "hCG産生セミノーマに対する術後放射線療法の予後を検討した研究で、セミノーマの治療と腫瘍マーカーに直接関わるため。",
     "relevance_reviewed_at": "2026-10-10T17:08:45+00:00",
     "attrs": {
-      "si": "testis",
-      "sx": "male",
       "ag": "adult",
       "hi": [
         "seminoma_germinoma"
       ],
       "tr": [
+        "surgery",
         "radiotherapy",
         "chemotherapy"
       ],
       "n": 132,
       "th": [
         "radiotherapy",
+        "chemotherapy",
         "prognosis"
       ],
       "st": "retrospective_cohort"
@@ -112799,7 +112816,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This Japanese study used flow cytometry to measure nuclear DNA content in 76 patients with testicular germ cell tumors, including adult seminomas, adult nonseminomatous tumors and prepubertal tumors. Adult tumors were almost uniformly aneuploid, whereas prepubertal tumors were euploid, supporting a different pathogenesis. Adult nonseminomatous tumors had lower DNA indices than pure seminomas, and lower indices with DNA heterogeneity appeared linked to advanced disease. The authors suggest these parameters may have prognostic relevance for adult nonseminomatous tumors.",
     "summary_ja": "精巣胚細胞腫瘍76例の核DNA量をフローサイトメトリーで解析した研究。成人例はほぼ全例が異数性で、思春期前の例は倍数性を示し、発生機序の違いが示唆された。成人の非セミノーマ性腫瘍はDNA指数が低く、DNA不均一性を伴う例は進行例に多かった。予後因子としての意義が示唆されている。",
@@ -122429,13 +122446,12 @@
     "relevance_reviewed_at": "2026-10-10T18:06:34+00:00",
     "attrs": {
       "th": [
+        "diagnosis_imaging",
         "surgery",
         "surveillance",
-        "chemotherapy",
-        "prognosis",
-        "qol",
         "fertility",
-        "diagnosis_imaging"
+        "prognosis",
+        "qol"
       ]
     }
   },
@@ -125181,7 +125197,7 @@
     "doi": "10.1002/mpo.2950190405",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This report describes 63 pediatric patients with germ cell tumors, mostly ovarian and testicular, plus presacral, mediastinal, and other extragonadal sites. It details symptoms, histology, staging, markers, treatment protocols, and responses. Cure rates were 100% for stage I ovarian and testicular tumors, falling to 82% in stage III and 75% in stage IV. Immature teratoma histology, particularly the neural type at grades II and III, had the worst prognosis. The authors advocate aggressive multimodal therapy for advanced disease and marker-guided wait-and-see management for selected stage I patients.",
     "summary_ja": "小児の胚細胞腫瘍63例(卵巣・精巣が中心、性腺外も含む)を検討した。卵巣・精巣の病期I例の治癒率は100%、病期IIIで82%、病期IVで75%であった。未熟奇形腫の組織型、特に神経型のグレードII・IIIは予後不良であった。進行例には手術、放射線療法、化学療法の併用を推奨し、一部の病期I例では腫瘍マーカーを追跡しながら待機的観察を行う方針を示している。",
@@ -125258,7 +125274,7 @@
     "doi": "10.1016/0277-5379(91)90166-b",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "This report follows 127 men with previously untreated nonseminomatous germ cell tumours of the testis treated with BEP chemotherapy from 1979 to 1986. With median follow-up of 65 months, five-year survival was 87.2%. Outcome correlated with tumour volume and serum AFP and beta-HCG levels. Sixty-two percent achieved complete response with chemotherapy alone, and 18% failed or relapsed. Bleomycin pneumonitis occurred in 13%, and azoospermia was found in 20% of men tested, though 21 men fathered children. BEP is standard for low-risk metastatic disease, while advanced disease requires more intensive therapy.",
     "summary_ja": "1979〜1986年に精巣非セミノーマ性胚細胞腫瘍127例にBEP化学療法を行い、中央値65か月の長期フォローアップ結果をまとめた。5年全生存率は87.2%で、腫瘍量と血清マーカー値が予後と関連した。化学療法単独で完全奏効が得られたのは62%であった。ブレオマイシン肺炎は13%に、精液検査で無精子症が20%に認められた。低リスクの転移(性)非セミノーマ性胚細胞腫瘍には標準治療となるが、進行例にはより強力な治療が必要とされる。",
@@ -149997,7 +150013,7 @@
     "doi": "10.1016/S1083-3188(00)86617-6",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective chart review of 52 premenarchal girls who underwent ovarian surgery at a single institution from 1980 to 1996 examines indications and pathology. Torsion was the most common diagnosis, and malignancies accounted for 9.6 percent. Pathology included teratomas, a mixed germ cell neoplasm, and a gonadoblastoma among many benign and other lesions. The authors recommend considering cystectomy over oophorectomy when appropriate, given the low malignancy rate in this population.",
     "summary_ja": "1980年から1996年に卵巣手術を受けた前思春期女児52例を後方視的に検討した研究である。最も多い術後診断は卵巣捻転であり、悪性腫瘍は9.6%であった。病理では奇形腫、混合型胚細胞腫瘍、性腺芽細胞腫が含まれるが、大半は良性病変やその他の病変である。悪性例が少ないため、適切な場合は卵巣全摘より嚢腫摘出術を考慮すべきと結論している。",
@@ -159807,6 +159823,9 @@
       "si": "ovary",
       "sx": "female",
       "ag": "mixed",
+      "tr": [
+        "surgery"
+      ],
       "n": 80,
       "th": [
         "diagnosis_imaging",
@@ -162060,7 +162079,7 @@
     "doi": "10.1093/oxfordjournals.humrep.a137539",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This study reports IVF and embryo transfer outcomes using cryopreserved and thawed sperm from 10 patients (12 cycles) with malignancies, including seminoma and testicular carcinoma. Fertilization occurred when swim-up recovered sufficient motile sperm, and the fertilization rate of preovulatory oocytes was 60%. Four patients achieved pregnancy. Patients with testicular neoplasms had the poorest outcomes, suggesting impaired gametogenesis in the unaffected testis. Sperm banking followed by IVF and embryo transfer may help preserve reproductive capacity in patients with malignancy.",
     "summary_ja": "精巣腫瘍を含む悪性疾患患者10例(12周期)で、凍結融解精子を用いた体外受精・胚移植を行った。受精率は排卵前卵子の60%で、4例が妊娠に至った。精巣腫瘍患者の成績は最も不良で、非罹患精巣の配偶子形成機能低下が示唆された。精子バンクと体外受精・胚移植は、悪性疾患患者の生殖能力の温存に役立つ可能性がある。",

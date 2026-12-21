@@ -156,7 +156,7 @@ def schema_for(design):
 
 def prompt_for(design, rows):
     _, kind, with_core = DESIGNS[design]
-    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"][:2500]} for r in rows]
+    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"]} for r in rows]
     return (
         f"Each paper below is a germ cell tumor paper whose study design was judged to be: {design}. " + RULES
         + (CORE_NOTE if with_core else "") + (SPECIFIC_NOTE[kind] if kind else "") + THEME_NOTE
