@@ -53,7 +53,7 @@ SCHEMA = {
 
 
 def prompt_for(rows):
-    payload = [{"pmid": r["pmid"], "title": r["title"] or "", "abstract": (r["abstract"] or "")[:1800]} for r in rows]
+    payload = [{"pmid": r["pmid"], "title": r["title"] or "", "abstract": (r["abstract"] or "")} for r in rows]
     return (
         "For each paper (about germ cell tumors), decide where the tumor that is the paper's main subject ARISES.\n"
         "- cns_primary: the main subject is a germ cell tumor that arises primarily in the central nervous system -- "

@@ -100,7 +100,7 @@ def candidates(db_dir, status="needs_review", only=None):
         for pmid, title, abstract, tags in conn.execute(f"SELECT pmid, title, abstract, ai_tags FROM papers WHERE {where}"):
             if only is not None and str(pmid) not in only:
                 continue
-            rows.append({"pmid": str(pmid), "title": title or "", "abstract": (abstract or "")[:2500], "design": design_of(tags)})
+            rows.append({"pmid": str(pmid), "title": title or "", "abstract": (abstract or ""), "design": design_of(tags)})
         conn.close()
     return rows
 

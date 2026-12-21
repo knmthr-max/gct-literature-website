@@ -93,7 +93,7 @@ def rows_for(db_dir, site_papers=None):
 
 
 def prompt_for(rows):
-    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"][:2500]} for r in rows]
+    payload = [{"pmid": r["pmid"], "title": r["title"], "abstract": r["abstract"]} for r in rows]
     return (
         "Each paper below is (tagged as) a case report or case series about germ cell tumors. Extract the patient "
         "attributes that the TITLE/ABSTRACT STATE EXPLICITLY. Never guess: use unknown / null when not stated.\n"
