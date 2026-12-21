@@ -407,7 +407,7 @@
     "doi": "10.1002/1097-0142(19900501)63:9<1657::aid-cncr2820630902>3.0.co;2-8",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "The UK Children's Cancer Study Group reviewed 126 children with malignant germ cell tumors treated between 1979 and 1987. Testicular tumors and Stage I disease were largely cured by orchidectomy alone. The initial LDVAC regimen was ineffective and PVB caused unacceptable toxicity, while high-dose VAC and BEP achieved 5-year survival of about 84 to 87%. Serial AFP monitoring was valuable for assessing response and detecting recurrence.",
     "summary_ja": "1979〜1987年に登録された悪性胚細胞腫瘍の小児126例を解析した英国の多施設研究である。精巣腫瘍や病期Iは精巣摘除術のみで多くが治癒した。初回のLDVAC療法は無効で、PVB療法は許容できない毒性を示した。一方、大量VAC療法やBEP療法では5年生存率が約84〜87%に達し、連続的なAFP測定は治療効果判定と再発の早期発見に有用であった。",
@@ -431,12 +431,11 @@
       ],
       "n": 126,
       "th": [
-        "surgery",
         "chemotherapy",
-        "surveillance",
-        "prognosis"
-      ],
-      "ep": "OS"
+        "surgery",
+        "prognosis",
+        "epidemiology"
+      ]
     }
   },
   {
@@ -2817,7 +2816,7 @@
     "doi": "10.1016/0046-8177(89)90047-6",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "症例報告・集積"
     ],
     "summary_en": "This ultrastructural study compares ten trophoblastic tumors: seven classical choriocarcinomas, two atypical choriocarcinomas and one placental-site trophoblastic tumor (PSTT). Classical choriocarcinomas showed cytotrophoblasts and syncytiotrophoblasts, while atypical tumors were dominated by intermediate trophoblasts. PSTT contained intermediate trophoblasts with paranuclear filaments absent from choriocarcinoma and no cytotrophoblasts. All tumors showed hCG and placental lactogen immunoreactivity, indicating functional homology despite ultrastructural differences.",
     "summary_ja": "絨毛癌7例、非定型絨毛癌2例、胎盤部トロホブラスト腫瘍1例の超微細構造を比較した研究です。典型的絨毛癌では細胞性・合胞体性栄養膜細胞が見られ、非定型例では中間型トロホブラストが主体でした。胎盤部トロホブラスト腫瘍は核周囲フィラメントを持つ中間型トロホブラストから成り、細胞性栄養膜細胞を欠きました。全腫瘍でhCGと胎盤性ラクトゲンに陽性を示し、機能的な類似性が示されました。",
@@ -18337,8 +18336,7 @@
         "chemotherapy",
         "surveillance",
         "fertility",
-        "prognosis",
-        "diagnosis_imaging"
+        "prognosis"
       ]
     }
   },
@@ -25218,7 +25216,7 @@
     "doi": "10.1210/endo-120-2-549",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "The authors developed monoclonal immunoradiometric assays for hCG, alpha-hCG, and beta-hCG and used them to study early pregnancy, normal gestation, and choriocarcinoma. Choriocarcinoma showed serum beta-hCG 3 to 100 times higher than pregnancy maxima and exceptionally high beta-hCG to hCG ratios. In 178 patients with nontrophoblastic tumors, ectopic subunit production was rare and hCG was not detected. The authors conclude these markers are not useful for nontrophoblastic tumors.",
     "summary_ja": "モノクローナル免疫放射定量法で妊娠経過と絨毛癌のhCG、αhCG、βhCGを測定した研究です。絨毛癌では血清β-hCGが妊娠時最大値の3〜100倍で、β-hCG/hCG比も極めて高値でした。非栄養膜性腫瘍178例では異所性産生は稀で、マーカーとしての有用性は低いと結論されました。",
@@ -27606,7 +27604,7 @@
     "doi": "10.1097/00000478-198709000-00005",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Immunohistochemical study of 124 germ cell tumors and 11 gestational choriocarcinomas for placental markers hCG, hPL, PSG1, and cytokeratin. Trophoblastic-type cells were found in 40 cases, including all choriocarcinomas and choriocarcinomatous foci in mixed tumors, as well as some embryonal carcinomas and seminomas. Large mononuclear cells reactive for these markers appeared across histologies. The authors propose that these cells are equivalent to the intermediate trophoblast of normal placenta and of gestational trophoblastic neoplasms.",
     "summary_ja": "胚細胞腫瘍124例と妊娠性絨毛癌11例を、胎盤マーカーおよびサイトケラチンで免疫染色した。栄養膜様細胞は40例に認められ、全例の絨毛癌や混合型胚細胞腫瘍の絨毛癌成分、一部の胎児性癌とセミノーマに存在した。大型単核細胞は各組織型でマーカー陽性を示した。正常胎盤の中間栄養膜細胞と同等とみなす考えを提唱している。",
@@ -28178,7 +28176,7 @@
     "doi": "10.1016/s0022-5347(17)43652-4",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "This 1987 surveillance study followed 85 patients with clinical stage I nonseminomatous testicular germ cell tumors after orchiectomy alone, without retroperitoneal lymphadenectomy. Relapse occurred in 27%, mostly retroperitoneal, and lung metastases appeared earlier. AFP and hCG elevations preceded imaging findings in only 35% of relapses. Embryonal carcinoma and other features predicted relapse, but no clear criteria emerged for selecting adjuvant treatment, and retroperitoneal follow-up was difficult.",
     "summary_ja": "1987年の本サーベイランス研究では、臨床病期I非セミノーマ性精巣胚細胞腫瘍の85例を精巣摘除術のみで経過観察した。27%に再発を認め、多くは後腹膜再発で、肺転移はより早期に出現した。αフェトプロテインおよびhCGの上昇が画像所見に先行したのは35%のみであった。胎児性癌などの因子が再発を予測したが、補助治療の選択基準は明確にならず、後腹膜の経過観察は困難であった。",
@@ -38146,7 +38144,7 @@
     "doi": "10.1002/1097-0142(19870315)59:6<1214::aid-cncr2820590631>3.0.co;2-z",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This 1987 Philadelphia series reviewed 18 children and adolescents treated for malignant ovarian tumors, mostly endodermal sinus tumors and embryonal carcinomas, with dysgerminomas also included. Patients with endodermal sinus tumors treated with surgery and cisplatin-based chemotherapy generally fared better than those with earlier regimens, while adriamycin was associated with cardiac deaths. Children with embryonal carcinoma did well after surgery with or without chemotherapy. The authors recommend cisplatin, bleomycin, vinblastine and actinomycin-based chemotherapy after surgery, consider radiation therapy of limited use, and advise against routine adriamycin.",
     "summary_ja": "1987年のフィラデルフィアの小児18例の解析。卵黄嚢腫瘍が最多で、外科切除後のシスプラチン含有化学療法で成績が改善した一方、アドリアマイシンは心不全死の原因となった。PBVbとACによる術後化学療法を推奨し、放射線療法は限定的とする。",
@@ -40239,7 +40237,7 @@
     "doi": "10.1016/0002-9343(86)90255-x",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "This report describes 100 patients with advanced mixed germ cell tumors treated with cyclic CISCAII/VBIV chemotherapy. The regimen achieved 89% continuous disease-free status, and 32 patients who underwent exploratory surgery after two courses showed no viable cancer. High serum beta-hCG was the strongest prognostic factor, followed by Samuels staging and extragonadal origin. Toxicity was substantial, with frequent leukopenic fever, but long-term complications were uncommon. The authors conclude that CISCAII/VBIV is superior to PVB, particularly for high-risk patients.",
     "summary_ja": "進行した混合型胚細胞腫瘍の100例にCISCAII/VBIVの周期的化学療法を行った。89%が持続的無病状態を達成し、探索的手術を受けた32例では生存腫瘍は認められなかった。血清hCGβサブユニット高値が最も強い予後因子であった。PVB療法より優れており、特に高リスク例で有用と結論されている。",
@@ -41078,7 +41076,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This 1986 Japanese study reviewed 30 patients with nonseminomatous testicular tumor treated from 1968 to 1985. AFP was elevated in 86.4% and hCG-beta in 73.7% of evaluated patients. Pretreatment hCG-beta helped identify choriocarcinoma elements, but outcomes in advanced disease depended mainly on metastasis extent. Stage I patients treated with radical orchiectomy and RPLND had low recurrence. Cisplatin-based chemotherapy raised five-year survival to 40% in advanced patients, though bulky disease may need cytoreductive surgery.",
     "summary_ja": "1968〜1985年に治療された精巣非セミノーマ性腫瘍30例の治療成績を検討した研究です。αフェトプロテイン(AFP)は評価例の86.4%、hCG-βは73.7%で陽性でした。治療前hCG-βは絨毛癌成分の推定に有用でした。病期I症例は根治的精巣摘除術と後腹膜リンパ節郭清で再発率が低く、シスプラチン併用化学療法により進行例の5年生存率は40%に改善しました。",
@@ -41103,8 +41101,8 @@
       "n": 30,
       "th": [
         "surgery",
-        "chemotherapy",
         "radiotherapy",
+        "chemotherapy",
         "prognosis"
       ]
     }
@@ -53303,7 +53301,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "総説"
     ],
     "summary_en": "This 1985 Semin Oncol review describes incorporating VP-16 (etoposide) into first-line regimens for malignant germ cell tumors and gestational choriocarcinoma, including POMB and ACE alternation. In 112 male patients, survival was 87%, and patients with brain metastases achieved durable remission without surgery or radiotherapy. Drug-resistant patients responded to EP/OMB, and gestational choriocarcinoma results are reported by risk group. The authors recommend early VP-16 use rather than reserving it for relapse.",
     "summary_ja": "悪性胚細胞腫瘍と妊娠性絨毛癌の初回化学療法に、エトポシド(VP-16)を組み込んだレジメンの成績をまとめた総説です。男性胚細胞腫瘍112例の生存率は87%でした。脳転移例も手術や放射線療法なしで持続的寛解が得られています。初回からのVP-16使用が推奨されています。",
@@ -56488,9 +56486,10 @@
     "relevance_reviewed_at": "2026-10-10T20:03:23+00:00",
     "attrs": {
       "th": [
-        "diagnosis_imaging",
+        "epidemiology",
         "pathology_molecular",
-        "epidemiology"
+        "diagnosis_imaging",
+        "surveillance"
       ]
     }
   },
@@ -59753,7 +59752,7 @@
     "doi": "10.1016/S0344-0338(85)80148-5",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Twenty-one childhood immature teratomas, including two monodermal malignant teratomas, were reviewed. Sites included ovary, sacrococcygeal region, testis, and mediastinum. Immature neuroectodermal components were the main immature tissue. Grade 3 malignancy occurred mostly in young children with tridermal tumors and older children with monodermal tumors. Six patients died. When fully excised, early-childhood behavior resembled mature teratomas; malignancy should be assumed in older children with ovarian or grade 3 tumors.",
     "summary_ja": "小児の未熟奇形腫21例を病理・臨床的に検討した。発生部位は卵巣、仙尾部、精巣、縦隔が多かった。悪性度3の腫瘍は乳幼児の三胚葉性例と年長児の単胚葉性例に多く見られた。6例が死亡した。7歳以上の小児で卵巣発生例や悪性度3の症例では悪性を想定すべきと結論づけた。",
@@ -65294,7 +65293,7 @@
     "doi": "10.1507/endocrine1927.60.9_1046",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study developed an antiserum (R141) that recognizes desialylated O-glycan units on the hCG beta COOH-terminal peptide and used it in a specific radioimmunoassay. Among 29 patients with trophoblastic disease, asialo-hCG was not significantly detected in hydatidiform mole, invasive mole, or persistent trophoblastic disease, but was found in 2 of 6 choriocarcinoma cases. The authors suggest that asialo-hCG may relate to disease advancement and could serve as a marker of malignant change in choriocarcinoma.",
     "summary_ja": "脱シアル化したhCGのO型糖鎖を認識する抗血清R141を作製し、特異的放射免疫測定系を構築した。栄養膜疾患29例の尿中hCGを測定したところ、胞状奇胎、侵入奇胎、持続性栄養膜症ではasialo-hCGは有意に検出されなかった。一方、絨毛癌6例中2例で検出された。asialo-hCGの存在は病勢の進行と関連する可能性があり、絨毛癌における悪性転化の指標となりうることを示唆する。",
@@ -67996,7 +67995,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This 1984 study examined 13 solid ovarian teratomas immunocytochemically and reassessed the histologic grading system based on primitive neuroepithelium proposed by Norris et al. The authors found that counting neuroepithelial fields is sensitive to sampling and difficult to apply consistently. As an alternative, they propose grading by the estimated percentage of neuroepithelial tissue across all examined sections: 0% for grade 0, up to 10% for grade 1, about one-third for grade 2, and half or more for grade 3. The abstract provided is truncated.",
     "summary_ja": "13例の充実性卵巣奇形腫を免疫細胞化学的に検討し、原始神経上皮の量に基づく組織学的グレーディング法を再評価した。視野数による分類は標本採取に左右され適用が難しいため、全検体中の神経上皮の推定割合で分類する方法を提案している。抄録は途中で切れている。",
@@ -69033,7 +69032,7 @@
     "doi": "10.1111/j.1699-0463.1984.tb04411.x",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This immunohistochemical study examined placental alkaline phosphatase (PLAP) in 33 testicular germ cell tumors and in carcinoma in situ (CIS) of the testis. PLAP was positive in 18 of 19 seminomas and 9 of 14 non-seminomas, mainly localized to embryonal carcinoma components. PLAP was detected in 20 of 24 CIS cases, whereas normal germinal epithelium was negative. Serum PLAP above 1.0 µg/l occurred in 63% of seminoma and 21% of non-seminoma patients, consistent with tissue staining. The authors suggest PLAP is useful for diagnosis, monitoring, and detecting recurrence in seminoma, and that CIS may be the precursor state.",
     "summary_ja": "精巣胚細胞腫瘍33例と精巣上皮内癌(CIS)でPLAPを免疫組織化学的に検討した研究。セミノーマの18/19例、非セミノーマの9/14例で陽性で、主に胎児性癌成分に局在した。CIS24例中20例で陽性であり、CISが前駆病変である可能性を支持した。血清PLAPは、セミノーマにおける腫瘍マーカーおよび再発検出の指標として有用と考えられる。",
@@ -70370,9 +70369,7 @@
     "attrs": {
       "th": [
         "pathology_molecular",
-        "prognosis",
-        "late_effects",
-        "epidemiology"
+        "prognosis"
       ]
     }
   },
@@ -80709,7 +80706,7 @@
     "doi": "10.1002/1097-0142(19830815)52:4<654::aid-cncr2820520415>3.0.co;2-s",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study examined hCG and its subunits in 53 patients with nonseminomatous testicular germ cell tumors. Elevated hCG was found in 60%, hCG-beta in 23%, and hCG-alpha in 15%, with no isolated subunit elevation without the intact hormone. Lectin affinity chromatography showed greater concanavalin A nonreactive hCG and hCG-alpha in cancer patients than in pregnant women, indicating structural heterogeneity. Tumor-released hCG may be clinically useful during chemotherapy.",
     "summary_ja": "非セミノーマ性精巣胚細胞腫瘍の患者53例で、ヒト絨毛性ゴナドトロピン(hCG)とそのサブユニットを検討した。hCG上昇は60%、hCG-β上昇は23%、hCG-α上昇は15%に認められた。コンカナバリンA非反応性の割合は妊婦より高く、糖鎖構造の不均一性が示された。腫瘍から放出されたhCGは、化学療法中の臨床的評価に有用である可能性がある。",
@@ -121393,7 +121390,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "観察研究"
     ],
     "summary_en": "This clinical report treated 57 patients with advanced malignancies using ifosfamide with mesna protection. Germ cell tumors (five non-seminomatous testicular tumors, one seminoma, one malignant teratoma) formed only a small part of a heterogeneous cohort that also included sarcoma, lung and ovarian carcinoma, and lymphoma. The overall response rate was 47%, with non-seminomatous testicular tumors and ovarian carcinoma showing high response rates. Median survival was 7.5 months, and mesna prevented most hemorrhagic cystitis.",
     "summary_ja": "イホスファミドとメスナの併用で進行悪性腫瘍57例を治療した臨床報告である。精巣腫瘍は非セミノーマ性5例、セミノーマ1例、悪性奇形腫1例を含むが、軟部肉腫や肺癌など多様な腫瘍の一部に過ぎない。全体の奏効率は47%で、非セミノーマ性精巣腫瘍と卵巣癌で高い奏効率を示した。",

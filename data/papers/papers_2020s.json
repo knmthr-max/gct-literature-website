@@ -4094,7 +4094,9 @@
       "sx": "female",
       "ag": "adult",
       "tr": [
-        "chemotherapy"
+        "surgery",
+        "chemotherapy",
+        "observation"
       ],
       "n": 27,
       "th": [
@@ -6720,7 +6722,7 @@
     "doi": "10.1186/s12884-025-07494-3",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective single-center study from Brno analyzed 16 sacrococcygeal teratomas treated between 2005 and 2020. Seven pregnancies were terminated based on ultrasound findings, nine continued to delivery, and eight live-born infants underwent surgical removal. Prenatal ultrasound descriptions correlated strongly with severe neonatal complications. The most favorable predictor was a cystic sacrococcygeal tumor without signs of fetal cardiac failure from anemia. Early surgery kept severe complications and long-term consequences low, and the authors call for registration of all cases.",
     "summary_ja": "ブルノ大学病院の2005〜2020年の仙尾部奇形腫16例の後方視的研究。出生前超音波所見と新生児合併症に強い相関。囊胞性で胎児心不全を伴わない例は予後良好。早期手術で重篤な合併症は少なく、出生前カウンセリングでの情報提供が重要。",
@@ -6745,9 +6747,9 @@
       "th": [
         "diagnosis_imaging",
         "surgery",
-        "prognosis"
-      ],
-      "st": "retrospective_cohort"
+        "prognosis",
+        "late_effects"
+      ]
     }
   },
   {
@@ -7574,10 +7576,6 @@
       "si": "multiple",
       "sx": "female",
       "ag": "mixed",
-      "hi": [
-        "immature_teratoma",
-        "gestational_choriocarcinoma"
-      ],
       "n": 793715,
       "th": [
         "epidemiology",
@@ -9138,10 +9136,10 @@
     "attrs": {
       "si": "ovary",
       "sx": "female",
-      "ag": "adult",
+      "ag": "mixed",
       "hi": [
-        "teratoma_with_malignant_transformation",
-        "mature_teratoma"
+        "mature_teratoma",
+        "teratoma_with_malignant_transformation"
       ],
       "tr": [
         "surgery",
@@ -9151,8 +9149,7 @@
       "th": [
         "epidemiology",
         "pathology_molecular",
-        "prognosis",
-        "chemotherapy"
+        "prognosis"
       ],
       "st": "retrospective_cohort"
     }
@@ -12173,16 +12170,16 @@
     "attrs": {
       "th": [
         "diagnosis_imaging",
-        "epidemiology",
         "surgery",
         "chemotherapy",
         "radiotherapy",
         "surveillance",
         "late_effects",
         "fertility",
+        "epidemiology",
+        "pathology_molecular",
         "prognosis",
-        "qol",
-        "pathology_molecular"
+        "qol"
       ]
     }
   },
@@ -17529,8 +17526,7 @@
     "relevance_reviewed_at": "2026-09-27T06:38:09+00:00",
     "attrs": {
       "th": [
-        "pathology_molecular",
-        "prognosis"
+        "pathology_molecular"
       ]
     }
   },
@@ -19135,7 +19131,7 @@
     "doi": "10.1111/andr.13824",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "An immunohistochemical study of 111 tumor components from 90 patients with testicular germ cell tumors, examining glycolytic and metabolic markers (GLUT-1, MCT1, MCT4, LDHA, HIF-1α) and KDM3A across histotypes. Embryonal carcinoma showed significantly higher glycolytic marker expression, while KDM3A was higher in seminomas. Tumors with necrosis had higher metabolic marker expression. TCGA data were used for validation. The authors suggest that MCT1 inhibitors may be useful for tumors with a high proportion of embryonal carcinoma.",
     "summary_ja": "精巣胚細胞腫瘍90例(111腫瘍成分)の免疫組織化学的解析で、解糖系関連マーカーとKDM3Aの組織型別発現を比較した。胎児性癌で解糖系マーカーが有意に高く、KDM3Aはセミノーマで高かった。壊死を伴う腫瘍では代謝マーカーが高発現していた。胎児性癌が多い腫瘍にはMCT1阻害薬が有用かもしれないと提案している。",
@@ -19542,8 +19538,9 @@
       ],
       "n": 30,
       "th": [
+        "diagnosis_imaging",
         "surgery",
-        "diagnosis_imaging"
+        "prognosis"
       ],
       "st": "retrospective_cohort"
     }
@@ -21050,7 +21047,7 @@
     "doi": "10.1186/s12964-024-01927-w",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study built a prognostic signature for testicular seminoma from immune-related genes, using CTLA4, SNX17 and TMX1, and validated it in TCGA-TGCT and GSE99420 cohorts. High-risk patients had lower progression-free survival, and the signature predicted survival better than lymphovascular invasion and T stage. The signature also suggested greater benefit from immunotherapy in high-risk patients. Molecular docking identified Rutin, ICG-001 and doxorubicin as candidate compounds targeting these genes, and these compounds inhibited seminoma cell proliferation and invasion in vitro and in vivo. The authors propose the signature may help predict outcome and immunotherapy response.",
     "summary_ja": "精巣セミノーマに対し、免疫関連遺伝子(CTLA4、SNX17、TMX1)による予後予測シグネチャーを構築しました。高リスク群では無増悪生存期間が短く、予測性能はリンパ管侵襲やT病期を上回りました。候補化合物も、細胞増殖と浸潤を抑制しました。",
@@ -22110,11 +22107,8 @@
       ],
       "n": 29,
       "th": [
-        "epidemiology",
-        "diagnosis_imaging",
         "surgery",
-        "prognosis",
-        "pathology_molecular"
+        "diagnosis_imaging"
       ]
     }
   },
@@ -22163,6 +22157,7 @@
       ],
       "n": 55,
       "th": [
+        "diagnosis_imaging",
         "prognosis"
       ],
       "st": "retrospective_cohort"
@@ -23324,10 +23319,8 @@
       "n": 195,
       "th": [
         "epidemiology",
-        "surgery",
-        "chemotherapy",
         "pathology_molecular",
-        "prognosis"
+        "surgery"
       ],
       "st": "retrospective_cohort"
     }
@@ -23517,7 +23510,7 @@
     "doi": "10.1038/s41598-024-74192-z",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study examined PD-L1 expression by immunohistochemistry in 34 ovarian germ cell tumors, including dysgerminomas, yolk sac tumors, immature and mature teratomas, and mixed tumors, together with tumor-infiltrating lymphocytes and cancer stem cell markers. Dysgerminomas showed higher PD-L1 expression than yolk sac tumors and were associated with abundant tumor-infiltrating lymphocytes. Among dysgerminomas and seminomas, PD-L1-high tumors had more genetic alterations and a better prognosis. TCGA testicular germ cell tumor data were analyzed for supportive context. The findings may inform immunotherapy use in selected germ cell tumor subsets.",
     "summary_ja": "卵巣胚細胞腫瘍34例を対象に、PD-L1発現、腫瘍浸潤リンパ球、がん幹細胞マーカーを免疫組織化学的に検討した研究。ディスジャーミノーマ(未分化胚細胞腫)は卵黄嚢腫瘍よりPD-L1が高発現で、腫瘍浸潤リンパ球も多かった。PD-L1高発現の腫瘍は良好な予後と関連した。特定の胚細胞腫瘍患者への免疫療法の可能性を示唆する。",
@@ -25104,7 +25097,7 @@
     "doi": "10.47895/amp.vi0.8023",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This Philippine descriptive study reviewed 22 patients with malignant transformation of mature cystic teratoma of the ovary, among 369 mature cystic teratomas treated over five years, giving an incidence of 6%. Most malignant transformations were squamous cell carcinoma (59%) or mucinous adenocarcinoma (32%). Patients were typically older, with large tumors and elevated CA-125. Five patients had fertility-sparing surgery, and ten received platinum-based adjuvant chemotherapy. The median survival was 14 months. The authors conclude that malignant transformation should be considered in older patients with large tumors and high CA-125, and that complete resection with staging may improve survival.",
     "summary_ja": "卵巣成熟嚢胞性奇形腫369例中22例(6%)に悪性転化を認めた記述的研究。扁平上皮癌が59%、粘液性腺癌が32%を占めた。高齢、大きな腫瘍、CA-125高値が特徴で、妊孕性温存手術は5例、白金製剤併用化学療法は10例に行われた。生存期間中央値は14か月であった。",
@@ -26724,7 +26717,7 @@
     "doi": "10.1016/j.ygyno.2024.08.018",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "This New England Trophoblastic Disease Center series reviewed 35 atypical placental site nodules (APSN) from 2005 to 2022, with clinical data for 29. Abnormal uterine bleeding was the most common symptom, and most women had a prior live birth. Among 26 patients, 42% chose hysterectomy and 58% chose resampling. Subsequent pathology showed epithelioid trophoblastic tumors in 15% and APSN in 35%. Histologic features included moderate to severe atypia and a median Ki-67 of 8%. Targeted sequencing of four cases found no recurrent genomic features. The authors conclude that persistence is common and hysterectomy remains definitive management.",
     "summary_ja": "非定型胎盤部結節(APSN)35例を対象とした症例集積研究。主訴は異常子宮出血が多く、26例中58%が再度の組織採取、42%が子宮摘出を選択した。経過観察中に類上皮性トロホブラスト腫瘍が15%で認められ、持続率は高く、確定治療は子宮摘出とされた。",
@@ -31933,7 +31926,7 @@
     "doi": "10.1097/PAS.0000000000002261",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This pathology study evaluated embryoid bodies and related proliferations in 100 immature teratomas, 125 malignant mixed germ cell tumors and 6 polyembryomas of the ovary. Typical embryoid bodies were rare in immature teratoma, but embryoid body remnants occurred in about 14% of immature teratomas and 25% of malignant mixed tumors, often with yolk sac tumor or embryonal carcinoma. Polyembryomas were fundamentally malignant mixed germ cell tumors with a dominant polyembryoma component, which the authors argue merits distinct nomenclature.",
     "summary_ja": "卵巣の未熟奇形腫100例、混合型胚細胞腫瘍125例、ポリエンブリオーマ6例を病理学的に検討しました。胚様体の遺残は未熟奇形腫の約14%、混合型胚細胞腫瘍の25%に認められました。ポリエンブリオーマは独自の名称に値すると結論づけられています。",
@@ -32803,10 +32796,7 @@
     "relevance_reviewed_at": "2026-09-27T07:43:54+00:00",
     "attrs": {
       "th": [
-        "pathology_molecular",
-        "diagnosis_imaging",
-        "epidemiology",
-        "prognosis"
+        "pathology_molecular"
       ]
     }
   },
@@ -36315,7 +36305,7 @@
     "doi": "10.1097/PAS.0000000000002241",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study examines 34 testicular germ cell tumors containing embryonic-type neuroectodermal/glandular complexes, along with two pure yolk sac tumors, to distinguish these components. Neuroectodermal and glandular elements were evaluated with immunohistochemistry. GFAP, synaptophysin, and PHOX2B were specific for neuroectodermal elements, and AFP, villin, and CDX2 were specific for glandular elements. The authors recommend a panel of synaptophysin, GFAP, villin, and AFP to avoid misdiagnosing these lesions as embryonic-type neuroectodermal tumor.",
     "summary_ja": "精巣胚細胞腫瘍に含まれる胚性型神経外胚葉/腺成分を、免疫組織化学で鑑別する方法を検討した。34例と純粋な卵黄嚢腫瘍2例を対象に、GFAP、synaptophysin、PHOX2Bは神経外胚葉成分に、AFP、villin、CDX2は腺成分に特異的であった。推奨パネルはsynaptophysin、GFAP、villin、AFPで、胚性型神経外胚葉腫瘍との誤診を避けるために有用である。",
@@ -36997,7 +36987,7 @@
       "sx": "female",
       "ag": "adult",
       "hi": [
-        "gestational_choriocarcinoma"
+        "choriocarcinoma"
       ],
       "n": 3,
       "th": [
@@ -38904,11 +38894,9 @@
       ],
       "n": 1,
       "th": [
-        "diagnosis_imaging",
         "surgery",
-        "pathology_molecular",
         "chemotherapy",
-        "surveillance"
+        "pathology_molecular"
       ]
     }
   },
@@ -41371,7 +41359,7 @@
     "doi": "10.4081/aiua.2024.12246",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study examined patients who underwent radical orchiectomy for testicular malignancy, measuring the rate of cellular senescence in testicular tissue by immunohistochemistry. Senescence rates were not associated with lymphovascular or rete testis invasion or with pathological T stage. However, senescence correlated significantly with tumor size and inversely with preoperative serum LDH levels. The authors conclude that cellular senescence is associated with the extent of the testicular tumor by size and LDH, though no association was found with invasion or stage.",
     "summary_ja": "精巣悪性腫瘍に対し根治的精巣摘除術を受けた患者の組織で、免疫組織化学により細胞老化の割合を検討した。老化細胞率は腫瘍径と有意に正の相関を示し、術前の乳酸脱水素酵素(LDH)とは負の相関を示した。リンパ管・血管侵襲や精巣網浸潤との関連は認められなかった。細胞老化は腫瘍の進展度の一部と関連すると結論づけている。",
@@ -43701,7 +43689,7 @@
     "doi": "10.1007/s11255-024-03963-4",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective chart review examined 23 post-pubertal men who underwent inguinal orchiectomy for untreated undescended testis. One patient (about 4 percent of the cohort) had seminoma, and the remaining 22 patients had no tumor. None of the undescended testes showed normal spermatogenesis, seminiferous tubules were absent in 19 patients, and maturation arrest appeared in three. The authors conclude that orchiectomy should be considered for post-pubertal men with unilateral undescended testis who do not need the testicular endocrine function.",
     "summary_ja": "思春期後に未治療の停留精巣で鼠径部精巣摘除を受けた男性23例の後方視的研究です。精巣胚細胞腫瘍(セミノーマ)は1例で、正常な精子形成は1例もありませんでした。内分泌機能が不要な症例では、精巣摘除術を検討すべきと結論しています。",
@@ -47370,9 +47358,6 @@
       "si": "testis",
       "sx": "male",
       "ag": "adult",
-      "hi": [
-        "gct_nos"
-      ],
       "tr": [
         "chemotherapy"
       ],
@@ -48342,7 +48327,7 @@
     "doi": "10.1093/jnci/djad211",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "その他"
     ],
     "summary_en": "This microsimulation study assessed the cost-effectiveness of retroperitoneal lymph node dissection, radiotherapy, and chemotherapy for stage IIA seminoma from a commercial insurer's perspective over a lifetime horizon. RPLND had the lowest mean cost and was the most cost-effective option, while chemotherapy was dominated. The results were sensitive to infertility and cardiovascular toxicity after radiotherapy and to the 2-year progression probability after RPLND. The authors suggest that RPLND should be considered as a treatment option for well-selected patients with stage IIA seminoma.",
     "summary_ja": "病期IIAセミノーマに対する後腹膜リンパ節郭清、放射線療法、化学療法の費用対効果を、マイクロシミュレーションモデルで比較した。後腹膜リンパ節郭清が最も費用対効果が高く、化学療法は他の選択肢に優越された。結果は放射線療法後の不妊や心血管毒性、郭清後の2年間の再発確率に左右された。適切な患者では治療選択肢として検討すべきと結論された。",
@@ -53386,7 +53371,7 @@
       "n": 78,
       "th": [
         "late_effects",
-        "chemotherapy",
+        "surveillance",
         "diagnosis_imaging"
       ],
       "st": "cross_sectional"
@@ -53829,7 +53814,7 @@
     "doi": "10.1007/s12094-022-02968-8",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Pan-cancer study evaluating cartilage oligomeric matrix protein (COMP) as biomarker. Among 16 cancers tested, testicular GCTs showed diagnostic value (AUC=0.823); COMP correlated with immune evasion and tumor microenvironment.",
     "summary_ja": "複数がん種におけるCOMP(軟骨オリゴメリックマトリックスタンパク)バイオマーカー価値を検証した研究。精巣胚細胞腫瘍は診断価値(AUC=0.823)が認められ、免疫回避と腫瘍微小環境との相関が示された。",
@@ -54117,12 +54102,15 @@
         "seminoma_germinoma"
       ],
       "tr": [
-        "surgery"
+        "surgery",
+        "chemotherapy",
+        "observation"
       ],
       "n": 33,
       "th": [
         "surgery",
-        "surveillance"
+        "surveillance",
+        "prognosis"
       ],
       "ln": "mixed",
       "ep": "PFS",
@@ -55223,7 +55211,7 @@
     "doi": "10.1002/cncr.34571",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Discovery and validation study identifying KRT19 and AGR2 as mRNA/proteins differentially overexpressed in teratoma versus necrosis in post-chemotherapy RPLND specimens. IHC validation achieved 100% sensitivity and specificity in independent cohort, offering potential for diagnostic biomarkers.",
     "summary_ja": "非精上皮性GCT術後標本でKRT19とAGR2が奇形腫と壊死を完全に区別し、治療過剰を回避できる可能性を示唆。",
@@ -55829,7 +55817,7 @@
     "doi": "10.1186/s13148-022-01417-1",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Study comparing sperm DNA methylation in testicular cancer and Hodgkin disease patients versus controls, before and after chemotherapy. Distinct methylation signatures were present pre-treatment in cancer patients; abnormalities persisted 2-3 years post-treatment.",
     "summary_ja": "精巣がんとホジキン病の患者と対照者の精子DNAメチル化を、化学療法前後で比較した研究。治療前から、がん患者では特徴的なメチル化パターンが認められた。異常は治療後2~3年まで持続した。",
@@ -56071,7 +56059,7 @@
     "doi": "10.4103/jmas.jmas_141_22",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Single-center experience of robot-assisted retroperitoneal lymph node dissection for post-chemotherapy residual masses in 37 testicular cancer patients. Histology showed 65% necrosis, 30% teratoma, 5% viable malignancy, with 86% antegrade ejaculation preservation and excellent oncologic outcomes.",
     "summary_ja": "化学療法後残存腫瘤を有する精巣がん37例に対するロボット支援後腹膜リンパ節郭清の単施設経験。病理は壊死65%、奇形腫30%、生存腫瘍5%。順行性射精は86%で温存され、腫瘍学的転帰は良好であった。",
@@ -57433,7 +57421,8 @@
       "n": 34,
       "th": [
         "pathology_molecular"
-      ]
+      ],
+      "st": "diagnostic_accuracy"
     }
   },
   {
@@ -59136,7 +59125,7 @@
     "doi": "10.1007/s13402-023-00781-1",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Study establishing tumor immune microenvironment activation status (TIMEAS) classification for testicular germ cell tumors. Identifies distinct immune subgroups with different prognoses and differential responses to chemotherapy versus anti-PD-L1 immunotherapy for personalized treatment selection.",
     "summary_ja": "精巣胚細胞腫瘍に対する腫瘍免疫微小環境活性化状態(TIMEAS)分類を確立した研究。予後の異なる免疫サブグループを同定し、個別化治療選択のために化学療法と抗PD-L1免疫療法への反応性の違いを示している。",
@@ -59870,7 +59859,6 @@
     "attrs": {
       "si": "testis",
       "sx": "male",
-      "ag": "mixed",
       "hi": [
         "seminoma_germinoma",
         "nonseminomatous_gct"
@@ -60226,8 +60214,7 @@
       "th": [
         "pathology_molecular",
         "prognosis",
-        "chemotherapy",
-        "radiotherapy"
+        "chemotherapy"
       ],
       "st": "prognostic_biomarker"
     }
@@ -62352,8 +62339,7 @@
       ],
       "n": 371681,
       "th": [
-        "epidemiology",
-        "surgery"
+        "epidemiology"
       ],
       "sc": "epidemiology",
       "mt": "yes"
@@ -64152,8 +64138,7 @@
       "th": [
         "surgery",
         "chemotherapy",
-        "prognosis",
-        "pathology_molecular"
+        "prognosis"
       ],
       "st": "retrospective_cohort"
     }
@@ -64717,6 +64702,7 @@
     "attrs": {
       "si": "testis",
       "sx": "male",
+      "ag": "mixed",
       "hi": [
         "seminoma_germinoma",
         "nonseminomatous_gct"
@@ -64729,8 +64715,7 @@
       "th": [
         "surgery",
         "chemotherapy",
-        "prognosis",
-        "surveillance"
+        "prognosis"
       ],
       "st": "retrospective_cohort"
     }
@@ -64959,7 +64944,6 @@
     "relevance_reviewed_at": "2026-09-27T10:30:47+00:00",
     "attrs": {
       "si": "multiple",
-      "sx": "mixed",
       "ag": "mixed",
       "hi": [
         "gct_nos"
@@ -64970,9 +64954,8 @@
       "n": 83,
       "th": [
         "surgery",
-        "surveillance",
         "epidemiology",
-        "prognosis"
+        "surveillance"
       ],
       "st": "retrospective_cohort"
     }
@@ -67697,7 +67680,7 @@
     "doi": "10.7759/cureus.38273",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective histopathological analysis of 110 ovarian neoplasms per 2020 WHO classification. Germ cell tumors comprised 21% of cases. Most common GCT was mature teratoma. Overall: 69% benign, 24.5% malignant, 5.4% borderline. High-grade serous cystadenocarcinoma was most common malignancy.",
     "summary_ja": "2020年WHO分類に従って卵巣腫瘍110例を後方視的に病理組織学的に解析した研究である。胚細胞腫瘍は21%を占めた。最も多い胚細胞腫瘍は成熟奇形腫であった。全体では、良性69%、悪性24.5%、境界悪性5.4%であった。最も多い悪性腫瘍は高異型度漿液性嚢胞腺癌であった。",
@@ -67715,15 +67698,11 @@
       "hi": [
         "gct_nos"
       ],
-      "tr": [
-        "surgery"
-      ],
       "n": 110,
       "th": [
         "pathology_molecular",
         "epidemiology"
-      ],
-      "st": "cross_sectional"
+      ]
     }
   },
   {
@@ -68573,7 +68552,7 @@
     "doi": "10.1111/his.14968",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Immunohistochemical study demonstrating FoxA2 as highly sensitive and specific biomarker for postpubertal-type yolk sac tumor diagnosis. Superior to glypican-3 and AFP, particularly effective in rare and difficult-to-diagnose YST histological patterns.",
     "summary_ja": "FoxA2が思春期後卵黄嚢腫瘍の診断における高感度・高特異度バイオマーカーであることを示した研究。グリピカン-3およびAFPより優れており、稀な組織型診断に特に有用。",
@@ -69258,8 +69237,8 @@
       "sx": "mixed",
       "ag": "mixed",
       "hi": [
-        "yolk_sac_tumor",
-        "seminoma_germinoma"
+        "seminoma_germinoma",
+        "yolk_sac_tumor"
       ],
       "n": 552,
       "th": [
@@ -73368,7 +73347,7 @@
     "doi": "10.1016/j.jss.2023.07.021",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective single-center review of 20 fetuses with prenatal diagnosis of sacrococcygeal teratoma describes Cesarean section to immediate resection (CSIR) for high-risk cases with hydrops, fetal distress or anemia. Three neonates underwent emergent CSIR, and operative time was shorter than standard postnatal resection (156 vs 231.5 minutes). All three consecutive CSIR cases survived. The authors propose CSIR as an option in the management algorithm for appropriately selected high-risk sacrococcygeal teratomas.",
     "summary_ja": "出生前診断された仙尾部奇形腫20例の後方視的検討。胎児水腫や胎児機能不全などの高リスク例に、帝王切開後の即時切除(CSIR)を行った。3例で緊急CSIRを施行し、手術時間は標準的な出生後切除より短かった。連続した3例はいずれも生存した。適切に選択された高リスク例に対する治療選択肢としての有用性を提案している。",
@@ -76083,7 +76062,6 @@
       "th": [
         "late_effects",
         "qol",
-        "surgery",
         "chemotherapy"
       ],
       "st": "survey"
@@ -81816,7 +81794,7 @@
     "doi": "10.1159/000533411",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective study of 13 patients treated between 2000 and 2022 evaluated the perioperative risks and outcomes of ultra-radical surgery for extensive metastatic ovarian growing teratoma syndrome. The median interval from immature teratoma diagnosis to presenting GTS was 8 months. The peritoneum and liver were most commonly involved. Procedures included peritoneal and diaphragmatic metastasectomy, partial hepatectomy, and bowel resection, with R0 achieved in 69.2%. Intraoperative transfusion was needed in 61.5% and ICU admission occurred in 69.2%. After median follow-up of 3.3 years, nine patients were disease-free and four were alive with stable residual disease.",
     "summary_ja": "2000〜2022年に治療した卵巣のgrowing teratoma syndromeの13例を後方視的に解析した。腹膜と肝臓が最も多く侵された。R0切除は69.2%で、61.5%で輸血、69.2%でICU入室を要した。中央値3.3年の追跡で9例が無病、4例が残存病変を有しつつ生存していた。周術期リスクは高いが、超根治手術後の生存成績は満足できると結論している。",
@@ -82544,12 +82522,7 @@
     "jif_tier": "unknown",
     "relevance_status": "kept",
     "relevance_note": "生殖細胞関連腫瘍仮説とテラトーマ形成に関する理論的フレームワークの総説であり、GCT生物学の理解に関連。",
-    "relevance_reviewed_at": "2026-09-27T14:13:47+00:00",
-    "attrs": {
-      "th": [
-        "pathology_molecular"
-      ]
-    }
+    "relevance_reviewed_at": "2026-09-27T14:13:47+00:00"
   },
   {
     "id": "pmid-33944655",
@@ -83706,8 +83679,8 @@
       ],
       "n": 150,
       "th": [
-        "epidemiology",
-        "pathology_molecular"
+        "pathology_molecular",
+        "epidemiology"
       ]
     }
   },
@@ -83999,7 +83972,7 @@
     "doi": "10.1111/his.14560",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Diagnostic algorithm study for primary mediastinal germ cell tumors (PMGCT) using immunohistochemical markers and molecular analysis. Identified specific staining patterns for seminoma, teratoma, yolk sac tumor, and choriocarcinoma; detected i(12p) in 89%.",
     "summary_ja": "免疫組織化学と分子解析を用いた原発性縦隔胚細胞腫瘍の診断アルゴリズム研究。セミノーマ、奇形腫、卵黄嚢腫瘍、絨毛癌に特徴的な染色パターンが同定され、27例中24例(89%)でi(12p)が検出された。",
@@ -85459,7 +85432,7 @@
     "doi": "10.1016/j.urology.2021.10.031",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective multicenter Australian study of onco-testicular sperm extraction (oncoTESE) in 13 patients with testicular tumors requiring orchiectomy. Seven patients had germ cell tumors (GCTs). Sperm retrieval was successful in 6 of 7 GCT patients (86%). Cryopreserved/fresh sperm facilitated 6 pregnancies including 5 live births, demonstrating clinical utility for fertility preservation.",
     "summary_ja": "精巣摘除を必要とする精巣腫瘍患者13名を対象とした豪州の後方視的多施設研究。7例がGCT患者。GCT患者の精子採取成功率は86%（6/7）。凍結保存・新鮮精子を用いて6件の妊娠（生児5例）を達成。生殖能温存におけるoncoTESEの臨床的有用性を示唆。",
@@ -87658,7 +87631,7 @@
     "doi": "10.1097/PAS.0000000000001865",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Study of 20 sarcomatoid yolk sac tumors using sequencing and pathologic analysis. Found somatic mutations in 60% of cases, including recurrent TP53 and RIF1 mutations. Grading system based on histologic features predicted disease outcomes.",
     "summary_ja": "20例の肉腫様卵黄嚢腫瘍の配列決定と病理解析。60%の症例でTP53やRIF1変異などの体細胞変異を検出。組織学的特性に基づく段階分類が病気固有の転帰を予測。",
@@ -93463,7 +93436,7 @@
     "doi": "10.1016/j.yexmp.2022.104761",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Comparative immunohistochemistry study of PRAME expression in testicular GCT (66 pure/mixed tumors). PRAME positive in 92% of seminomas with superior specificity, negative in embryonal carcinoma and teratoma, focal in yolk sac tumor and choriocarcinoma. Useful diagnostic marker for seminoma.",
     "summary_ja": "精巣胚細胞腫瘍66例（純粋型・混合型）を対象とした免疫組織化学的比較研究。セミノーマの92%でPRAME陽性であり、特異度はSOX17より優れていた。胎児性癌と奇形腫では陰性、卵黄嚢腫瘍と絨毛癌では限局的に陽性であった。セミノーマの診断マーカーとして有用である可能性が示された。",
@@ -94645,10 +94618,14 @@
     "relevance_reviewed_at": "2026-09-27T13:03:47+00:00",
     "attrs": {
       "si": "multiple",
+      "hi": [
+        "gct_nos"
+      ],
       "n": 21,
       "th": [
         "diagnosis_imaging"
-      ]
+      ],
+      "st": "cross_sectional"
     }
   },
   {
@@ -97248,7 +97225,7 @@
     "doi": "10.1590/1806-9282.20211247",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective study of 57 testicular GCT patients undergoing post-chemotherapy retroperitoneal lymph node dissection. Pathology showed teratoma in 49%, fibrosis/necrosis in 26%, and viable tumor in 25%. Modified unilateral template approach was effective and safe with 35% complication rate.",
     "summary_ja": "57名の精巣胚細胞腫瘍患者を対象とした後方視的研究で、化学療法後後腹膜リンパ節郭清を受けた。病理では奇形腫49%、線維化・壊死26%、生存腫瘍25%であった。修正片側定型アプローチは有効かつ安全で、合併症発生率は35%であった。",
@@ -100609,7 +100586,7 @@
     "doi": "10.12998/wjcc.v10.i16.5196",
     "url": "",
     "tags": [
-      "SR・MA"
+      "症例報告・集積"
     ],
     "summary_en": "Case series of 6 patients with ovarian teratoma-associated anti-NMDAR encephalitis and systematic review of 155 published cases (130 reports, 2014-2019). Five of 6 patients achieved full recovery, one with residual deficits. Surgical tumor removal and early immunotherapy improved outcomes significantly.",
     "summary_ja": "卵巣奇形腫に関連する抗NMDAR脳炎の患者6例の症例集積と、2014〜2019年に報告された155例の文献レビューである。6例中5例は完全に回復し、1例は若干の欠損を残した。腫瘍の外科的切除と早期の免疫療法により転帰が改善した。",
@@ -102180,7 +102157,7 @@
     "doi": "10.1530/EJE-22-0283",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Study of histological findings in 46,XX testicular and ovotesticular disorders of sex development (DSD) with focus on germ cell malignancy. In 16 patients, early prepubertal malignancies were detected: five with undifferentiated gonadal tissue, five with gonadoblastoma, one with dysgerminoma.",
     "summary_ja": "46,XX精巣性および卵精巣性性分化疾患（DSD）患者の性腺組織を組織学的に検討し、胚細胞悪性腫瘍の検出に焦点を当てた研究である。本コホートでは、思春期前の早期の前浸潤性および浸潤性悪性腫瘍が検出された。その内訳は未分化性腺組織5例、性腺芽腫5例、ディスジャーミノーマ1例であった。従来は低リスクと考えられてきた疾患群における知見であり、今後のさらなる研究の必要性が示されている。",
@@ -102815,9 +102792,9 @@
       ],
       "n": 353,
       "th": [
-        "epidemiology",
         "surgery",
-        "chemotherapy"
+        "chemotherapy",
+        "epidemiology"
       ],
       "st": "retrospective_cohort"
     }
@@ -107112,6 +107089,8 @@
     "relevance_note": "精上皮腫(セミノーマ)ステージIIAおよびIIBに対する減量化化学療法と限局的放射線療法の第2相臨床試験。",
     "relevance_reviewed_at": "2026-09-27T11:49:48+00:00",
     "attrs": {
+      "si": "testis",
+      "sx": "male",
       "ag": "adult",
       "sg": "II",
       "hi": [
@@ -107124,9 +107103,10 @@
       "n": 116,
       "th": [
         "chemotherapy",
-        "radiotherapy"
+        "radiotherapy",
+        "late_effects"
       ],
-      "ln": "mixed",
+      "ln": "first_line",
       "ep": "PFS",
       "ph": "II"
     }
@@ -107382,7 +107362,7 @@
     "doi": "",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "RNA modification regulators in testicular germ cell tumors were analyzed to identify survival prognostic factors and immune microenvironment characteristics. A risk signature based on RNA modification patterns predicted relapse risk and chemotherapy sensitivity, with seven regulators validated in TGCT cell lines and tissues.",
     "summary_ja": "精巣胚細胞腫瘍におけるRNA修飾制御因子を解析し、生存予後因子と免疫微小環境の特徴を同定した。RNA修飾パターンに基づくリスクシグネチャーは再発リスクと化学療法感受性を予測し、7つの制御因子がTGCT細胞株および組織で検証された。",
@@ -108344,7 +108324,7 @@
     "doi": "10.2196/39725",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "RCT"
     ],
     "summary_en": "Mixed-methods evaluation of web-based intervention (Nuts & Bolts) for testicular cancer patients experiencing distress after diagnosis. Study of 39 participants showed high baseline distress (58%) reducing over time. Intervention considered helpful and relevant by users.",
     "summary_ja": "精巣がんと診断された後に苦痛を抱える患者を対象とした、Webベース介入（Nuts & Bolts）の混合研究法による評価。39名の参加者では、同意時に58%が中等度以上の苦痛を報告し、時間の経過とともに減少した。介入は利用者にとって有用で関連性が高いと評価された。",
@@ -110466,7 +110446,7 @@
     "doi": "10.3389/fped.2022.1004501",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Review of 32 cases of extragonadal yolk sac tumors (YSTs) of female genital tract (30 vaginal, 2 uterine) treated 1983-2021. 93.8% were children <4 years. Abnormal vaginal bleeding and elevated AFP common presentations. BEP chemotherapy standard; 31/32 achieved complete remission with 29 disease-free at median 63-month follow-up.",
     "summary_ja": "1983-2021年に治療された女性生殖管の精巣外卵黄嚢腫瘍32例の総括（膣30例、子宮2例）。93.8%は4歳未満。異常膣出血とAFP上昇が一般的。BEP化学療法で31/32が完全寛解。中央値63か月追跡で29例が無病生存。",
@@ -111398,7 +111378,10 @@
       "sx": "male",
       "ag": "adult",
       "hi": [
-        "gct_nos"
+        "seminoma_germinoma",
+        "embryonal_carcinoma",
+        "mixed_gct",
+        "spermatocytic_tumor"
       ],
       "n": 35,
       "th": [
@@ -112535,7 +112518,7 @@
     "doi": "10.4103/jmau.jmau_94_20",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "11-year histopathological study of 54 mature ovarian teratoma cases examining neural element composition. Neural tissue found in 25.45% of cases, often associated with skin, skin appendages, and adipose tissue. Most patients were 21-30 years old presenting with pain and abdominal mass; microscopy confirmed squamous epithelium and adnexal structures in 94.54%.",
     "summary_ja": "54例の卵巣成熟奇形腫における神経要素の組織学的分析。神経要素は25.45%で見られ、皮膚や脂肪組織と関連。21-30才が最多。超音波では94.54%で扁平上皮と付属器が確認。",
@@ -112836,7 +112819,7 @@
     "doi": "10.3389/fsurg.2022.1078039",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective review of cytoreductive surgery (CRS) and hyperthermic intraperitoneal chemotherapy (HIPEC) for pediatric peritoneal malignancies. Nineteen children treated Dec 2019-Feb 2022; histologic types included immature teratoma and malignant germ cell tumor. No perioperative deaths; acceptable morbidity with some effective outcomes.",
     "summary_ja": "2019年12月から2022年2月にかけて小児の腹膜悪性腫瘍19例に対しCRSとHIPECを実施した後方視的検討。組織型には未熟奇形腫と悪性胚細胞腫瘍が含まれた。周術期死亡はなく、許容される合併症の範囲で、一部に有効性が示唆された。",
@@ -112850,10 +112833,6 @@
     "attrs": {
       "si": "other_extragonadal",
       "ag": "mixed",
-      "hi": [
-        "immature_teratoma",
-        "gct_nos"
-      ],
       "tr": [
         "surgery",
         "chemotherapy",
@@ -112864,8 +112843,7 @@
         "surgery",
         "chemotherapy",
         "prognosis"
-      ],
-      "st": "retrospective_cohort"
+      ]
     }
   },
   {
@@ -113990,7 +113968,7 @@
     "doi": "10.1590/S1677-5538.IBJU.2021.99.01",
     "url": "",
     "tags": [
-      "SR・MA"
+      "総説"
     ],
     "summary_en": "Literature review examined semen quality changes in seminomatous and non-seminomatous testicular germ cell tumor (TGCT) patients. Both subtypes impair sperm concentration, motility, and morphology, with non-seminoma effects more severe. Both tumor and treatment affect male fertility; further investigation on recovery strategies is needed.",
     "summary_ja": "セミノーマおよび非セミノーマ性精巣胚細胞腫瘍(TGCT)患者の精液の質の変化を検討した文献レビュー。両亜型とも精子濃度・運動率・形態を低下させ、非セミノーマの影響がより顕著である。腫瘍と治療の双方が男性の妊孕性に影響し、回復戦略についてはさらなる研究が必要である。",
@@ -114530,9 +114508,10 @@
     "attrs": {
       "th": [
         "surveillance",
-        "radiotherapy",
         "chemotherapy",
-        "qol"
+        "radiotherapy",
+        "qol",
+        "prognosis"
       ]
     }
   },
@@ -114746,7 +114725,7 @@
     "doi": "10.1007/s12020-020-02438-7",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "症例報告・集積"
     ],
     "summary_en": "Analyzes clinicopathological and molecular features of malignant struma ovarii (thyroid carcinoma arising in ovarian teratoma) using next-generation sequencing in six cases. Identified NRAS, BRAF, and JAK3 mutations with therapeutic implications.",
     "summary_ja": "悪性卵巣甲状腺腫6例を次世代シーケンシングで解析した研究。乳頭癌が主要な悪性型であった。NRAS、BRAF、JAK3の変異が同定され、治療への示唆が得られた。",
@@ -115597,7 +115576,7 @@
     "doi": "10.1007/978-1-0716-0860-9_16",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "総説"
     ],
     "summary_en": "Methods for detecting circulating tumor cells (CTCs) in testicular germ cell tumor patients. Reviews heterogeneous histology and cell characteristics of GCTs. Describes label-independent capture methods based on cell density and epithelial marker-based enrichment techniques for isolating viable GCT cells from blood.",
     "summary_ja": "精巣胚細胞腫瘍患者の循環腫瘍細胞(CTC)を検出する方法を述べた論文。GCTの組織学的な異質性と細胞特性を整理し、細胞密度に基づく標識非依存的な捕捉法と上皮マーカーを用いた濃縮技術を紹介している。これにより、血液から生存可能なGCT細胞を単離することを目指す。",
@@ -116162,6 +116141,7 @@
     "attrs": {
       "si": "testis",
       "sx": "male",
+      "ag": "adult",
       "hi": [
         "nonseminomatous_gct"
       ],
@@ -116219,21 +116199,23 @@
         "nonseminomatous_gct"
       ],
       "tr": [
-        "surgery",
+        "observation",
         "chemotherapy",
         "radiotherapy",
-        "observation"
+        "surgery"
       ],
       "th": [
+        "surveillance",
         "surgery",
         "chemotherapy",
         "radiotherapy",
-        "surveillance",
         "late_effects",
-        "prognosis",
-        "qol"
+        "fertility",
+        "qol",
+        "prognosis"
       ],
-      "sc": "treatment"
+      "sc": "treatment",
+      "mt": "no"
     }
   },
   {
@@ -117202,7 +117184,7 @@
     "doi": "10.1159/000510760",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Four patients with post-chemotherapy residual teratoma showed elevated microRNA-371a-3p in cystic fluid despite normal serum levels. Suggests miR-371 accumulation in cyst lumen due to lack of drainage system. Findings enhance understanding of novel GCT biomarker biology and implications for clinical monitoring.",
     "summary_ja": "化学療法後の奇形腫患者の嚢胞液中マイクロRNA-371a-3pが血清正常化後も高値を示した。嚢胞内液体が排液経路を欠くため、マイクロRNAが蓄積される機序を提唱。",
@@ -117982,7 +117964,7 @@
     "doi": "10.1097/PAS.0000000000001615",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "Analysis of 55 postchemotherapy mediastinal GCTs with yolk sac components showing vasculogenic features. Cases classified as teratoma with vasculogenic stroma, vasculogenic mesenchymal tumor (VMT), or angiosarcoma. VMT associated with increased sarcoma and hematologic malignancy risk.",
     "summary_ja": "卵黄嚢成分を伴う縦隔胚細胞腫瘍の化学療法後切除標本55例を解析した。血管新生性特徴を有する症例は、血管新生性間質を伴う奇形腫、血管新生性間葉系腫瘍(VMT)、血管肉腫に分類された。VMTは肉腫および血液悪性腫瘍のリスク上昇と関連していた。",
@@ -117997,12 +117979,12 @@
       "si": "mediastinum",
       "ag": "adult",
       "hi": [
-        "nonseminomatous_gct",
-        "yolk_sac_tumor"
+        "yolk_sac_tumor",
+        "nonseminomatous_gct"
       ],
       "tr": [
-        "chemotherapy",
-        "surgery"
+        "surgery",
+        "chemotherapy"
       ],
       "n": 55,
       "th": [
@@ -118243,7 +118225,7 @@
     "doi": "10.1002/uog.23529",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective multicenter ultrasound study of 13 rare malignant ovarian GCTs: 1 embryonal carcinoma, 5 non-gestational choriocarcinomas, 7 malignant mixed tumors. Typical appearance: large solid tumor with inhomogeneous echogenicity and dispersed small cystic areas in young women.",
     "summary_ja": "卵巣胚性がん、非妊娠性絨毛がん、悪性混合性GCT13例の超音波像を検討。大型の不均一性実質腫瘤と散在性小嚢胞が特徴。",
@@ -121027,7 +121009,7 @@
     "doi": "10.1002/lary.29364",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "This retrospective case series of 68 patients examined selective neck dissection for cervical metastases of nonseminomatous germ cell tumor. Most patients (82.2%) had stage III disease and underwent primary chemotherapy. Cervical specimens predominantly showed mature teratoma (83.8%). Two-year cervical recurrence-free survival was 83%, with overall survival 93%.",
     "summary_ja": "非セミノーマ性胚細胞腫瘍頸部転移患者68例の選択的頸部リンパ節郭清の症例シリーズ。82.2%がIII期、化学療法後の郭清。標本の83.8%で成熟奇形腫。2年頸部無再発生存率83%、全生存率93%。",
@@ -125953,9 +125935,9 @@
       "sx": "male",
       "hi": [
         "seminoma_germinoma",
-        "nonseminomatous_gct",
         "yolk_sac_tumor",
-        "choriocarcinoma"
+        "choriocarcinoma",
+        "nonseminomatous_gct"
       ],
       "tr": [
         "chemotherapy"
@@ -127995,7 +127977,7 @@
     "doi": "10.1097/MD.0000000000024726",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "Case series of 14 patients with malignant transformation of ovarian mature cystic teratoma (MT-MCT), 2.46% incidence. Mean age 51.3 years, larger tumors (14cm mean), majority squamous cell carcinoma. Complete cytoreduction and carboplatin-paclitaxel chemotherapy achieved 92% response rate; 5-year OS 31.2%, DFS 31.6%.",
     "summary_ja": "卵巣成熟嚢胞性奇形腫の悪性転化14例の臨床病理学的検討。発生率2.46%、平均年齢51.3歳、腫瘍径14cm。主に扁平上皮癌であり、完全減量術と化学療法で92%の奏効率、5年生存率31.2%。",
@@ -128207,7 +128189,7 @@
     "doi": "10.1016/j.humpath.2021.03.008",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study evaluated methods for detecting isochromosome 12p and 12p gains in 536 germ cell tumor specimens using FISH, SNP arrays, and NGS. 12p gains were found in ~73% of male GCTs and ~32% of female GCTs. Results showed 12p gains had 77.2% sensitivity and 97.3% specificity for GCT. FISH offers advantages including rapid turnaround for low-purity specimens.",
     "summary_ja": "536件の胚細胞腫瘍検体を対象に、FISH、SNPアレイ、NGSを用いてイソクロモソーム12pおよび12p獲得の検出法を評価した研究である。12p獲得は男性GCTの約73%、女性GCTの約32%で認められた。12p獲得はGCTに対して感度77.2%、特異度97.3%を示した。FISHは腫瘍含有率の低い検体に対しても迅速に結果が得られるなどの利点がある。",
@@ -130812,7 +130794,7 @@
     "doi": "10.1111/andr.13032",
     "url": "",
     "tags": [
-      "SR・MA"
+      "総説"
     ],
     "summary_en": "Systematic review of multiparametric MRI indications for scrotal pathology based on 2010-2021 literature. Outlines key clinical scenarios where scrotal MRI adds diagnostic value: differentiating tumor types, local staging of testicular malignancies, discriminating seminomas from non-seminomatous tumors when surgery is delayed, and assessing acute scrotum.",
     "summary_ja": "2010年から2021年の文献に基づき、陰嚢病変における多パラメトリックMRIの適応をまとめたシステマティックレビュー。腫瘍型の鑑別、精巣悪性腫瘍の局所病期分類、手術が遅れる場合のセミノーマと非セミノーマ性腫瘍の鑑別、急性陰嚢の評価など、陰嚢MRIが診断的価値を加える主要な臨床場面を示している。",
@@ -131792,13 +131774,12 @@
     "attrs": {
       "sx": "female",
       "tr": [
-        "chemotherapy"
+        "chemotherapy",
+        "observation"
       ],
       "n": 7761,
       "th": [
-        "surveillance",
-        "epidemiology",
-        "prognosis"
+        "surveillance"
       ],
       "st": "retrospective_cohort"
     }
@@ -137993,19 +137974,18 @@
       "sx": "male",
       "ag": "adult",
       "hi": [
-        "nonseminomatous_gct",
-        "yolk_sac_tumor"
+        "nonseminomatous_gct"
       ],
       "tr": [
-        "chemotherapy",
-        "surgery"
+        "surgery",
+        "chemotherapy"
       ],
       "n": 101,
       "th": [
-        "chemotherapy",
         "surgery",
-        "prognosis",
-        "pathology_molecular"
+        "chemotherapy",
+        "surveillance",
+        "prognosis"
       ],
       "st": "retrospective_cohort"
     }
@@ -141353,7 +141333,6 @@
     "relevance_note": "KLHL11抗体関連傍腫瘍性神経症候群の臨床的特徴と免疫病態を詳細に検討し、患者の82%に精巣胚細胞腫瘍の関連を示している。",
     "relevance_reviewed_at": "2026-09-27T14:46:51+00:00",
     "attrs": {
-      "si": "testis",
       "sx": "male",
       "ag": "adult",
       "hi": [
@@ -141361,8 +141340,10 @@
       ],
       "n": 11,
       "th": [
+        "diagnosis_imaging",
         "pathology_molecular"
-      ]
+      ],
+      "st": "diagnostic_accuracy"
     }
   },
   {
@@ -142422,9 +142403,6 @@
     "attrs": {
       "sx": "female",
       "ag": "mixed",
-      "hi": [
-        "gestational_choriocarcinoma"
-      ],
       "n": 20,
       "th": [
         "chemotherapy"
@@ -142460,7 +142438,7 @@
     "doi": "10.1016/j.clgc.2021.08.006",
     "url": "",
     "tags": [
-      "SR・MA"
+      "観察研究"
     ],
     "summary_en": "This multi-institutional pooled analysis of four studies (329 patients) demonstrates that circulating miR-371a-3p alone is sufficient for testicular malignant germ cell tumor (MGCT) diagnosis, with superior Youden Index (0.97-0.75) compared to other panel microRNAs. The study confirms that miR-371a-3p quantification alone (sensitivity 90%, specificity 85%) provides cost-effective and clinically practical MGCT diagnosis.",
     "summary_ja": "精巣悪性胚細胞腫瘍の診断における循環miRNA-371a-3pの十分性についての多施設プール解析。単一マーカーで90%の感度と85%の特異度を達成し、臨床実践への応用が可能である。",
@@ -142753,7 +142731,7 @@
     "doi": "10.1016/j.euros.2021.07.004",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "症例報告・集積"
     ],
     "summary_en": "This case series describes robot-assisted nerve-sparing unilateral template retroperitoneal lymph node dissection (RPLND) for testicular cancer with suspected metastatic disease. Five patients underwent the procedure with high lymph node yield (median 19), maintenance of antegrade ejaculation in all patients, and excellent short-term oncologic outcomes without recurrence.",
     "summary_ja": "精巣がん転移に対するロボット支援神経温存腹膜後リンパ節郭清術の症例報告。全患者で順行性射精が保持され、短期的に優れた腫瘍学的転帰が得られた。",
@@ -142776,7 +142754,8 @@
       ],
       "n": 5,
       "th": [
-        "surgery"
+        "surgery",
+        "late_effects"
       ]
     }
   },
@@ -143108,6 +143087,7 @@
     "relevance_note": "転移性絨毛癌で甲状腺ストームを合併した症例であり、妊娠関連トロホブラスト疾患（gestational trophoblastic disease）が主題である。",
     "relevance_reviewed_at": "2026-09-27T14:38:42+00:00",
     "attrs": {
+      "si": "ovary",
       "sx": "female",
       "ag": "adult",
       "hi": [
@@ -143118,6 +143098,7 @@
       ],
       "n": 1,
       "th": [
+        "diagnosis_imaging",
         "chemotherapy"
       ]
     }
@@ -143854,7 +143835,6 @@
       "n": 178,
       "th": [
         "surgery",
-        "pathology_molecular",
         "prognosis"
       ],
       "st": "retrospective_cohort"
@@ -144069,8 +144049,7 @@
       ],
       "n": 19,
       "th": [
-        "chemotherapy",
-        "prognosis"
+        "chemotherapy"
       ],
       "ln": "first_line",
       "ep": "response_rate",
@@ -147298,7 +147277,7 @@
     "doi": "10.3389/fped.2021.780830",
     "url": "",
     "tags": [
-      "SR・MA"
+      "症例報告・集積"
     ],
     "summary_en": "Single-center experience and systematic review of robot-assisted pediatric oncology surgery. Eleven procedures for adnexal lesions included six mature teratomas and four ovariectomies. Additional cases involved sacrococcygeal tumor, neuroblastoma, and ganglioneuroblastoma. No conversions to open surgery. Demonstrates feasibility of robotic approach for selected pediatric GCT cases.",
     "summary_ja": "小児腫瘍ロボット支援手術11例報告。付属器病変6例が成熟奇形腫。さらに仙尾部腫瘍、神経芽細胞腫も報告。開腹転換なし。ロボット支援手術は選別された小児胚細胞腫瘍で可能だが、高度な訓練が必須。",
@@ -147311,7 +147290,6 @@
     "relevance_reviewed_at": "2026-09-27T14:19:25+00:00",
     "attrs": {
       "si": "multiple",
-      "sx": "mixed",
       "ag": "mixed",
       "hi": [
         "mature_teratoma"
@@ -147322,9 +147300,7 @@
       "n": 14,
       "th": [
         "surgery"
-      ],
-      "sc": "treatment",
-      "mt": "no"
+      ]
     }
   },
   {
@@ -148446,7 +148422,7 @@
     "doi": "10.1016/j.jpedsurg.2019.04.037",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This study examined 7 pediatric ovarian immature teratomas with different histological grades (1-3). Grade 3 tumors showed higher median AFP levels (221 ng/ml) than lower grades. All were stage I disease treated by surgery alone without chemotherapy, achieving event-free survival during 7-year follow-up.",
     "summary_ja": "本研究は、組織学的異型度(1～3)が異なる小児卵巣未熟奇形腫7例を検討した。異型度3の腫瘍では、低異型度の腫瘍よりAFP値中央値が高値(221ng/ml)であった。全例が病期I疾患で、化学療法を行わず手術のみで治療され、7年間のフォローアップにおいて無イベント生存を達成した。",
@@ -149653,7 +149629,7 @@
     "doi": "10.1016/j.jpag.2019.10.003",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective analysis of 30 pediatric female patients with malignant pelvic germ cell tumors (ages 11 months–22 years). Cohort included 10 yolk sac tumors, 8 dysgerminomas, and 5 immature teratomas. CT findings revealed characteristic features including 'bright dot sign' in YSTs, fibrovascular septa in dysgerminomas, and enhancement patterns aiding diagnostic differentiation.",
     "summary_ja": "11か月から22歳の小児および青年の女性患者で、骨盤悪性胚細胞腫瘍の30例を後方視的に解析した。内訳は卵黄嚢腫瘍10例、ディスジャーミノーマ8例、未熟奇形腫5例であった。CTでは、卵黄嚢腫瘍の「bright dot sign」やディスジャーミノーマの線維血管性隔壁など、腫瘍ごとの特徴が示された。増強パターンも鑑別診断の一助となる。",
@@ -150663,7 +150639,7 @@
     "doi": "10.1002/cncr.32628",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Case series of 25 relapsed germ cell tumor patients with progressive brain metastases treated with high-dose chemotherapy (carboplatin/etoposide) and peripheral blood stem cell transplantation. Twenty-two completed both HDCT cycles; 44% alive without evidence of disease at median 24.5-month follow-up, with 8/15 patients with prior progressive brain metastases achieving no evidence of disease.",
     "summary_ja": "カルボプラチン・エトポシドによる大量化学療法と末梢血幹細胞移植を施行された、進行性脳転移を伴う再発性胚細胞腫瘍患者25例の症例集積。22例がHDCTの2サイクルを完遂し、追跡期間中央値24.5か月で44%が無病生存中だった。HDCT前に進行性脳転移を有していた15例のうち8例が無病生存を達成した。",
@@ -152540,7 +152516,7 @@
     "doi": "10.4103/jiaps.JIAPS_219_18",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Prospective study of sacrococcygeal teratoma management and outcomes in 41 pediatric patients. Documented tumor characteristics (Altman classification), yolk sac tumor occurrence in 19.5%, surgical approaches, and long-term outcomes with 95% overall survival rate.",
     "summary_ja": "仙骨尾骨奇形腫41症例の前向き研究。腫瘍特性、19.5%でユークス肉腫を認め、複数の手術術式と95%の長期生存率を報告。",
@@ -156042,8 +156018,7 @@
       ],
       "n": 108,
       "th": [
-        "surgery",
-        "prognosis"
+        "surgery"
       ],
       "st": "retrospective_cohort"
     }
@@ -156607,7 +156582,7 @@
     "doi": "10.1002/uog.22002",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective multicenter study of 21 patients with malignant ovarian yolk sac tumors. Median age 25 years; characterized by markedly elevated AFP, multilocular-solid morphology with fine-textured hyperechoic solid tissue and rich vascularization on ultrasound.",
     "summary_ja": "悪性卵巣卵黄嚢腫瘍の21例を対象とした後方視的多施設研究。診断時の中央値年齢は25歳で、血清AFPが著明に上昇していた。超音波では、多房性充実性または充実性で、きめの細かい高エコー性の充実組織と豊富な血流を示すことが特徴であった。",
@@ -156621,14 +156596,14 @@
     "attrs": {
       "si": "ovary",
       "sx": "female",
+      "ag": "adult",
       "hi": [
         "yolk_sac_tumor"
       ],
       "n": 21,
       "th": [
         "diagnosis_imaging"
-      ],
-      "st": "retrospective_cohort"
+      ]
     }
   },
   {
@@ -157579,7 +157554,6 @@
         "surgery",
         "chemotherapy",
         "surveillance",
-        "fertility",
         "prognosis"
       ],
       "st": "retrospective_cohort"
@@ -161972,7 +161946,7 @@
     "doi": "10.4103/jfmpc.jfmpc_876_19",
     "url": "",
     "tags": [
-      "SR・MA"
+      "総説"
     ],
     "summary_en": "Comprehensive review of gestational trophoblastic neoplasia covering pathogenesis, diagnosis, and management including hydatidiform moles, choriocarcinoma, epithelioid trophoblastic tumors, and placental site trophoblastic tumors. Discusses novel agents for drug-resistant disease.",
     "summary_ja": "胞状奇胎、絨毛癌、上皮様絨毛性腫瘍、胎盤部絨毛性腫瘍を含むGTNの病態、診断、治療の包括的レビュー。薬剤耐性疾患への新規治療法を検討。",
@@ -163144,7 +163118,6 @@
     "relevance_reviewed_at": "2026-09-27T17:46:28+00:00",
     "attrs": {
       "si": "sacrococcygeal",
-      "ag": "child",
       "hi": [
         "gct_nos"
       ],
@@ -164312,7 +164285,7 @@
     "doi": "10.2147/TACG.S245093",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "Germline sequencing study of three Finnish families with familial GCT including malignant testicular teratoma, malignant ovarian teratoma with yolk sac tumor, and sacrococcygeal teratoma. Whole-genome sequencing identified rare variants in multiple genes enriched in affected families, supporting role of germline mutations in GCT development.",
     "summary_ja": "悪性精巣奇形腫、悪性卵巣奇形腫と卵黄嚢腫瘍、仙尾部奇形腫を含む家族性胚細胞腫瘍を持つ3つのフィンランド人家系の生殖系列シーケンシング研究である。全ゲノムシーケンシングにより、罹患家系に集積する複数の遺伝子の稀な変異が同定された。",
@@ -165677,6 +165650,7 @@
       ],
       "n": 39,
       "th": [
+        "diagnosis_imaging",
         "pathology_molecular",
         "prognosis"
       ],
@@ -176189,15 +176163,13 @@
     "attrs": {
       "si": "sacrococcygeal",
       "sx": "mixed",
-      "hi": [
-        "gct_nos"
-      ],
       "tr": [
         "surgery"
       ],
       "n": 15,
       "th": [
-        "late_effects"
+        "late_effects",
+        "diagnosis_imaging"
       ]
     }
   },
@@ -176496,7 +176468,7 @@
     "doi": "10.1111/iju.70267",
     "url": "",
     "tags": [
-      "非ランダム化試験"
+      "症例報告・集積"
     ],
     "summary_en": "The authors developed a bilateral nerve-sparing laparoscopic retroperitoneal lymph node dissection for testicular cancer patients with small residual masses after chemotherapy. The technique was first practiced on Thiel-fixed cadavers to identify and preserve the lumbar splanchnic nerves. Ten patients, six with non-seminoma and four with seminoma, underwent the procedure with low blood loss. Nerves were preserved in all cases, ejaculatory function was retained in nine, and grade 1 chyle leakage occurred in five patients, all managed conservatively. Long-term oncologic follow-up is still required.",
     "summary_ja": "化学療法後に残存腫瘤を有する精巣がん患者を対象に、両側神経温存の腹腔鏡下後腹膜リンパ節郭清を開発し施行した報告。献体での訓練を経て10例に実施し、全例で腰部内臓神経を温存した。射精機能は9例で保たれた。",
@@ -176791,8 +176763,8 @@
       ],
       "n": 297,
       "th": [
-        "epidemiology",
-        "prognosis"
+        "prognosis",
+        "epidemiology"
       ],
       "st": "retrospective_cohort"
     }
@@ -178076,7 +178048,7 @@
     "doi": "10.1007/s11255-025-04979-0",
     "url": "",
     "tags": [
-      "観察研究"
+      "非ランダム化試験"
     ],
     "summary_en": "A clinical study of 11 patients (aged 4 to 58) with neurogenic bladder after radical hysterectomy or sacrococcygeal teratoma resection, treated with obturator-to-pelvic nerve rerouting. Nine regained voluntary voiding, with increased voiding volume, reduced residual urine, improved detrusor pressure, and fewer urinary infections. Creatinine normalized in three of four patients with elevated values. No complications were reported. The authors conclude that this somatic-to-autonomic nerve regeneration technique can restore bladder function after pelvic nerve injury.",
     "summary_ja": "根治的子宮摘出術または仙尾部奇形腫切除後に神経因性膀胱を来した11例に対する、閉鎖神経から骨盤神経への再配線術の報告です。9例で自排尿が回復し、排尿量や残尿量、排尿筋圧が改善しました。合併症は報告されませんでした。骨盤神経損傷後の膀胱機能回復に有望とされています。",
@@ -178884,7 +178856,7 @@
     "doi": "10.1136/bmjopen-2025-112492",
     "url": "",
     "tags": [
-      "その他"
+      "SR・MA"
     ],
     "summary_en": "This protocol describes a three-phase project to develop a core outcome set for surgical treatment of sacrococcygeal teratoma in children. Phases include a systematic review of reported outcomes, an international Delphi survey among clinicians, researchers and patient representatives, and a final consensus meeting. It follows COMET, COS-STAD and COS-STAR guidance. The authors aim to standardize outcome reporting and support international treatment guidelines.",
     "summary_ja": "小児仙尾部奇形腫の外科的治療に関するコアアウトカムセット（COS）の開発計画を示すプロトコールである。報告されたアウトカムを調べるシステマティックレビュー、臨床家・研究者・患者代表を対象とした国際デルファイ調査、最終的な合意形成会議の3段階からなる。アウトカム報告の標準化と国際的な治療ガイドライン策定を目指している。",
@@ -181639,7 +181611,6 @@
       "n": 1377,
       "th": [
         "prognosis",
-        "surveillance",
         "pathology_molecular"
       ],
       "st": "retrospective_cohort"
@@ -181998,13 +181969,12 @@
         "seminoma_germinoma"
       ],
       "tr": [
-        "surgery",
-        "observation"
+        "surgery"
       ],
       "n": 2,
       "th": [
-        "diagnosis_imaging",
         "surgery",
+        "diagnosis_imaging",
         "pathology_molecular"
       ]
     }
@@ -182314,17 +182284,19 @@
     "relevance_reviewed_at": "2026-11-09T07:29:29+00:00",
     "attrs": {
       "si": "ovary",
-      "sx": "female",
+      "sx": "mixed",
       "ag": "mixed",
       "hi": [
-        "mature_teratoma"
+        "gct_nos"
       ],
       "tr": [
         "surgery"
       ],
       "n": 97,
       "th": [
-        "prognosis"
+        "surgery",
+        "prognosis",
+        "diagnosis_imaging"
       ],
       "st": "retrospective_cohort"
     }
@@ -182550,7 +182522,7 @@
     "doi": "10.1111/aogs.70160",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective case series from the Sheffield Trophoblastic Disease Centre (2000-2023) included 22 atypical placental site nodules. Ten patients (45%) underwent surgical management, mostly total abdominal hysterectomy. Twelve patients opted primarily for conservative management, and some later chose hysterectomy after counselling. None developed histological gestational trophoblastic neoplasia. The authors note this contrasts with reported malignancy risks of 11-14% and call for an international consensus on management and follow-up of atypical placental site nodules.",
     "summary_ja": "2000〜2023年にシェフィールド絨毛性疾患センターで診断された非典型胎盤部結節22例の後方視的症例集積。45%が外科的管理を受け、妊娠性絨毛性腫瘍への進展は認めなかった。既報の悪性化リスクとの差異を指摘し、国際的なコンセンサスの必要性を述べている。",
@@ -183763,6 +183735,9 @@
     "attrs": {
       "si": "sacrococcygeal",
       "ag": "infant",
+      "hi": [
+        "gct_nos"
+      ],
       "tr": [
         "surgery"
       ],
@@ -185081,6 +185056,9 @@
     "relevance_reviewed_at": "2026-11-09T07:31:49+00:00",
     "attrs": {
       "sx": "mixed",
+      "tr": [
+        "surgery"
+      ],
       "n": 45,
       "th": [
         "prognosis"
@@ -189963,9 +189941,7 @@
       "n": 1,
       "th": [
         "diagnosis_imaging",
-        "surgery",
-        "surveillance",
-        "pathology_molecular"
+        "surveillance"
       ]
     }
   },
@@ -192051,14 +192027,15 @@
         "gct_nos"
       ],
       "tr": [
-        "observation",
+        "surgery",
         "chemotherapy",
-        "radiotherapy"
+        "radiotherapy",
+        "observation"
       ],
       "n": 170,
       "th": [
         "late_effects",
-        "chemotherapy"
+        "qol"
       ],
       "st": "cross_sectional"
     }
@@ -192401,7 +192378,7 @@
     "doi": "10.1212/NXI.0000000000200597",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This study describes 17 patients with anti-KLHL11 encephalitis identified from screening of 1,361 individuals. Cerebellar ataxia, brainstem encephalitis, and opsoclonus-myoclonus were common. Tumors were found in 59% of cases, most often seminoma (n=5), and one ovarian teratoma. Most patients received first-line immunotherapy, and 67% of those with outcomes improved or stabilized, although six patients died within 12 months, mainly from encephalitis or cancer. The authors recommend early diagnosis to enable prompt oncologic and immunologic treatment.",
     "summary_ja": "1,361例のスクリーニングで同定された17例の抗KLHL11脳炎。小脳失調や脳幹脳炎が主体で、腫瘍は59％に認められ、セミノーマが最も多かった。早期診断による腫瘍治療と免疫療法の重要性を指摘している。",
@@ -192415,15 +192392,11 @@
     "attrs": {
       "si": "multiple",
       "sx": "mixed",
-      "ag": "adult",
-      "hi": [
-        "seminoma_germinoma"
-      ],
+      "ag": "mixed",
       "n": 17,
       "th": [
         "prognosis"
-      ],
-      "st": "retrospective_cohort"
+      ]
     }
   },
   {
@@ -194216,15 +194189,15 @@
     "attrs": {
       "si": "testis",
       "sx": "male",
-      "ag": "mixed",
       "tr": [
-        "surgery"
+        "surgery",
+        "observation"
       ],
       "n": 194,
       "th": [
         "surgery",
         "fertility",
-        "late_effects"
+        "surveillance"
       ],
       "st": "retrospective_cohort"
     }
@@ -196428,7 +196401,7 @@
     "doi": "10.1016/j.fertnstert.2026.06.027",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "その他"
     ],
     "summary_en": "This surgical video demonstrates fertility-sparing robot-assisted bilateral ovarian cystectomy for multiple large mature cystic teratomas in a 25-year-old nulligravid woman. Key steps included vasoconstrictive infiltration, hydrodissection, blunt dissection with targeted monopolar energy, traction-countertraction enucleation, and selective suturing of the ovarian cortex. Pathology confirmed bilateral mature cystic teratomas, and the postoperative course was uncomplicated. The authors argue that extensive bilateral disease does not preclude tissue-preserving minimally invasive surgery.",
     "summary_ja": "未経妊の25歳女性に生じた多発性両側卵巣成熟嚢胞性奇形腫に対し、妊孕性を温存するロボット支援両側卵巣嚢腫摘出術を示した手術動画です。血管収縮薬の浸潤、水剥離、標的を絞った単極エネルギー、選択的縫合などの要点を解説しています。病理は両側成熟嚢胞性奇形腫で、術後経過は順調でした。両側多発病変でも組織温存の低侵襲手術が可能と結論づけています。",
@@ -199769,7 +199742,7 @@
     "doi": "10.3389/fimmu.2026.1752528",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "観察研究"
     ],
     "summary_en": "This study integrated network toxicology, bulk and single-cell RNA sequencing, and clinical data to examine how acetyl tributyl citrate (ATBC), a plasticizer, relates to prognosis in testicular seminoma. PDK1 and OARD1 were identified as ATBC-associated prognostic genes, and a risk model built in the TCGA-TGCT cohort achieved 1-, 2-, and 3-year AUCs above 0.6. Five cell subtypes were identified by single-cell analysis, with B cells considered the key population. Immunohistochemistry showed lower PDK1 and OARD1 protein levels in seminoma tissue than in normal testis. The authors propose these genes as prognostic biomarkers, though the findings are largely computational and require further validation.",
     "summary_ja": "可塑剤ATBCと精巣セミノーマの予後に関連する遺伝子をネットワーク毒性学と複数の解析で検討。PDK1とOARD1が予後因子として同定され、TCGAコホートでのリスクモデルは1〜3年AUCが0.6超であった。免疫組織化学では腫瘍組織で両タンパクが低下していた。計算解析が中心で、さらなる検証が必要である。",
@@ -200564,6 +200537,7 @@
       "sx": "female",
       "ag": "mixed",
       "hi": [
+        "mature_teratoma",
         "teratoma_with_malignant_transformation"
       ],
       "n": 26,
@@ -200807,7 +200781,7 @@
       "n": 126,
       "th": [
         "fertility",
-        "late_effects"
+        "pathology_molecular"
       ],
       "st": "retrospective_cohort"
     }
@@ -201190,7 +201164,7 @@
     "doi": "10.3390/cancers18152386",
     "url": "",
     "tags": [
-      "SR・MA"
+      "総説"
     ],
     "summary_en": "This review synthesizes NLRP7 biology in recurrent hydatidiform mole and gestational trophoblastic neoplasia, including choriocarcinoma. NLRP7 loss disrupts subcortical maternal complex assembly, maternal DMR methylation, and HLA-C-dependent immune privilege, while it is reported to be up-regulated in choriocarcinoma. Genetic permissiveness for autologous-oocyte pregnancy depends on variant type. The authors propose a framework linking cancer surveillance with reproductive decision-making, which is hypothesis-generating rather than validated.",
     "summary_ja": "反復性胞状奇胎の原因遺伝子NLRP7について、絨毛癌を含む妊娠性絨毛性腫瘍との関係を統合した総説。NLRP7の機能喪失はメチル化や免疫寛容に影響し、絨毛癌では発現上昇が報告されている。変異の型により自己卵子での妊娠可能性が異なるとし、がん監視と生殖判断を結ぶ仮説的枠組みを提案する。",
@@ -201862,6 +201836,9 @@
     "relevance_reviewed_at": "2026-11-09T08:04:14+00:00",
     "attrs": {
       "sx": "female",
+      "hi": [
+        "gestational_choriocarcinoma"
+      ],
       "tr": [
         "chemotherapy"
       ],
@@ -205021,7 +204998,7 @@
     "doi": "10.1097/JU.0000000000005317",
     "url": "",
     "tags": [
-      "観察研究"
+      "その他"
     ],
     "summary_en": "This cost-utility microsimulation compares open nerve-sparing retroperitoneal lymph node dissection (RPLND) with three cycles of BEP chemotherapy for marker-negative stage IIA nonseminomatous germ cell tumour, using a lifetime horizon and a simulated cohort of 300,000 patients. RPLND cost less ($50,735 versus $91,830) and yielded 1.57 more QALYs, making it the dominant strategy. Chemotherapy became cost-effective only under extreme assumptions, such as a 3-year progression risk after RPLND above 27.8% or no chemotherapy toxicity. The authors conclude that RPLND should be preferred for most patients.",
     "summary_ja": "マーカー陰性の病期IIA非セミノーマ性胚細胞腫瘍について、後腹膜リンパ節郭清と化学療法を費用と質調整生存年で比較したシミュレーション研究である。後腹膜リンパ節郭清は費用が低く、質調整生存年も高かった。化学療法が費用対効果を持つのは、再発リスクや毒性が極端な場合に限られた。",
@@ -205878,14 +205855,14 @@
     "relevance_reviewed_at": "2026-11-09T08:11:22+00:00",
     "attrs": {
       "si": "sacrococcygeal",
+      "ag": "infant",
       "tr": [
         "surgery"
       ],
       "n": 36,
       "th": [
         "diagnosis_imaging",
-        "prognosis",
-        "pathology_molecular"
+        "prognosis"
       ],
       "st": "retrospective_cohort"
     }
@@ -207119,7 +207096,7 @@
     "doi": "10.7759/cureus.116166",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "This retrospective observational study reviewed 69 patients diagnosed with gestational trophoblastic disease at a tertiary centre in India over a two-month period. Hydatidiform mole accounted for 94.2 percent of cases, with choriocarcinoma in 4.3 percent and invasive mole in 1.4 percent. Most patients had pre-evacuation beta-hCG above 100,000 mIU/mL. Complete resolution was achieved in 89.9 percent, while 10.1 percent developed persistent or invasive disease. The authors emphasise early diagnosis, prompt treatment and regular beta-hCG surveillance.",
     "summary_ja": "インドの三次施設で妊娠性絨毛性疾患69例を後方視的に解析した研究。胞状奇胎が94%を占め、絨毛癌と侵入奇胎は少数だった。完全寛解は89.9%であり、早期診断、治療、β-hCGによる定期的監視の重要性を強調している。",
@@ -208469,7 +208446,7 @@
     "doi": "10.4103/jcrt.jcrt_2243_25",
     "url": "",
     "tags": [
-      "症例報告・集積"
+      "観察研究"
     ],
     "summary_en": "This retrospective study of 16 infants aged 12 months or younger with histopathologically confirmed extragonadal germ cell tumors, managed at a rural North Indian tertiary centre from 2019 to 2025, found sacrococcygeal location in 87.5% and mature teratoma in all cases. Complete excision with tumor-free margins was achieved universally, and superficial surgical site infections occurred in three infants. Antenatal diagnosis was made in only 12.5%, well below international benchmarks. No recurrence or death occurred during a median follow-up of 8 months. The authors stress that longer surveillance of at least 3 to 5 years is essential.",
     "summary_ja": "2019〜2025年に北インドの三次施設で治療された生後12か月以下の性腺外胚細胞腫瘍16例の後方視的研究である。仙尾部が87.5%を占め、全例が成熟奇形腫で、完全切除が得られた。出生前診断は12.5%にとどまり国際的水準を下回った。平均8か月の観察で再発・死亡はなかったが、より長期の経過観察が必要とされる。",
@@ -208732,9 +208709,9 @@
       ],
       "n": 18,
       "th": [
-        "chemotherapy",
-        "surgery",
-        "pathology_molecular"
+        "diagnosis_imaging",
+        "pathology_molecular",
+        "surgery"
       ],
       "st": "diagnostic_accuracy"
     }
@@ -209791,7 +209768,7 @@
     "attrs": {
       "th": [
         "surgery",
-        "qol"
+        "late_effects"
       ]
     }
   },
@@ -211635,7 +211612,14 @@
     "relevance_reviewed_at": "2026-11-12 13:28:58",
     "attrs": {
       "si": "multiple",
-      "sx": "mixed",
+      "tr": [
+        "chemotherapy",
+        "surgery"
+      ],
+      "th": [
+        "chemotherapy",
+        "surgery"
+      ],
       "sc": "treatment",
       "mt": "no"
     }
@@ -212319,7 +212303,7 @@
     "doi": "10.3390/ijms27135786",
     "url": "",
     "tags": [
-      "基礎・トランスレーショナル"
+      "症例報告・集積"
     ],
     "summary_en": "This integrated histopathologic and targeted genomic study examined three gastric adenocarcinomas with yolk sac tumor differentiation. All showed adenocarcinoma with reticular, microcystic, and papillary yolk sac tumor-like patterns and AFP and Glypican-3 expression. Targeted sequencing with a 523-gene panel found microsatellite-stable tumors with intermediate mutational burden, alterations in PI3K-AKT and RTK/RAS-MAPK pathways, and recurrent CCND3 variants and MDM2 gains. The authors suggest yolk sac tumor differentiation may reflect epithelial tumor plasticity rather than germ cell origin, although larger studies are needed.",
     "summary_ja": "卵黄嚢腫瘍様分化を伴う胃腺癌3例を、組織病理学と標的遺伝子解析で統合的に検討した。全例で網状・微小嚢胞状・乳頭状の卵黄嚢腫瘍様パターンとAFP、Glypican-3の発現を認めた。523遺伝子パネルの解析では、マイクロサテライト安定型で中等度の腫瘍遺伝子変異量を示し、PI3K-AKTおよびRTK/RAS-MAPKシグナル経路の異常を認めた。卵黄嚢腫瘍様分化は胚細胞由来ではなく上皮性腫瘍の可塑性を反映する可能性が示唆された。",
@@ -212497,6 +212481,9 @@
     "attrs": {
       "si": "ovary",
       "sx": "female",
+      "hi": [
+        "mature_teratoma"
+      ],
       "n": 1674,
       "th": [
         "diagnosis_imaging"
@@ -213027,7 +213014,7 @@
     "doi": "10.7759/cureus.77574",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "A retrospective clinicopathological study of 455 ovarian neoplasms classified tumors by WHO criteria. Surface epithelial tumors predominated (72%), while germ cell tumors comprised 19%, with mature cystic teratoma being the most common benign GCT (80 cases, 17.6%). The study provides broad histopathological spectrum and distribution of ovarian neoplasms.",
     "summary_ja": "455例の卵巣腫瘍の病理組織学的分析研究。上皮性腫瘍が72%で主流であり、胚細胞腫瘍は19%を占めた。最も一般的な良性胚細胞腫瘍は成熟嚢胞性奇形腫(80例、17.6%)であった。卵巣腫瘍の広範な病理学的スペクトラムを提供している。",
@@ -213042,19 +213029,11 @@
       "si": "ovary",
       "sx": "female",
       "ag": "mixed",
-      "hi": [
-        "gct_nos",
-        "mature_teratoma"
-      ],
-      "tr": [
-        "surgery"
-      ],
       "n": 455,
       "th": [
         "pathology_molecular",
         "epidemiology"
-      ],
-      "st": "cross_sectional"
+      ]
     }
   },
   {
@@ -213795,15 +213774,15 @@
     "relevance_note": "人の判断(2026-11-12): 掲載。",
     "relevance_reviewed_at": "2026-11-12 13:28:58",
     "attrs": {
-      "ag": "mixed",
+      "si": "multiple",
+      "ag": "child",
+      "hi": [
+        "gct_nos"
+      ],
       "tr": [
         "chemotherapy"
       ],
       "n": 42,
-      "th": [
-        "chemotherapy",
-        "prognosis"
-      ],
       "st": "retrospective_cohort"
     }
   },
@@ -214227,7 +214206,7 @@
     "doi": "10.12998/wjcc.v12.i22.4932",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective analysis of 17 ovarian collision tumors (distinct histologic types coexisting in same mass) with ultrasound and O-RADS evaluation. One case combined mature cystic teratoma with high-grade serous carcinoma. Average age 36.7 years. Most collision tumors (64.7%) had O-RADS score 4 with malignant characteristics. Epithelial-mesenchymal combinations most common.",
     "summary_ja": "17症例の卵巣衝突腫瘍（異なる組織型が同一腫瘍内に共存）の後向き分析。1症例は成熟嚢胞性奇形腫と高悪性度漿液性がんの組み合わせ。平均年齢36.7歳。64.7%がO-RADS score 4の悪性特性を示した。上皮間葉系の組み合わせが最も多かった。",
@@ -214420,9 +214399,6 @@
       "si": "multiple",
       "sx": "female",
       "ag": "mixed",
-      "hi": [
-        "choriocarcinoma"
-      ],
       "n": 441,
       "th": [
         "epidemiology",
@@ -215275,7 +215251,7 @@
     "doi": "10.3389/fneur.2023.1193211",
     "url": "",
     "tags": [
-      "観察研究"
+      "SR・MA"
     ],
     "summary_en": "Retrospective study and systematic review of neoplasms associated with MOG antibody-associated disease (MOGAD), identifying teratomas (n=4) among associated tumors. Concludes MOGAD is not a true paraneoplastic disease, with most patients classified as non-PNS; teratomas frequently associated with MOGAD but not representing primary paraneoplastic syndrome.",
     "summary_ja": "MOG抗体関連疾患(MOGAD)患者コホートで見出された腫瘍(特に奇形腫n=4を含む)の臨床特性を検討。MOGADは真の傍腫瘍症候群ではなく、多くの患者がnon-PNSに分類されること、奇形腫との関連が報告されていることを示している。",
@@ -215865,7 +215841,7 @@
     "doi": "10.1016/j.jpag.2021.08.007",
     "url": "",
     "tags": [
-      "観察研究"
+      "症例報告・集積"
     ],
     "summary_en": "Retrospective study of 28 antenatal ovarian torsion cases. Neoplastic involvement rare but documented; included serous cystadenoma and gonadoblastoma. Surgery safely managed using minimally invasive techniques.",
     "summary_ja": "出生前卵巣捻転28例の検討。腫瘍性病変はまれだがゴナドブラストーマなどを認めた。腹腔鏡手術で安全に管理可能であった。",
@@ -216210,12 +216186,10 @@
     "attrs": {
       "si": "ovary",
       "sx": "female",
-      "hi": [
-        "mature_teratoma"
-      ],
       "n": 1001,
       "th": [
-        "diagnosis_imaging"
+        "diagnosis_imaging",
+        "epidemiology"
       ],
       "st": "diagnostic_accuracy"
     }
@@ -219861,7 +219835,7 @@
     "doi": "10.1186/s12885-026-16829-y",
     "url": "",
     "tags": [
-      "観察研究"
+      "基礎・トランスレーショナル"
     ],
     "summary_en": "This multicentric study applied nanopore whole-transcriptome sequencing to 56 pediatric tumors, including germinomas, yolk sac tumors, mature and immature teratomas, mixed tumors and embryonal carcinomas, to build a machine learning classifier. The model distinguished germ cell tumors from other pediatric solid tumors with 98.9% overall accuracy and reached 90.3% accuracy for subtype classification. Performance was maintained in an independent cohort, and FFPE-derived profiles were highly concordant with frozen tissue. The authors argue this low-infrastructure approach could support molecular diagnosis in low- and middle-income countries.",
     "summary_ja": "小児胚細胞腫瘍56例のナノポア全トランスクリプトーム解析から機械学習分類器を構築した。胚細胞腫瘍を他の小児固形腫瘍と区別する精度は98.9%、組織型分類の精度は90.3%であった。独立コホートでも性能は維持され、FFPE検体でも凍結組織と高い一致を示した。少ない設備で実施できるため、低中所得国での分子診断への応用が期待される。",
@@ -220298,9 +220272,9 @@
       ],
       "n": 1,
       "th": [
-        "diagnosis_imaging",
         "surgery",
-        "pathology_molecular"
+        "diagnosis_imaging",
+        "prognosis"
       ]
     }
   },
@@ -220931,7 +220905,7 @@
     "doi": "10.1111/andr.70168",
     "url": "",
     "tags": [
-      "観察研究"
+      "総説"
     ],
     "summary_en": "This paper describes the Testicular Cancer Consortium (TECAC), established in 2012 by researchers from over 25 centers in Europe and North America to investigate the genetic susceptibility of testicular germ cell tumors. It summarizes the consortium's governance, data-sharing procedures and holdings, including SNP-array data on over 13,500 cases, whole-exome sequencing on over 4,500 cases and low-pass genome sequencing on over 2,700 cases. Fifteen publications have resulted from TECAC data, identifying genes involved in germ cell development, sex determination, chromosome segregation and RNA transcription. The authors invite investigators with relevant data to join.",
     "summary_ja": "2012年に欧米の25以上の施設で設立された精巣がんコンソーシアム(TECAC)の概要を紹介。精巣胚細胞腫瘍の遺伝学的感受性を調べるため、SNPアレイ、全エクソーム解析、低深度全ゲノム解析のデータを保有している。これまでに15報の論文が発表され、胚細胞発生、性決定、染色体分配、RNA転写に関わる遺伝子が同定された。",
@@ -221563,10 +221537,10 @@
       "n": 84,
       "th": [
         "diagnosis_imaging",
-        "pathology_molecular",
-        "epidemiology"
+        "epidemiology",
+        "pathology_molecular"
       ],
-      "st": "diagnostic_accuracy"
+      "st": "cross_sectional"
     }
   },
   {
