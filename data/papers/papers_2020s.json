@@ -223555,5 +223555,405 @@
     "relevance_status": "kept",
     "relevance_note": "精巣胚細胞腫瘍の細胞株を用いた基礎研究で、胚細胞腫瘍が主題のため関連する。",
     "relevance_reviewed_at": "2026-12-21T01:27:11+00:00"
+  },
+  {
+    "id": "pmid-43219473",
+    "title": "A Giant 21.425-kg Benign Mature Cystic Ovarian Teratoma Presenting as a Decade-Long Abdominal Distension.",
+    "title_ja": "巨大な（21.425 kg）良性成熟嚢胞性卵巣奇形腫：10年間の腹部膨満を呈した症例",
+    "authors": [
+      "Moameren M",
+      "Yepthomi N",
+      "Linyu V",
+      "Longkumer T",
+      "Momin R"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43219473",
+    "doi": "10.7759/cureus.119992",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 55-year-old woman with a decade of progressive abdominal distension, mimicking pregnancy, due to a giant benign mature cystic ovarian teratoma. CT showed a 22.5 × 35.5 × 40.9 cm multilobulated cystic mass with fat and calcification. She underwent total abdominal hysterectomy and bilateral salpingo-oophorectomy, and the intact 21.425 kg tumor was removed without spillage. Histopathology showed ectodermal, mesodermal, and endodermal elements without malignant transformation. The authors conclude that even long-standing giant teratomas can be safely resected with careful preoperative planning.",
+    "summary_ja": "10年間にわたる腹部膨満を主訴とした55歳女性の、21.425 kgに及ぶ巨大な良性成熟嚢胞性卵巣奇形腫の症例報告。コンピュータ断層撮影(CT)で22.5 × 35.5 × 40.9 cmの多房性嚢胞性腫瘤が示された。子宮全摘術と両側卵管卵巣摘出術により、腫瘍は破綻なく摘出された。病理組織学的に悪性転化は認めず、慎重な術前計画により安全な切除が可能であったと述べている。",
+    "abstract": "Benign mature cystic teratomas (MCTs) represent a common category of ovarian germ cell neoplasms, yet progression into a giant mass exceeding 15 cm remains an extraordinary clinical event that complicates both diagnostic evaluation and surgical resection. This report describes a 55-year-old woman who presented with a 10-year history of slowly progressive abdominal distension that clinically mimicked a full-term pregnancy. Transabdominal ultrasound showed a large heterogeneous pelvic mass extending to the epigastrium, with normal ovarian anatomy not clearly visualised. Contrast-enhanced CT of the abdomen and pelvis showed a large multilobulated cystic mass measuring 22.5 × 35.5 × 40.9 cm. The lesion was predominantly of fluid attenuation, with scattered enhancing soft tissue components interspersed with foci of fat attenuation and dense, irregular focal calcification, and displacement of adjacent bowel loops. She underwent exploratory laparotomy with total abdominal hysterectomy and bilateral salpingo-oophorectomy. A large, intact ovarian tumour weighing 21.425 kg was removed without spillage or capsular rupture. Histopathology confirmed a benign mature cystic teratoma containing ectodermal, mesodermal, and endodermal elements, with no evidence of malignant transformation. This case describes an exceptionally large benign mature cystic teratoma and shows that even long-standing giant teratomas can be safely removed with careful preoperative planning and complete surgical excision.",
+    "abstract_ja": "背景：良性成熟嚢胞性奇形腫（MCT）は、卵巣胚細胞腫瘍の一般的なカテゴリーであるが、15 cmを超える巨大な腫瘤へと進展することは、きわめて稀な臨床的事象であり、診断評価と外科的切除を複雑にする。\n症例：本報告は、10年間にわたり緩徐に進行する腹部膨満を主訴とした55歳女性の症例を記述する。経腹超音波検査で、上腹部まで広がる大きな不均一な骨盤内腫瘤が示され、正常な卵巣の解剖は明確に描出されなかった。造影コンピュータ断層撮影(CT)では、22.5 × 35.5 × 40.9 cmの大きな多房性嚢胞性腫瘤が示された。病変は主に液体のCT値を示し、散在する増強を示す軟部組織成分、脂肪のCT値を示す部分、濃く不規則な局所的石灰化が混在し、隣接する腸管ループの変位を伴っていた。患者は試験開腹術、単純子宮全摘術、および両側卵管卵巣摘出術を受けた。重さ21.425 kgの大きな無傷の卵巣腫瘍が、内容物の漏出や被膜破綻なく摘出された。病理組織学的検査で、外胚葉、中胚葉、内胚葉成分を含む良性成熟嚢胞性奇形腫が確認され、悪性転化の所見はなかった。\n結論：本症例は、非常に大きな良性成熟嚢胞性奇形腫を記述し、長期間存在した巨大奇形腫でも、慎重な術前計画と完全な外科的切除により安全に摘除しうることを示している。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "巨大な良性成熟嚢胞性卵巣奇形腫の症例報告で、卵巣胚細胞腫瘍が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43220756",
+    "title": "Cytogenetic and Epigenetic Insights into Nephroblastoma-Like Lesions in Testicular Germ Cell Tumors.",
+    "title_ja": "精巣胚細胞腫瘍における腎芽腫様病変の細胞遺伝学的およびエピジェネティックな解析",
+    "authors": [
+      "Michalova K",
+      "Acosta AM",
+      "Hruby M",
+      "Martinek P",
+      "Grendar M",
+      "Bridge JA",
+      "Fernandez IM",
+      "Robledo Arribas MC",
+      "Contreras F",
+      "Wobker SE",
+      "Michal M",
+      "Ulbright TM",
+      "Gonzalez IA"
+    ],
+    "journal": "Am J Surg Pathol",
+    "year": 2026,
+    "pmid": "43220756",
+    "doi": "10.1097/PAS.0000000000002658",
+    "url": "",
+    "tags": [
+      "基礎・トランスレーショナル"
+    ],
+    "summary_en": "This study examined cytogenetic and epigenetic features of nephroblastoma-like lesions in 21 tumors, including six arising in testicular germ cell tumors, seven non-GCT nephroblastomas, and eight teratomas. FISH and low-pass sequencing assessed 12p gain, and methylation array profiling was performed. All six GCT-associated lesions showed 12p gain, whereas only four of seven non-GCT nephroblastomas showed chromosome 12 gain. Methylation profiling separated most GCT-associated lesions from somatic nephroblastomas and aligned them with postpubertal-type teratomas. Findings are hypothesis-generating given the small cohort.",
+    "summary_ja": "精巣胚細胞腫瘍に関連する腎芽腫様病変6例、非GCT腎芽腫7例、奇形腫8例の計21腫瘍を対象とした細胞遺伝学的およびエピジェネティック解析。GCT関連病変は全例で12p増加を示し、DNAメチル化解析では思春期後型奇形腫と一致した。非GCT腎芽腫との鑑別に寄与する可能性があるが、症例数が少ないため仮説生成的な所見である。",
+    "abstract": "Tumor components resembling nephroblastoma may occur in postpubertal-type (GCNIS-derived) testicular teratomas; such nephroblastic (hereafter \"nephroblastoma-like\") components exceeding 5 mm are classified as somatic-type malignancies. Their molecular basis remains poorly defined. We hypothesized that nephroblastoma-like lesions arising in testicular postpubertal-type teratomas, although morphologically indistinguishable from nephroblastomas of true somatic origin, differ from them at the cytogenetic and epigenetic level. The series comprised 21 tumors: 6 nephroblastoma-like tumors of testicular germ cell tumor (GCT) origin, 7 nephroblastomas of non-GCT (somatic) origin, 5 postpubertal-type and 3 prepubertal-type teratomas. Chromosome 12p gain was assessed by clinically validated FISH (ETV6/CEN12) and low-pass whole-genome sequencing; genome-wide DNA methylation profiling was performed using the Illumina Infinium MethylationEPIC v2.0 array with unsupervised dimensionality reduction and hierarchical clustering. All 6 GCT-associated nephroblastoma-like tumors demonstrated 12p gain. Chromosome 12 gain was identified in 4/7 non-GCT nephroblastomas (57%), comprising whole-chromosome 12 gain (n=3) and 12p gain with partial 12q gain (n=1); none showed isolated 12p gain. In methylation profiling (18 cases), unsupervised analyses separated 5/6 (83%) GCT-associated nephroblastoma-like tumors from non-GCT nephroblastomas and aligned them with postpubertal-type teratomas; one clustered with non-GCT nephroblastomas. Nephroblastoma-like tumors arising in association with testicular GCTs consistently show 12p gain, confirming their germ cell origin, and most demonstrate a germ cell-core methylome aligned with postpubertal-type teratomas. Given the limited cohort size, these findings should be considered hypothesis-generating and require validation in larger studies.",
+    "abstract_ja": "思春期後型（GCNIS由来）の精巣奇形腫では、腎芽腫様の腫瘍成分が生じることがあり、5 mmを超える腎芽腫様成分は体細胞型悪性腫瘍に分類される。その分子基盤はまだ十分に解明されていない。我々は、思春期後型精巣奇形腫に生じる腎芽腫様病変は、形態学的には真の体細胞起源の腎芽腫と区別できないが、細胞遺伝学的およびエピジェネティックなレベルで異なるという仮説を立てた。\n本研究の対象は21例の腫瘍であった。内訳は、精巣胚細胞腫瘍（GCT）由来の腎芽腫様腫瘍6例、非GCT（体細胞）由来の腎芽腫7例、思春期後型奇形腫5例、思春期前型奇形腫3例である。12p染色体の増加は、臨床的に妥当性が確認されたFISH（ETV6/CEN12）と低深度全ゲノムシーケンスにより評価した。ゲノム全体のDNAメチル化プロファイリングは、Illumina Infinium MethylationEPIC v2.0アレイを用い、教師なし次元削減と階層的クラスタリングで解析した。\nGCT関連の腎芽腫様腫瘍6例すべてで12p増加が認められた。非GCT腎芽腫では7例中4例（57%）に染色体12の増加が認められ、全染色体12の増加（3例）と12p増加＋部分的な12q増加（1例）からなり、単独の12p増加を示す例はなかった。メチル化プロファイリング（18例）では、教師なし解析により、GCT関連の腎芽腫様腫瘍6例中5例（83%）が非GCT腎芽腫から分離され、思春期後型奇形腫と一致した。1例は非GCT腎芽腫とクラスターを形成した。\n精巣GCTに関連して生じる腎芽腫様腫瘍は、一貫して12p増加を示し、その胚細胞起源を裏付けている。また大半は、思春期後型奇形腫と一致する胚細胞コアのメチローム（germ cell-core methylome）を示す。症例数が限られているため、これらの所見は仮説生成的なものとみなし、より大規模な研究での検証が必要である。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣胚細胞腫瘍に関連する腎芽腫様病変の分子解析で、胚細胞腫瘍が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00"
+  },
+  {
+    "id": "pmid-43222033",
+    "title": "When the Yolk Sac Appears in the Thigh: A Rare Case and Its Therapeutic Journey.",
+    "title_ja": "大腿部に出現した卵黄嚢腫瘍：稀な症例とその治療経過",
+    "authors": [
+      "Varsha",
+      "Mandal P",
+      "Dhankar M"
+    ],
+    "journal": "J Pediatr Hematol Oncol",
+    "year": 2026,
+    "pmid": "43222033",
+    "doi": "10.1097/MPH.0000000000003339",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes an 11-month-old girl with a pure extragonadal yolk sac tumor of the thigh and inguinal region, with lymphadenopathy and pulmonary metastases. Serum AFP was elevated, and histopathology with immunohistochemistry confirmed the diagnosis. Treatment consisted of two cycles of neoadjuvant chemotherapy, surgical excision, and two cycles of adjuvant therapy. Imaging showed radiological response and AFP declined, but the patient was lost to follow-up. The authors highlight the atypical presentation and need for multimodal treatment.",
+    "summary_ja": "生後11か月の女児の大腿部に生じた純粋な性腺外卵黄嚢腫瘍の症例報告。リンパ節腫大と肺転移を伴っていた。血清αフェトプロテイン(AFP)が上昇し、病理組織学的検査と免疫組織化学で診断された。術前化学療法2コース、外科的切除、術後補助療法2コースを行い、画像上の奏効とAFP低下が得られたが、その後フォローアップ(経過観察)から脱落した。",
+    "abstract": "BACKGROUND: Germ cell tumors (GCTs) typically arise in gonadal/midline locations. A pure extragonadal GCT of the thigh in an infant is rare. OBSERVATIONS: An 11-month-old girl presented with thigh and inguinal masses. Imaging revealed a large soft-tissue mass with lymphadenopathy and pulmonary metastases. Elevated serum alpha-fetoprotein and histopathology with immunohistochemistry confirmed yolk sac tumor. She received 2 cycles of neoadjuvant chemotherapy, had surgical excision, and 2 cycles of adjuvant therapy. Imaging demonstrated radiological response, with declining AFP levels. She was subsequently lost to follow-up. CONCLUSIONS: This case highlights atypical presentation of yolk sac tumor requiring multimodal treatment.",
+    "abstract_ja": "背景：胚細胞腫瘍（GCT）は、通常、性腺や正中部の部位に発生する。乳児の大腿部に発生した純粋な性腺外GCTは稀である。\n所見：生後11か月の女児が、大腿部と鼠径部の腫瘤を主訴に受診した。画像検査で、リンパ節腫大と肺転移を伴う大きな軟部組織腫瘤が認められた。血清αフェトプロテイン(AFP)の上昇があり、病理組織学的検査と免疫組織化学により卵黄嚢腫瘍と確認された。術前化学療法を2コース受け、外科的切除を受けた後、術後補助療法を2コース受けた。画像検査で放射線学的な奏効が認められ、AFP値は低下した。その後、患者はフォローアップ(経過観察)から脱落した。\n結論：本症例は、卵黄嚢腫瘍の非典型的な提示を示し、多様式治療を必要としたことを強調する。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "乳児の性腺外卵黄嚢腫瘍の症例報告で、胚細胞腫瘍が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "sx": "female",
+      "ag": "infant",
+      "hi": [
+        "yolk_sac_tumor"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "surgery",
+        "chemotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43225365",
+    "title": "High-risk human papillomavirus detection in ovarian squamous cell carcinoma: a case series.",
+    "title_ja": "卵巣扁平上皮癌における高リスクヒトパピローマウイルス（HR-HPV）の検出：症例集積",
+    "authors": [
+      "Wang X",
+      "Zhao J",
+      "Bian C"
+    ],
+    "journal": "Gynecol Pelvic Med",
+    "year": 2026,
+    "pmid": "43225365",
+    "doi": "10.21037/gpm-2026-0032",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case series reports four ovarian or ovary-involving squamous malignancies in which HPV16 DNA was detected by PCR-reverse dot blot hybridisation. Three cases were associated with malignant transformation of mature cystic teratoma, including a carcinosarcoma and two squamous cell carcinomas, and one was suspected to be endometriosis-associated. CK5/6 and p63 supported squamous differentiation, and p16 patterns varied. One advanced-stage patient progressed rapidly after surgery, while three remained disease-free. The authors caution that HPV DNA detection alone does not establish HPV-driven carcinogenesis.",
+    "summary_ja": "PCR-逆ドットブロット・ハイブリダイゼーション法で腫瘍組織にHPV16 DNAが検出された卵巣扁平上皮悪性腫瘍4例の症例集積。3例は成熟嚢胞性奇形腫の悪性転化に関連し、1例は子宮内膜症関連が疑われた。進行期の1例は術後に急速に進行し、3例は無病であった。HPV DNAの検出のみでは、HPV関連発がんは立証されないと結論づけている。",
+    "abstract": "BACKGROUND: Ovarian squamous cell carcinoma (OSCC) is a rare malignancy with diverse histogenetic origins, most commonly arising from malignant transformation of a mature cystic teratoma (MCT). Other reported origins include endometriosis-associated squamous cell carcinoma (SCC) and rare primary ovarian squamous malignancies. Although high-risk human papillomavirus (HR-HPV) is an established etiological factor in several SCCs, its biological significance in OSCC remains unclear. CASE DESCRIPTION: We present four cases of ovarian or ovary-involving squamous malignancies with HPV type 16 (HPV16) DNA detection in tumour tissues by polymerase chain reaction-reverse dot blot hybridisation (PCR-RDB). Histogenetic backgrounds were determined based on clinicopathological evaluation. One case was classified as suspected endometriosis-associated SCC involving the left ovary and adnexa, whereas the remaining three cases were associated with MCT-related malignant transformation, including one carcinosarcoma with a squamous carcinoma component and two MCT-associated SCCs. CK5/6 and p63 positivity supported squamous differentiation, whereas p16 expression showed heterogeneous patterns, with diffuse overexpression observed only in the suspected endometriosis-associated case. One advanced-stage patient experienced rapid postoperative progression, whereas the remaining three remained disease-free during follow-up. CONCLUSIONS: This case series highlights the detection of HPV16 DNA in ovarian squamous malignancies with distinct histogenetic backgrounds. Accurate determination of tumour origin and exclusion of metastatic squamous malignancies from extraovarian sites are essential for diagnosis. However, HPV DNA detection alone does not establish HPV-driven carcinogenesis. Further studies incorporating viral localisation and E6/E7 messenger RNA (mRNA) detection are warranted to clarify the biological significance of HPV16 in OSCC.",
+    "abstract_ja": "背景：卵巣扁平上皮癌（OSCC）は稀な悪性腫瘍で、多様な組織発生を持ち、最も多くは成熟嚢胞性奇形腫（MCT）の悪性転化に由来する。その他の報告された起源には、子宮内膜症関連扁平上皮癌（SCC）と、稀な原発性卵巣扁平上皮悪性腫瘍がある。高リスクヒトパピローマウイルス（HR-HPV）は、いくつかのSCCの確立した病因因子であるが、OSCCにおけるその生物学的意義はなお不明である。\n症例記述：PCR-逆ドットブロット・ハイブリダイゼーション法（PCR-RDB）により腫瘍組織中のHPV16 DNAが検出された、卵巣または卵巣を含む扁平上皮悪性腫瘍4例を提示する。組織発生の背景は臨床病理学的評価により決定した。1例は左卵巣と付属器に及ぶ、子宮内膜症関連SCCの疑いと分類された。残り3例はMCT関連の悪性転化に関連しており、扁平上皮癌成分を伴うカルチノサルコーマ1例と、MCT関連SCC 2例を含む。CK5/6とp63の陽性は扁平上皮分化を支持し、p16発現は不均一なパターンを示した。びまん性の過剰発現は、子宮内膜症関連が疑われた症例のみで認められた。進行期の1例は術後に急速な進行を経験し、残る3例は経過観察中無病であった。\n結論：本症例集積は、異なる組織発生背景を持つ卵巣扁平上皮悪性腫瘍におけるHPV16 DNAの検出を強調する。腫瘍起源の正確な決定と、卵巣外の部位からの転移性扁平上皮悪性腫瘍の除外は、診断に不可欠である。しかし、HPV DNAの検出だけではHPV関連発がんは立証されない。HPV16のOSCCにおける生物学的意義を明らかにするためには、ウイルスの局在とE6/E7メッセンジャーRNA（mRNA）検出を組み込んださらなる研究が必要である。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "卵巣扁平上皮癌の多くが成熟嚢胞性奇形腫の悪性転化に由来するとした症例集積で、胚細胞腫瘍関連の悪性転化が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "hi": [
+        "teratoma_with_malignant_transformation"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 4,
+      "th": [
+        "pathology_molecular"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43225678",
+    "title": "Bilateral Mature Cystic Teratoma Presenting as Acute Right Iliac Fossa Pain Managed by Laparoscopic Ovarian-Sparing Cystectomy: A Case Report from Somalia.",
+    "title_ja": "両側成熟嚢胞性卵巣奇形腫の腹腔鏡下卵巣温存手術：ソマリアからの症例報告",
+    "authors": [
+      "Farah AA",
+      "Osman FJ",
+      "Hassan SM",
+      "Mohamed MA",
+      "Dirir SA",
+      "Jama MA",
+      "Hussain KH",
+      "Gas RA"
+    ],
+    "journal": "Int Med Case Rep J",
+    "year": 2026,
+    "pmid": "43225678",
+    "doi": "10.2147/IMCRJ.S662122",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 30-year-old woman from Somalia with acute right lower abdominal pain caused by bilateral mature cystic teratoma. Contrast-enhanced CT showed a large left-predominant adnexal mass across the midline and a complex cystic right ovarian lesion with possible torsion. Diagnostic laparoscopy showed bilateral cysts without twisted pedicles, and bilateral ovarian-sparing cystectomy was performed. Histopathology showed mature tissues without immature or malignant elements. The authors suggest considering bilateral MCT in women with acute abdominal pain and fat-containing adnexal lesions, and note that laparoscopic ovary-sparing surgery preserves fertility.",
+    "summary_ja": "急性の右下腹部痛を呈した30歳女性の両側成熟嚢胞性奇形腫の症例報告。造影コンピュータ断層撮影(CT)で両側の脂肪含有付属器病変が示され、卵巣捻転は除外できなかった。診断的腹腔鏡検査で捻転はなく、両側卵巣温存嚢胞摘出術を施行した。病理組織学的検査で未熟成分や悪性所見はなかった。脂肪を含む付属器病変を伴う急性腹痛では、両側成熟嚢胞性奇形腫を考慮すべきと述べている。",
+    "abstract": "BACKGROUND: Mature cystic teratoma (MCT) is the most common benign ovarian germ cell tumor in women of reproductive age. Although bilateral involvement is uncommon, it has important implications for fertility-preserving surgery. Published reports from Somalia are scarce. CASE PRESENTATION: A 30-year-old para 2 woman presented with 12 hours of sudden severe right lower abdominal pain, preceded by six months of intermittent lower abdominal discomfort, predominantly on the left. Contrast-enhanced computed tomography demonstrated a large left-predominant complex fat- and calcification-containing adnexal mass extending across the midline (11.0 × 6.3 cm in combined span) and a separate enlarged right ovary containing a complex solid cystic lesion with peripheral wall enhancement, adjacent free fluid, and mild inflammatory fat stranding; ovarian torsion could not be excluded. Urgent diagnostic laparoscopy demonstrated bilateral ovarian cysts without twisted pedicles; both ovaries were viable. Bilateral ovarian-sparing cystectomy was performed. Histopathology showed mature tissues including stratified squamous epithelium, skin adnexal structures, adipose tissue, and glial tissue, without immature elements or malignancy. CONCLUSION: Bilateral MCT should be considered in women presenting with acute lower abdominal pain and fat-containing adnexal lesions. When clinically feasible, laparoscopic ovarian-sparing cystectomy can provide definitive treatment while preserving ovarian tissue.",
+    "abstract_ja": "背景：成熟嚢胞性奇形腫（MCT）は、生殖年齢の女性で最も一般的な良性卵巣胚細胞腫瘍である。両側性の関与は稀であるが、妊孕性温存手術にとって重要な意味を持つ。ソマリアからの報告は乏しい。\n症例提示：30歳、経産回数2回の女性が、突然の激しい右下腹部痛を12時間前から呈して受診した。先行して6か月間、主に左側優位の間欠的な下腹部不快感があった。造影コンピュータ断層撮影(CT)では、正中線を越えて広がる大きな左優位の複雑な脂肪および石灰化を含む付属器腫瘤（合計11.0 × 6.3 cm）、および腫大した右卵巣が示された。右卵巣には周辺壁の増強を伴う複雑な充実-嚢胞性病変、隣接する遊離液体、軽度の炎症性の脂肪織濃度上昇を認め、卵巣捻転は除外できなかった。緊急の診断的腹腔鏡検査で、両側卵巣嚢胞が認められ、捻転した茎はなく、両側の卵巣は生存性を保っていた。両側卵巣温存嚢胞摘出術を施行した。病理組織学的検査では、重層扁平上皮、皮膚付属器構造、脂肪組織、グリア組織を含む成熟組織が認められ、未熟成分や悪性所見はなかった。\n結論：急性の下腹部痛を呈し、脂肪を含む付属器病変を有する女性では、両側MCTを考慮すべきである。臨床的に可能な場合、腹腔鏡下の卵巣温存嚢胞摘出術は、卵巣組織を温存しつつ確定的な治療を提供しうる。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "両側成熟嚢胞性奇形腫の症例報告で、卵巣胚細胞腫瘍が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "si": "ovary",
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "mature_teratoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "fertility"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43230320",
+    "title": "Epignathus Caused by an Immature Teratoma With Rapid and Extensive Intracranial Extension: A Case Report.",
+    "title_ja": "未熟奇形腫によるエピグナサスと急速な頭蓋内進展：症例報告",
+    "authors": [
+      "Miyagawa K",
+      "Yasuda S",
+      "Sato Y",
+      "Sugeno M",
+      "Matsuoka R",
+      "Fukuda T",
+      "Yamaguchi A",
+      "Sekine R",
+      "Suzuki E",
+      "Kiko Y",
+      "Hashimoto Y",
+      "Fujimori K"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "pmid": "43230320",
+    "doi": "10.7759/cureus.120100",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes epignathus, a congenital tumor arising from the palate or pharynx, caused by an immature teratoma in a fetus. Serial prenatal ultrasound and MRI showed rapid growth within about four weeks, with extensive intracranial extension and polyhydramnios. Ex utero intrapartum treatment was considered but judged unfavorable. Cesarean delivery occurred at 29 weeks and six days, and the neonate died about two hours after birth. Histopathology confirmed an immature teratoma with neuroepithelial components. The authors emphasize serial imaging, assessment of tumor extension, and perinatal palliative care planning.",
+    "summary_ja": "胎児の口蓋・咽頭部から生じたエピグナサスが、未熟奇形腫によるものであった症例の報告。妊娠23週から約4週間で急速に増大し、頭蓋内へ広範に進展し、羊水過多を伴った。妊娠29週6日に帝王切開が行われ、新生児は出生後約2時間で死亡した。連続的な出生前画像検査と周産期緩和ケアの重要性を強調している。",
+    "abstract": "Epignathus is a rare congenital tumor arising from the palate or pharyngeal region. Most epignathi are histologically mature teratomas, whereas cases caused by immature teratomas with extensive intracranial extension are exceptionally rare. We report a case of epignathus caused by an immature teratoma that showed rapid growth during the second half of pregnancy with extensive intracranial extension. A 21-year-old primigravida was referred at 23 weeks of gestation after fetal ultrasonography identified an irregular mass in the left maxillary region. Serial ultrasonography and MRI demonstrated rapid tumor enlargement, progressive replacement of intracranial structures, and severe polyhydramnios. Although ex utero intrapartum treatment was considered, the extensive disruption of the normal brain architecture pointed to an extremely poor prognosis. The pregnancy was continued in accordance with the patient's wishes, and cesarean delivery was performed at 29 weeks and six days of gestation. The neonate died approximately two hours after birth. Histopathological examination confirmed an immature teratoma with immature neuroepithelial components. In this case, serial prenatal imaging showed the tumor progressing from a localized mass to extensive replacement of the intracranial structures within approximately four weeks. This case highlights the importance of serial prenatal imaging, assessment of tumor extension patterns, and shared decision-making involving perinatal palliative care in severe fetal conditions.",
+    "abstract_ja": "エピグナサス（epignathus）は、口蓋または咽頭領域から生じる稀な先天性腫瘍である。大多数のエピグナサスは組織学的に成熟奇形腫であるが、頭蓋内へ広範に進展する未熟奇形腫による症例は極めて稀である。我々は、妊娠後半期に急速に増大し、頭蓋内へ広範に進展した未熟奇形腫によるエピグナサスの症例を報告する。\n21歳の初産婦が、胎児超音波検査で左上顎部に不規則な腫瘤が同定され、妊娠23週で紹介された。連続的な超音波検査および磁気共鳴画像法(MRI)で、急速な腫瘍増大、頭蓋内構造の進行性の置換、および重篤な羊水過多が示された。出生時の管外治療（ex utero intrapartum treatment）も検討されたが、正常な脳構造の広範な破壊から、極めて不良な予後が示唆された。患者の希望に従って妊娠を継続し、妊娠29週6日で帝王切開が行われた。新生児は出生後約2時間で死亡した。病理組織学的検査で、未熟神経上皮成分を伴う未熟奇形腫が確認された。\n本症例では、連続的な出生前画像検査により、腫瘍が約4週間のうちに限局性腫瘤から頭蓋内構造の広範な置換へと進行する様子が示された。本症例は、連続的な出生前画像検査、腫瘍進展パターンの評価、そして重篤な胎児疾患における周産期緩和ケアを含む共同意思決定の重要性を強調する。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "口蓋・咽頭原発の未熟奇形腫によるエピグナサスの症例で、頭蓋内への進展を伴うが原発は非中枢神経であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "si": "other_extragonadal",
+      "ag": "infant",
+      "hi": [
+        "immature_teratoma"
+      ],
+      "tr": [
+        "observation"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "prognosis"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43234389",
+    "title": "Successful Treatment with Efgartigimod of Refractory Secondary Immune Thrombocytopenia with Seminoma and Myasthenia Gravis: A Case Report.",
+    "title_ja": "セミノーマと重症筋無力症を伴う難治性二次性免疫性血小板減少症に対するエファルギモドによる治療成功例：症例報告",
+    "authors": [
+      "Oyama Y",
+      "Oka S",
+      "Ueda-Akagi Y",
+      "Mitsuyoshi T",
+      "Ito N",
+      "Ono K"
+    ],
+    "journal": "Intern Med",
+    "year": 2026,
+    "pmid": "43234389",
+    "doi": "10.2169/internalmedicine.7982-26",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a patient with seminoma who developed coincident immune thrombocytopenia and myasthenia gravis. Refractory thrombocytopenia was managed with efgartigimod, an FcRn blocker that reduces IgG autoantibody levels, after surgery and chemotherapy for the seminoma. The patient achieved a complete response, with sustained remission of both thrombocytopenia and myasthenia gravis symptoms. The authors suggest efgartigimod as a potential option for malignancy-related secondary ITP, an area without established treatment standards.",
+    "summary_ja": "セミノーマの外科的切除と化学療法の後に、免疫性血小板減少症と重症筋無力症を同時に発症した稀な症例の報告。難治性の血小板減少に、IgG自己抗体を減少させるエファルギモドを用いて完全奏効を得た。悪性腫瘍関連の二次性ITPに対する治療の選択肢として示唆されている。",
+    "abstract": "We report an extremely rare case of coincident immune thrombocytopenia (ITP) and myasthenia gravis (MG) associated with a seminoma. An optimal treatment for malignancy-related secondary ITP has not yet been established. Efgartigimod exerts its therapeutic effects through the selective blockade of IgG recycling pathways, thereby accelerating antibody catabolism and reducing circulating autoantibody titers in IgG-mediated autoimmune diseases. Following surgery and chemotherapy for seminoma and treatment with efgartigimod, the patient maintained a complete response and remained free of MG symptoms and thrombocytopenia.",
+    "abstract_ja": "我々は、セミノーマに伴う免疫性血小板減少症（ITP）と重症筋無力症（MG）の、極めて稀な同時発症例を報告する。悪性腫瘍関連の二次性ITPに対する最適な治療法は、まだ確立されていない。エファルギモド（efgartigimod）は、IgGリサイクル経路を選択的に遮断することで作用し、抗体の異化を促進して、IgG介在性自己免疫疾患における循環自己抗体価を低下させる。セミノーマに対する外科的切除と化学療法、およびエファルギモドによる治療の後、患者は完全奏効を維持し、MGの症状と血小板減少症のいずれも認めなくなった。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "セミノーマに伴う自己免疫疾患の治療に関する症例報告で、非中枢神経の胚細胞腫瘍に関連する合併症が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "hi": [
+        "seminoma_germinoma"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1
+    }
+  },
+  {
+    "id": "pmid-43236623",
+    "title": "A Case Report of an Isolated Middle Cerebral Vascular Metastasis From Choriocarcinoma: A Diagnostic Enigma.",
+    "title_ja": "絨毛癌からの孤立性中大脳動脈血管内転移の症例報告：診断の難題",
+    "authors": [
+      "Balu N",
+      "Burgard M",
+      "Lele S",
+      "Borg N",
+      "Rodabaugh K"
+    ],
+    "journal": "Case Rep Obstet Gynecol",
+    "year": 2026,
+    "pmid": "43236623",
+    "doi": "10.1155/crog/6863997",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 21-year-old woman, three months postpartum, with an isolated intravascular cerebral metastasis of gestational choriocarcinoma presenting as a ruptured middle cerebral artery aneurysm. Serum β-hCG was 5680 mIU/mL, while CT and PET showed no systemic disease. Recurrent hemorrhage required emergency hemicraniectomy and aneurysm trapping before chemotherapy. Histopathology of resected vascular tissue confirmed choriocarcinoma. She received etoposide-cisplatin followed by EMA-CO, with β-hCG normalization and disease-free status at 12 months. The authors stress considering gestational trophoblastic neoplasia in atypical aneurysms with elevated β-hCG.",
+    "summary_ja": "産後3か月の21歳女性で、破裂した左中大脳動脈の紡錘状動脈瘤として出現した、妊娠性絨毛癌の孤立性頭蓋内血管内転移の症例報告。β-hCGは5680 mIU/mLに上昇したが、コンピュータ断層撮影(CT)と陽電子放射断層撮影(PET)では全身病変を認めなかった。化学療法前に出血が再発し、緊急の片側開頭減圧術と動脈瘤トラッピングを要した。エトポシド・シスプラチン療法とEMA-COを行い、12か月の時点で無病であった。",
+    "abstract": "INTRODUCTION: Gestational choriocarcinoma is a rare and highly aggressive form of gestational trophoblastic neoplasia characterized by early hematogenous spread. Central nervous system involvement typically presents as metastases identifiable on conventional imaging. Isolated intravascular cerebral metastasis without detectable intracranial or systemic tumor burden is exceedingly rare. CASE PRESENTATION: A 21-year-old multiparous woman presented 3 months postpartum with headache, visual disturbances, nausea, and lethargy. Neuroimaging demonstrated a ruptured distal left middle cerebral artery fusiform aneurysm with intracranial hemorrhage. Vessel wall magnetic resonance imaging revealed marked aneurysmal wall enhancement concerning for an infiltrative process. Serum β-human chorionic gonadotropin (β-hCG) was elevated to 5680 mIU/mL. Evaluation for intrauterine and ectopic pregnancy was negative, including hysteroscopy with dilation and curettage, diagnostic laparoscopy, and transvaginal ultrasonography. CT and PET imaging showed no evidence of systemic malignancy. Gestational trophoblastic neoplasia was diagnosed clinically; however, before chemotherapy initiation, the patient developed recurrent intracranial hemorrhage with neurologic deterioration requiring emergent hemicraniectomy and aneurysm trapping. Histopathologic examination of resected vascular tissue demonstrated choriocarcinoma involving the arterial lumen and vessel wall, confirming isolated intravascular metastatic disease. Following neurosurgical stabilization, she received induction etoposide-cisplatin chemotherapy followed by EMA-CO. β-hCG normalized after treatment, and she remained disease-free with sustained neurologic recovery and normal β-hCG levels at 12-month follow-up. DISCUSSION: This case demonstrates an exceptionally rare presentation of postpartum choriocarcinoma as isolated intravascular cerebral metastasis without radiographically detectable tumor burden. Elevated β-hCG levels in reproductive-age patients with atypical cerebral aneurysms should prompt consideration of gestational trophoblastic neoplasia even when conventional imaging is unrevealing. Early multidisciplinary collaboration and integration of advanced vessel wall imaging may facilitate diagnosis and improve outcomes in this potentially fatal presentation.",
+    "abstract_ja": "はじめに：妊娠性絨毛癌は、血行性播種を特徴とする稀で非常に侵襲性の高い妊娠性絨毛性腫瘍の一型である。中枢神経系への浸潤は、通常、従来の画像検査で同定できる転移として現れる。画像上の腫瘍量を伴わない孤立性の頭蓋内血管内転移は極めて稀である。\n症例提示：21歳の経産婦が、産後3か月で頭痛、視覚障害、悪心、傾眠を主訴に受診した。神経画像検査で、左中大脳動脈遠位部の紡錘状動脈瘤破裂と頭蓋内出血が認められた。血管壁磁気共鳴画像法(MRI)で、浸潤性病変が疑われる著明な動脈瘤壁増強が認められた。血清β-hCGは5680 mIU/mLに上昇していた。子宮内妊娠および子宮外妊娠の評価は陰性であり、子宮鏡下拡張掻爬術、診断的腹腔鏡検査、経腟超音波検査を含む。コンピュータ断層撮影(CT)と陽電子放射断層撮影(PET)では全身性悪性腫瘍を示す所見はなかった。妊娠性絨毛性腫瘍と臨床的に診断されたが、化学療法開始前に、再発性の頭蓋内出血と神経学的悪化が生じ、緊急の片側開頭減圧術と動脈瘤トラッピングが必要となった。神経外科的安定化の後、エトポシド・シスプラチン療法、続いてEMA-CO療法を受けた。治療後にβ-hCGは正常化し、12か月の経過観察で無病状態を維持し、神経学的回復も持続した。\n考察：本症例は、画像上検出可能な腫瘍量を伴わない孤立性頭蓋内血管内転移として現れた、極めて稀な産後絨毛癌を示している。非典型的な脳動脈瘤を有する生殖年齢の患者でβ-hCG値が上昇している場合は、従来の画像検査で異常がなくても、妊娠性絨毛性腫瘍を考慮すべきである。早期の多職種連携と先進的な血管壁画像検査の統合は、診断を助け、この致死的となりうる病態の転帰を改善する可能性がある。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "妊娠性絨毛癌の頭蓋内血管内転移の症例で、妊娠性絨毛性腫瘍が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "sx": "female",
+      "ag": "adult",
+      "hi": [
+        "gestational_choriocarcinoma"
+      ],
+      "tr": [
+        "surgery",
+        "chemotherapy"
+      ],
+      "n": 1,
+      "th": [
+        "diagnosis_imaging",
+        "surgery",
+        "chemotherapy"
+      ]
+    }
+  },
+  {
+    "id": "pmid-43239362",
+    "title": "Mixed Testicular Germ Cell Tumor with Five Histological Components and Adjacent Germ Cell Neoplasia In Situ: A Case Report.",
+    "title_ja": "五成分を含む精巣混合型胚細胞腫瘍と隣接する胚細胞上皮内腫瘍：症例報告",
+    "authors": [
+      "Agüera-Sánchez A",
+      "García-Molina F",
+      "Martínez-Díaz F"
+    ],
+    "journal": "Reports (MDPI)",
+    "year": 2026,
+    "pmid": "43239362",
+    "doi": "10.3390/reports9040418",
+    "url": "",
+    "tags": [
+      "症例報告・集積"
+    ],
+    "summary_en": "This case report describes a 29-year-old man with a right testicular mass whose orchiectomy showed a postpubertal-type mixed germ cell tumor with five histological components: embryonal carcinoma, teratoma, yolk sac tumor, seminoma, and choriocarcinoma. An adjacent germ cell neoplasia in situ and a 3-mm invasive seminomatous focus were also identified. Serum β-hCG was elevated while AFP and LDH were normal. Nineteen months of surveillance showed no recurrence. The authors emphasize that detailed histopathological assessment is needed to quantify all components, as this affects risk stratification and treatment decisions.",
+    "summary_ja": "29歳男性の右精巣腫瘍で、精巣摘除術により思春期後型の混合型胚細胞腫瘍（胎児性癌、奇形腫、卵黄嚢腫瘍、セミノーマ、絨毛癌の5成分）と、隣接する胚細胞上皮内腫瘍（GCNIS）が確認された症例報告。血清β-hCGは上昇し、αフェトプロテイン(AFP)と乳酸脱水素酵素(LDH)は正常であった。19か月の経過観察で再発はなかった。全成分を詳細に評価することが、リスク層別化と治療決定に重要であると強調している。",
+    "abstract": "Background and Clinical Significance: Testicular germ cell tumors (GCTs) represent the most common solid malignancy in young adult males, with a rising incidence in industrialized countries. Postpubertal-type mixed germ cell tumors (PTMGCTs) reflect the pluripotential differentiation capacity of their common precursor, the germ cell neoplasia in situ (GCNIS). Our report correlates the morphological and immunohistochemical findings of this entity with previously published cases and cohort studies. Case Presentation: A 29-year-old man presenting with a painless right testicular nodule of recent onset was found to have a 2.1-cm solid-cystic hypoechoic lesion suspicious for malignancy on testicular ultrasonography. Serum β-human chorionic gonadotropin was elevated (20.3 mIU/mL), whereas alpha-fetoprotein and lactate dehydrogenase were normal. Radical inguinal orchiectomy demonstrated a PTMGCT composed of embryonal carcinoma (60%), postpubertal-type teratoma (15%), yolk sac tumor (10%), seminoma (10%), and choriocarcinoma (5%), with an additional 3-mm invasive seminomatous focus, adjacent GCNIS and no identified lymphovascular invasion. No recurrence or distant disease was reported after 19 months of surveillance. Conclusions: This exceptional case illustrates the remarkable malignant transformative potential of GCNIS, a clinically silent precursor capable of differentiating into multiple invasive tumor phenotypes. Furthermore, it underscores the importance of meticulous histopathological assessment to identify all components, as accurate quantification directly impacts risk stratification, surveillance strategies, and therapeutic decision-making.",
+    "abstract_ja": "背景と臨床的意義：精巣胚細胞腫瘍（GCT）は、若年成人男性で最も頻度の高い充実性悪性腫瘍であり、先進国では発生率が上昇している。思春期後型混合型胚細胞腫瘍（PTMGCT）は、共通の前駆細胞である胚細胞上皮内腫瘍（GCNIS）の多能性分化能を反映する。本報告は、この病型の形態学的および免疫組織化学的所見を、既報の症例および症例集積研究と対比させる。\n症例提示：29歳男性が、最近発症した無痛性の右精巣結節で受診した。精巣超音波検査で、悪性を疑う2.1 cmの充実-嚢胞性低エコー病変が認められた。血清β-hCGは上昇（20.3 mIU/mL）していたが、αフェトプロテイン(AFP)と乳酸脱水素酵素(LDH)は正常であった。根治的鼠径精巣摘除術の結果、胎児性癌（60%）、思春期後型奇形腫（15%）、卵黄嚢腫瘍（10%）、セミノーマ（10%）、絨毛癌（5%）からなるPTMGCTが確認された。さらに、3 mmの浸潤性セミノーマ病巣、隣接するGCNIS、リンパ管・血管侵襲の所見は認められなかった。19か月の経過観察で、再発や遠隔転移は報告されていない。\n結論：この稀な症例は、臨床的に無症候性の前駆細胞であるGCNISが、複数の浸潤性腫瘍表現型へ分化しうる、顕著な悪性転化の可能性を示している。さらに、全成分を同定するための綿密な病理組織学的評価の重要性を強調している。成分の定量は、リスク層別化、サーベイランス戦略、治療決定に直接影響するためである。",
+    "added_at": "2026-12-27",
+    "jif_tier": "unknown",
+    "relevance_status": "kept",
+    "relevance_note": "精巣の混合型胚細胞腫瘍の症例報告で、胚細胞腫瘍が主題であるため関連する。",
+    "relevance_reviewed_at": "2026-12-27T12:18:38+00:00",
+    "attrs": {
+      "si": "testis",
+      "sx": "male",
+      "ag": "adult",
+      "hi": [
+        "mixed_gct",
+        "embryonal_carcinoma",
+        "yolk_sac_tumor",
+        "seminoma_germinoma",
+        "choriocarcinoma"
+      ],
+      "tr": [
+        "surgery"
+      ],
+      "n": 1,
+      "th": [
+        "pathology_molecular",
+        "surgery"
+      ]
+    }
   }
 ]
